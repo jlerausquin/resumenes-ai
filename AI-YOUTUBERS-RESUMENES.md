@@ -1,6 +1,59 @@
 # 📹 Resúmenes AI YouTubers  
 Canales: Javier Garzás, Matt Wolfe, Matthew Berman
 
+## [Javier Garzás] Sin reuniones ni informes, y broncas en público: así gestiona Jensen Huang. ¿HÉROE o villano?
+**Fecha:** 2026-12-02
+**URL:** https://www.youtube.com/watch?v=yg9TQDEZDm8
+**Video ID:** yg9TQDEZDm8
+
+### 📝 Resumen
+
+El vídeo parte de un episodio reciente —la ausencia temporal del consejero delegado de NVIDIA, Jensen Huang, y su regreso once días después en medio de un gran revuelo mediático— para analizar lo que realmente importa al sector: su modelo de dirección. Garzás lo sintetiza en cinco claves que comparten un mismo principio rector: la obsesión por eliminar intermediarios y por enterarse de todo directamente, sin filtros. El resultado es un estilo de liderazgo extremadamente eficaz en números y muy discutido en formas, y con un punto débil estructural: la empresa entera depende de una sola persona.
+
+#### Quién es y por qué su caso interesa al sector del producto y la agilidad
+
+Huang nació en Taiwán en 1963, llegó a Estados Unidos con nueve años y de adolescente fregó platos en la cadena Denny's; en un local de esa misma cadena, ya como cliente, fundó NVIDIA en 1993 junto a dos socios, y lleva 33 años al frente. La compañía empezó fabricando GPUs para videojuegos y acabó siendo la infraestructura sobre la que se entrenan prácticamente todos los modelos de IA generativa, lo que la ha llevado a valer en torno a cuatro billones de dólares. Garzás subraya que, pese a esa relevancia, su modelo de gestión es poco conocido en el mundo del producto digital y de la agilidad, y que merece examinarse con distancia crítica: la prensa del último mes ha publicado tanto loas —llegando a especular con que Wall Street le pondría un precio de mil millones de dólares a su figura— como acusaciones de insultos y humillaciones.
+
+#### Clave 1: pocos jefes intermedios y equipos desproporcionadamente grandes
+
+La primera decisión de diseño organizativo es quitar capas: cuantas más personas reportan directamente al CEO, menos niveles jerárquicos existen entre la dirección y el trabajo real. Huang ha llegado a tener equipos de hasta sesenta personas bajo su mando directo, lo que a ojo podría eliminar unas siete capas de dirección intermedia. El propio Huang advierte que esto no es replicable por cualquiera: reconoce que quienes están por debajo de él no podrían gestionar tantas personas. El vídeo señala la ironía de que esta práctica contradice la recomendación clásica del sector —equipos pequeños, el 7±2 de Miller, no pasar de diez personas, y el crecimiento cuadrático de los canales de comunicación— y la conecta con un titular del New York Times según el cual cuanta más gente depende directamente del CEO, menos capas tiene la empresa.
+
+#### Clave 2: cero reuniones y transparencia radical (también salarial)
+
+Con sesenta personas a cargo, la reunión individual y la agenda periódica de seguimiento se vuelven inviables, de modo que Huang las suprime por defecto: no hace one-to-one salvo que alguien se lo pida, y cuestiona explícitamente esa práctica que muchas organizaciones consideran sagrada. En su lugar, todo se discute en grupo y todo se dice delante de todos, con el objetivo de que la gente aprenda a razonar en voz alta y no a recibir instrucciones en privado. En la misma línea, la capa directiva cobra exactamente lo mismo y con transparencia entre iguales, para no tener que negociar caso por caso; de fondo, NVIDIA es una de las empresas que mejor paga del mundo, con una media de unos 300.000 dólares anuales por empleado según sus propias cifras.
+
+#### Clave 3: nada de informes de estado ni de planes anuales
+
+En NVIDIA no existen los informes semanales de situación. El argumento de Huang es que cuando el informe llega ya no se está viendo la realidad, sino un pasado que ha dejado de ser útil. El sustituto es el correo directo: cualquier empleado puede escribirle, con un límite práctico de unas cinco líneas para describir la situación, el problema y lo que se quiere comunicar. No lee los 42.000 correos potenciales, pero sí algo más de un centenar cada mañana. Un detalle relevante para el diseño de canales de información: Huang no envía correos porque condicionaría las respuestas de los demás. Tampoco hay plan anual ni plan a cinco años; la organización opera en modo de ejecución continua.
+
+#### Clave 4: sin secretos y con el razonamiento expuesto en público
+
+Si él se entera de todo, razona, lo justo es que todos se enteren de todo: de ahí que no haya secretos y que las decisiones se razonen con el equipo delante, lo que reduce versiones de pasillo, cotilleos y comités reducidos. Su práctica en las reuniones es hablar el último, y no porque acierte siempre —admite que la mitad de las veces no tiene razón—, sino porque lo valioso es que el grupo escuche el razonamiento y no solo la conclusión. El vídeo contrasta esto con el patrón habitual: el jefe habla primero y el resto repite, de modo que nadie le lleva la contraria.
+
+#### Clave 5: presión extrema, feedback duro en público y la cultura del "nos quedan 30 días"
+
+La cara menos amable del modelo es la presión. Sus empleados lo describen como exigente, perfeccionista y difícil, y él responde que hacer cosas extraordinarias no debería ser fácil; trabaja los siete días de la semana y las reuniones, cuando las hay, pueden terminar a gritos. Una investigación del New York Times publicada el 20 de noviembre, basada en más de una docena de empleados y ex empleados, recogió testimonios de humillaciones públicas, insultos y amenazas; se menciona también que en 2004 su director de Recursos Humanos le plantó cara y duró dos meses en la empresa. Huang invierte deliberadamente la máxima de alabar en público y corregir en privado: si lo bueno se dice delante de todos, lo malo también, porque del error debe aprender el conjunto y no solo quien lo cometió. A eso se suma el relato de que NVIDIA está siempre a 30 días de cerrar —lo repite desde hace 33 años— como mecanismo de urgencia permanente, y un mensaje a los estudiantes de Stanford deseándoles "dosis de abundancia de dolor y sufrimiento".
+
+#### El contrapeso: no despide y los números lo respaldan, pero no hay sucesor
+
+Paradójicamente, el jefe que más aprieta apenas despide: su lógica es "prefiero mejorarte a rendirme contigo", con la broma de que prefiere torturar hasta la grandeza porque cree en la persona. Los indicadores le dan la razón: una rotación anual del 3,7% frente al 20-21% habitual del sector, uno de cada cinco empleados con diez o más años en la empresa y un 99% de aprobación en Glassdoor, donde figuraba como el mejor valorado en agosto. El problema es de dependencia: cuando se ausentó, la compañía descubrió que no había número dos y tuvo que cubrir el puesto de forma interina con la directora financiera, mientras medios como Fortune titulaban con "36 subordinados directos y ningún heredero". A su vuelta, la acción subió un 31%, cerca de un billón de dólares de capitalización, y según CNBC el 24 de noviembre Huang comunicó a la plantilla que NVIDIA no necesita plan de sucesión. La conclusión que el vídeo suscribe es que el riesgo de depender de una persona no desaparece cuando el fundador regresa, solo vuelve a esconderse.
+
+### 🔗 Referencias
+
+| Referencia | Tipo | Nota |
+|---|---|---|
+| *The NVIDIA Way* | Libro | Fuente citada por el autor sobre la trayectoria y el modelo de gestión de Jensen Huang y NVIDIA |
+| Investigación del *New York Times* (20 de noviembre) | Artículo periodístico | Testimonios de más de una docena de empleados y ex empleados sobre humillaciones, insultos y amenazas |
+| Entrevista en *60 Minutes* (CBS) | Programa de TV | Empleados describen a Huang como exigente y perfeccionista cara a cara |
+| Titular de *Fortune*: "36 subordinados directos y ningún heredero" | Artículo periodístico | Ausencia de plan de sucesión |
+| Información de CNBC (24 de noviembre) | Artículo periodístico | Huang comunica a la plantilla que NVIDIA no necesita plan de sucesión |
+| Glassdoor | Plataforma de reputación laboral | 99% de aprobación; mejor valorado en agosto |
+| Charlas de Stanford | Conferencia | Contenido sobre liderazgo y el mensaje a los estudiantes |
+| Intervención en la Universidad de Hong Kong | Conferencia | Explicación del razonamiento en público y del rol del último en hablar |
+| *Irremplazable en la era de la IA* (Javier Garzás) | Libro | Obra del autor sobre transformación de procesos y producto en la era de la IA |
+| Vídeo relacionado: "cómo eliminar los mandos con IA" / "el plan secreto de las grandes tecnológicas para cargarse al middle management" | Vídeos del canal | Contenido complementario recomendado en el propio vídeo |
+
+---
 ## [Matthew Berman] Anthropic emergency response council
 
 **Fecha:** 2026-12-01
