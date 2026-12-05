@@ -2,6 +2,107 @@
 Programa de Rubén Amón, Rosa Belmonte, Guillermo Altares, Sergio del Molino e Isabel Vázquez.
 Una entrada por programa, la más reciente arriba: qué recomiendan, quién y en qué minuto.
 
+## [La Cultureta] La cultureta 05/12/2026
+**Fecha:** 2026-12-05
+**Programa:** Gran Reserva · 91 min
+**URL:** https://www.ondacero.es/podcast/programas/la-cultureta/cultureta-05122026_202612056b1372a11980e842594e6f5e.html
+**GUID:** 6b1372a11980e842594e6f5e
+
+### 📚 Recomendaciones
+
+- **Cine** — *Intelligent Eyewear*, cortometraje de siete minutos rodado en Praga, branded content de la firma surcoreana de gafas Gentle Monster, dirigido por Jonathan Glazer y protagonizado por Joaquin Phoenix. Lo recomienda **Rosa Belmonte** [38:30]. Por qué: la tiene por su película fetiche de 2026 —"mi bola negra, que es más bien mi caniquilla negra"—, una pieza inclasificable y perturbadora que mezcla a Lynch, Hitchcock, Kubrick y Stephen King; está gratis en YouTube.
+- **Libro** — *Un hombre afortunado*, de John Berger, con fotografías de Jean Mohr. Lo recomienda **Sergio del Molino** [54:05]. Por qué: su Berger favorito y la puerta de entrada que aconseja a quien no lo haya leído; el retrato de un médico rural de la Inglaterra deprimida de los años sesenta acaba siendo un libro sobre la amistad, la vulnerabilidad y cuánto vale una vida humana.
+- **Libro** — *Puerca tierra*, primera entrega de la "Trilogía de sus fatigas", de John Berger. Lo recomienda **Sergio del Molino** [63:15]. Por qué: la mejor de las tres, sobre la desaparición de la cultura campesina europea, escrita "desde dentro del pobre, no sobre él".
+- **Cine** — *¡Centinela, alerta!* (1937), de Luis Buñuel y Jean Grémillon, producida por Filmófono. Lo recomienda **Javier Caraballo** [04:37]. Por qué: es la película en la que nace la copla de La Chiclanera y se puede encontrar en YouTube; comedia de Arniches con Angelillo que empezó a rodarse en abril del 36 y de la que casi nadie tiene noticia.
+- **Música** — *La Chiclanera*, copla con música de Rafael Oropesa, en la versión de Carlos Cano. Lo recomienda **Javier Caraballo** [05:48]. Por qué: Cano la rescató del olvido tras su ruptura con la canción protesta y grabó "una versión muy buena"; antes la habían cantado Angelillo en la película y Manolo Escobar.
+- **Exposición** — Espacio expositivo de las Muñecas Marín, en el Centro de Interpretación del Vino y la Sal de Chiclana. Lo recomienda **José Luis Aragón Panés** [74:35]. Por qué: cuenta cómo Pepe Marín levantó en el pueblo una fábrica de unos 200 trabajadores y 400.000 muñecas al año, símbolo de España en el extranjero que llegó a la estantería de Marilyn Monroe.
+
+### 🗒️ De qué se habló
+
+- Programa especial emitido desde el Centro de Interpretación del Vino y la Sal de Chiclana de la Frontera, ante un público numeroso y con la incorporación de Javier Caraballo a la mesa; el hilo conductor es la sal y el vino como capas de civilización.
+- Historia completa de la copla La Chiclanera: compuesta por Rafael Oropesa para *¡Centinela, alerta!* y estrenada en 1937, los avatares del cine republicano, la Filmófono de Buñuel y Ricardo Urgoiti como industria truncada por la guerra, el exilio de Oropesa y Angelillo y la reivindicación familiar de que el chotis "Madrid, Madrid" era suyo y no de Agustín Lara.
+- El descubrimiento en 2006 del asentamiento fenicio del Cerro del Castillo, que convirtió a una ciudad que celebraba 700 años en trimilenaria; con los arqueólogos se repasa el poblamiento fenicio de la bahía de Cádiz, la sal y el garum, el Monte Testaccio y la almadraba que quiere volver a calarse.
+- Centenario de John Berger: *Modos de ver* y el gesto de recortar la Venus de Botticelli en la BBC, su marxismo no dogmático, la amistad-discusión con Susan Sontag, Goya como obsesión, la defensa de la mirada pausada frente al selfie y el cortometraje con que Isabel Coixet ha celebrado la efeméride.
+- Las Muñecas Marín de Pepe Marín y su traje de chiclanera: de la posguerra al premio de Cracovia, el cierre de la fábrica en 2014 y la reivindicación de un icono que hoy se reencuentra en campañas de publicidad.
+- Cierre con George Harrison a los 25 años de su muerte: el hermano pequeño de los Beatles, su deuda con Carl Perkins, *All Things Must Pass* y los Traveling Wilburys.
+
+> ✅ Nota de fiabilidad: transcripción ASR con **Groq** (`whisper-large-v3-turbo`), buena calidad en nombres y títulos. Aun así, lo marcado como *dudoso* conviene verificarlo en el audio.
+
+
+## [La Cultureta] Un recorrido por El Prado con Alejandro Vergara Sharp
+**Fecha:** 2026-12-04
+**Programa:** Cultureta de los viernes (Más de uno) · 43 min
+**URL:** https://www.ondacero.es/podcast/programas/mas-de-uno/cultureta/cultureta-recorrido-prado-alejandro-vergara-sharp_202612046b12a3c41cfa180007fe4aa0.html
+**GUID:** 6b12a3c41cfa180007fe4aa0
+
+### 📚 Recomendaciones
+
+- **Libro** — *Mirar el Prado*, de Alejandro Vergara Sharp: 18 cuadros del museo con la historia de cada uno, la técnica del pintor y la emoción que le producen. Lo recomienda la mesa [01:42]. Por qué: el programa entero es un recorrido por las salas con el autor como guía, pensado para que el visitante deje de mirar solo "lo que cuentan" los cuadros y empiece a ver por qué son especiales; el libro tiene 15 cuadros más de los que dio tiempo a comentar.
+- **Otro** — Canal de vídeos *Pensar el Prado*, del Museo del Prado. Lo presenta **Alejandro Vergara Sharp** [18:35]. Por qué: tras 28 años como conservador de pintura del norte de Europa, ahora hace piezas de 30 minutos a una hora con el mismo método que el paseo radiofónico, pero con más pausa.
+
+### 🗒️ De qué se habló
+
+- El recorrido arranca en *El descendimiento* de Van der Weyden: la seducción de lo "real" frente a la evidencia de que es artificio (las piernas de la Virgen no cabrían en la caja pintada), la imitación de los retablos de madera, las rimas de rojo y azul y el detalle de las espinas que se prolongan en los pliegues.
+- Varias claves de oficio: cómo se nombra un cuadro (los títulos salen de inventarios y descripciones legales), cómo se trabaja entre dos maestros —Patinir y Quentin Metsys en *Las tentaciones de San Antonio*, el primer cuadro de dos grandes firmas que se puede ver en un museo europeo— y cómo se pinta una cara que exprese emoción.
+- *Las Meninas*: el cuadro que ocupaba la pared principal al abrirse el museo era un Rafael, no Velázquez; el nombre es del siglo XIX y antes era "el cuadro de la infanta"; las miradas, el espejo y esa sensación de estar dentro de la escena.
+- El estado de conservación como parte de la obra: el *Cristo* de Velázquez se estudiaba como ejemplo de tenebrismo hasta que se retiró el barniz amarillento y apareció el fondo verde.
+- La luz: los cuadros se pintaron para luz natural y velas, no para la iluminación uniforme de las salas actuales, y eso ha cambiado radicalmente lo que vemos.
+- Cierre de la prórroga con el concurso de bandas sonoras y la despedida del programa, que esa misma noche emitía la Cultureta grabada en Chiclana.
+
+> ✅ Nota de fiabilidad: transcripción ASR con **Groq** (`whisper-large-v3-turbo`), buena calidad en nombres y títulos. Aun así, lo marcado como *dudoso* conviene verificarlo en el audio.
+
+
+## [La Cultureta] La Cultureta Gran Reserva: Jornada de reflexión
+**Fecha:** 2026-11-28
+**Programa:** Gran Reserva · 88 min
+**URL:** https://www.ondacero.es/podcast/programas/la-cultureta/cultureta-gran-reserva-jornada-reflexion_202611286b0a80310bd9b0e43dbf862b.html
+**GUID:** 6b0a80310bd9b0e43dbf862b
+
+### 📚 Recomendaciones
+
+- **Libro** — *Vallisoletanías 2*, de José Peláez, con prólogo de Karina Sainz Borgo (editorial Difácil). Lo recomienda la mesa [15:30]. Por qué: segunda entrega de las 55 columnas que Peláez publica en El Norte de Castilla, crónicas de paseante que van construyendo una ciudad delante del lector y que se leen como literatura universal desde lo local.
+- **Libro** — *Schoenberg o la muerte de la música*, de Xavier Güell (Galaxia Gutenberg). Lo recomienda **Rubén Amón** [48:57]. Por qué: cuarta de su tetralogía de novelas sobre compositores, centrada en la ruptura atonal y política de Schoenberg en la Viena de entreguerras, con una conversación reconstruida con su maestro Zemlinsky y sus coqueteos con un partido único.
+- **Música** — *Die Moritat von Mackie Messer* (la balada de Mackie Navaja), de Kurt Weill y Bertolt Brecht, de *La ópera de los tres peniques*. Lo recomienda **Sergio del Molino** [34:54]. Por qué: la trae como banda sonora del Berlín de Weimar y por su mirada compasiva y pícara sobre el mundo marginal, tan distinta del desprecio contemporáneo hacia los indeseables.
+- **Música** — *Lullaby of Birdland*, de George Shearing y George David Weiss, en la versión de Sarah Vaughan con Clifford Brown. Lo recomienda **Isabel Vázquez** [50:39]. Por qué: la propone como nana para la madrugada; reivindica a Vaughan y a Carmen McRae como las grandes damas del bebop, por su fraseo y por identificar la voz con los instrumentos.
+- **Cine** — *Fatherland*, de Pavel Pavlovski (director dudoso), en blanco y negro, con Sandra Hüller y de hora y media; se estrena la semana siguiente. Lo recomienda la mesa [78:52]. Por qué: "todo lo que nos gusta" en una sola película —Thomas Mann, fotografía en blanco y negro, Hüller— y un tráiler que sirve de verdad.
+- **Otro** — Nueva sede del Museo de Bellas Artes de Bilbao, obra de Norman Foster con Luis María Uriarte. Lo recomienda **Rubén Amón** [59:52]. Por qué: no es una ampliación sino un museo nuevo que digiere el antiguo, convierte el exterior en interior y se suma a la transformación de la ciudad junto al Guggenheim, el metro y San Mamés.
+- **Música** — Los dos primeros discos de Queen (1973 y 1974) y *Sheer Heart Attack*, de Queen. Lo recomienda la mesa [86:02]. Por qué: para entender de dónde salió *Bohemian Rhapsody* hay que escuchar antes *The March of the Black Queen*, seis minutos y medio de locura; el segundo disco, con toda una cara compuesta por Freddie Mercury, es la prueba de su talento como compositor.
+
+### 🗒️ De qué se habló
+
+- Programa especial de jornada de reflexión, sin consignas políticas: arranca con los colegios electorales de la infancia —el de Rubén Amón, que van a demoler— y los recuerdos de profesores, monjas y castigos de la mesa.
+- Sección "Un amigo, un libro" con el periodista José Peláez: la tradición del columnismo de provincias, El Norte de Castilla como excepción literaria europea, y la idea de que los escritores españoles se construyen en los periódicos.
+- La pieza de la semana, dedicada al fichaje de Robert Pattinson como James Bond, leída en clave electoral: mayoría absoluta, 007 escaños y un rival que resulta ser Gabriel Rufián.
+- Los "regalos" de consolación a los perdedores: el arranque de *Una tierra prometida* de Obama para Sánchez y el final de *City Hall* (1996) de Harold Becker para Feijóo.
+- El tramo musical sobre Brecht y la República de Weimar deriva en un debate sobre los paralelismos con la Alemania actual: la falacia de Weimar, el arte "degenerado" y la tentación censora de quien denuncia la censura.
+- La pieza de Joe Llorente sobre la carrera del Trinity College que inspiró *Carros de fuego* y el reloj que se adelantaba, más la historia de la silla vienesa número 14 de Michael Thonet.
+- Cierre con Freddie Mercury a los 35 años de su muerte, reivindicado como compositor por encima de la caricatura del bigote y el Live Aid.
+
+> ✅ Nota de fiabilidad: transcripción ASR con **Groq** (`whisper-large-v3-turbo`), buena calidad en nombres y títulos. Aun así, lo marcado como *dudoso* conviene verificarlo en el audio.
+
+
+## [La Cultureta] La Cultureta 13x13: Más pesao que el cuñao de Rocky (50 años después)
+**Fecha:** 2026-11-27
+**Programa:** Cultureta 13x13 · 28 min
+**URL:** https://www.ondacero.es/podcast/programas/mas-de-uno/cultureta/cultureta-13x13-mas-pesao-cunao-rocky-50-anos-despues_202611276b095fc90bd9b0e435bc862b.html
+**GUID:** 6b095fc90bd9b0e435bc862b
+
+### 📚 Recomendaciones
+
+_Sin recomendaciones explícitas este programa._
+
+### 🗒️ De qué se habló
+
+- Monográfico por los 50 años de *Rocky* (1976), planteado a partir de la campaña electoral leída como combate de boxeo: los debates como veladas, el candidato que estaba en la lona y se levantó como Balboa y un spot que imita su carrera por Filadelfia.
+- El boxeo como cantera del lenguaje periodístico —peso pesado, contra las cuerdas, golpe bajo, besar la lona— y la coincidencia histórica entre el nacimiento del cine y el del boxeo: la primera película larga fue un documental de 97 minutos sobre el combate Corbett-Fitzsimmons en Carson City.
+- La lista de las cinco mejores películas de boxeo según *Entertainment Weekly*: *Nadie puede vencerme* (1949), *Cuando fuimos reyes* (1996), *Creed, la leyenda de Rocky* (2015), *Rocky* (1976) y, en primer lugar, *Toro salvaje* (1980).
+- *Rocky* como película de la pobreza y no de boxeo: el retrato de la Filadelfia de los setenta rodado sin permisos por falta de presupuesto, el salario que Stallone se rebajó para protagonizarla, la hipoteca de los productores, el Oscar a mejor película frente a *Taxi Driver*, *Network* y *Todos los hombres del presidente*, la estatua del Spectrum y el mito de un boxeador que nunca existió.
+- Stallone como autor que decidió no serlo: guion propio, nominación al Oscar, *Rambo* y la conversión inmediata de su obra en cultura popular.
+- El doblaje como historia cultural: en la versión portuguesa el combate termina en empate y buena parte del público brasileño cree desde hace 50 años que Rocky no perdió nunca; en España el estreno llegó en mayo del 77, en plena campaña electoral.
+
+> ✅ Nota de fiabilidad: transcripción ASR con **Groq** (`whisper-large-v3-turbo`), buena calidad en nombres y títulos. Aun así, lo marcado como *dudoso* conviene verificarlo en el audio.
+
+
 ## [La Cultureta] La cultureta 21/11/2026
 **Fecha:** 2026-11-21
 **Programa:** Gran Reserva · 89 min
