@@ -1,6 +1,64 @@
 # 📹 Resúmenes AI YouTubers  
 Canales: Javier Garzás, Matt Wolfe, Matthew Berman
 
+## [Matthew Berman] So AI just BROKE Video Editing... Let's talk about it.
+**Fecha:** 2026-12-09
+**URL:** https://www.youtube.com/watch?v=FKAAgghZliI
+**Video ID:** FKAAgghZliI
+
+### 📝 Resumen
+
+Matthew Berman, creador de contenido sobre IA con dos editores a tiempo completo en plantilla, analiza si la inteligencia artificial ha resuelto realmente la edición de vídeo y qué implica para la profesión. Su punto de partida es la constatación de que la forma en que su equipo edita hoy no se parece en nada a la de hace tres meses, y traza un paralelismo explícito con lo que ocurrió con la programación a finales de 2025.
+
+#### La edición agéntica no es generación de vídeo
+
+Berman delimita primero el concepto para desmontar expectativas infladas. La edición agéntica no consiste en generar vídeo sintético —ese material al que llama "AI slop"— ni en un proceso de una sola pasada en el que se entrega un bruto y sale un vídeo publicable. Lo que describe es un modelo de IA pilotando el mismo software que antes pilotaba una persona: Resolve, Premiere, FFmpeg, Remotion, Figma. El caso citado como precedente es el vídeo de lanzamiento de un modelo de Anthropic, producido íntegramente por el propio modelo escribiendo código para controlar esas herramientas, sin abrir un editor tradicional en ningún momento.
+
+En la práctica, su equipo vuelca el material y la IA detecta silencios, tomas falsas y repeticiones, y propone cortes, zooms y b-roll; después una persona revisa cada decisión. La lógica es la misma que en el desarrollo de software con agentes: la máquina hace la primera pasada mecánica y el humano ejerce de director creativo.
+
+#### Tres posturas ante el cambio
+
+El vídeo identifica tres camps enfrentados. El primero es el de los editores veteranos que sostienen que la creatividad de la edición es irreductible a un algoritmo, porque el valor no está en hacer clic sino en decidir qué mostrar, cuándo y cómo contar la historia. El segundo es el de los creadores de contenido como él, para quienes la edición es un coste —una tarea que empezó gustándole y se volvió tediosa tras cientos de vídeos— y lo que importa es publicar el mejor contenido posible lo antes posible. El tercero agrupa a quienes ven una oportunidad de ser más ambiciosos: personas que querían crear pero no superaban la curva de aprendizaje de un editor profesional y que ahora ven el acceso democratizado.
+
+#### Qué está resuelto y qué no
+
+Berman separa con precisión dos capas. La parte mecánica —arrastrar clips, ajustar keyframes, revisar fotograma a fotograma— está esencialmente resuelta. La parte creativa, decidir qué historia contar para que resuene en otras personas, no lo está en absoluto. La IA genera variaciones infinitas, pero no sabe cuál será conmovedora; reformula su datos de entrenamiento en combinaciones nuevas, sin producir ideas genuinamente inéditas. Por eso sostiene que la creatividad sigue siendo territorio humano para el futuro previsible.
+
+Matiza además que la resolución es un espectro. Sus vídeos son relativamente sencillos y procedimentales (tres o cuatro por semana, con una estructura conocida), mientras que una película como *The Odyssey*, donde cada fotograma es una decisión creativa, no está al alcance de la edición automática. Entre ambos extremos sitúa el grueso del media que se publica hoy —tutoriales, podcasts, explicativos, vídeos internos de empresa—, que sí podría quedar automatizado de extremo a extremo.
+
+#### El precedente del código y la lección de la historia
+
+El argumento central del vídeo es que este patrón ya se vivió. A finales de 2025 un modelo de Anthropic superó a los programadores humanos no solo en volumen de código sino en calidad, y la reacción mayoritaria fue anunciar el fin de la ingeniería de software. Berman nunca lo creyó: la consecuencia fue que los ingenieros dejaron de escribir código a mano y pasaron a gestionar flotas de agentes, verificar resultados y decidir la dirección del producto. Los equipos que adoptaron ese modelo envían más software que nunca.
+
+Aplica la misma lectura a la edición, que ya ha atravesado varias capas de abstracción: del montaje físico en flatbed con cinta y cuchilla, al NLE digital (Avid en 1989, después Premiere y Resolve) con timeline y deshacer, y ahora a agentes que manejan ese timeline. En cada salto hubo editores que rechazaron la nueva capa y quedaron atrás, y quienes la adoptaron consiguieron más trabajo y mejor calidad. Su conclusión es directa: quien adopte la IA sustituirá a quien no lo haga, y editar a mano puede seguir siendo una afición, pero no un método de trabajo profesional.
+
+#### Creatividad, Move 37 y el límite de lo derivado
+
+La objeción más fuerte que plantea contra su propia tesis es la de si la IA puede ser creativa. Su respuesta inicial es que toda producción de IA es derivada, y pone como ejemplo la resolución de la hipótesis de Riemann: el sistema no inventó matemáticas nuevas, sino que combinó ingredientes existentes en una estructura más compleja de lo que un humano podría manejar. Su equipo le rebate con el Move 37 de AlphaGo frente a Lee Sedol, la jugada que los comentaristas tomaron por un error y que resultó ser una de las más brillantes de la historia del juego. Berman concede que ese contraejemplo deja la pregunta abierta: podría ser creatividad genuina o simplemente complejidad inaccesible a la intuición humana.
+
+#### Jevons, puestos de trabajo y empleo junior
+
+Sobre el empleo, Berman es explícito: habrá menos editores por vídeo, porque un solo editor podrá producir mucho más. Pero invoca la paradoja de Jevons: cuando algo se abarata, se produce más. Editar más barato implica más vídeos, más canales y probablemente más editores en total, aunque contrapesa con el límite de atención disponible: se pueden fabricar un millón de vídeos al día, pero nadie va a verlos. La salida no es solo volumen, sino calidad, dedicando a pensar la historia el tiempo que antes se gastaba en el timeline.
+
+Respecto al empleo junior, el problema que reconoce es que si un senior produce diez veces más, no necesita contratar a un junior y el junior no tiene dónde aprender. Su respuesta es que todo el escalón de habilidades se eleva: el entrante edita más desde el primer día y lo que aprende del senior es criterio narrativo —qué hace que un vídeo sea interesante—, no manejo de software.
+
+#### Democratización y el horizonte de la IA como capa de abstracción
+
+Cierra con una lectura optimista del mismo fenómeno: la IA es una capa de abstracción más, como lo fueron los lenguajes de alto nivel frente al código binario. Nadie escribe binario; ahora nadie manipula clips. La consecuencia es que personas sin formación técnica pueden construir software o editar sus propios vídeos, y que el trabajo que antes no se justificaba por retorno de inversión —audiencias pequeñas, nichos— pasa a ser rentable gracias a una tecnología deflacionaria. Esta parte incluye la mención de su propio proyecto, Scarlet, una herramienta open source de edición con IA con la que se editó el propio vídeo, y de Lovable, patrocinador del episodio, como ejemplo del mismo patrón aplicado a la creación de software para negocios.
+
+### 🔗 Referencias
+
+| Recurso | Tipo | Enlace |
+|---|---|---|
+| DaVinci Resolve (Blackmagic Design) | Software de edición | https://www.blackmagicdesign.com/products/davinciresolve |
+| Adobe Premiere Pro | Software de edición | https://www.adobe.com/products/premiere.html |
+| Lovable (patrocinador) | Herramienta de creación de software | https://lovable.dev |
+| AlphaGo — Mastering the game of Go (Nature, 2016) | Artículo científico | https://www.nature.com/articles/nature16961 |
+| Paradoja de Jevons | Concepto económico | https://en.wikipedia.org/wiki/Jevons_paradox |
+| FFmpeg | Herramienta de código abierto | https://ffmpeg.org |
+| Remotion | Framework de vídeo programático | https://www.remotion.dev |
+
+---
 ## [Matthew Berman] AI News: One of the Wildest Weeks of the Year
 **Fecha:** 2026-12-05
 **URL:** https://www.youtube.com/watch?v=nWHyXioJVzQ
