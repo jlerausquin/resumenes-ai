@@ -1,6 +1,154 @@
 # 📹 Resúmenes AI YouTubers  
 Canales: Javier Garzás, Matt Wolfe, Matthew Berman
 
+## [Matthew Berman] Why Claude's Creators Deleted their Agent Instructions
+**Fecha:** 2026-12-10
+**URL:** https://www.youtube.com/watch?v=wxKtyHbCT1w
+**Video ID:** wxKtyHbCT1w
+
+### 📝 Resumen
+
+#### La tesis: borrar el prompt ya no es una herejía
+Matthew Berman arranca con el hallazgo que estructura todo el vídeo: el equipo que construye Claude Code publicó un informe en el que afirma haber eliminado el 80% de las instrucciones que daba al modelo sin que el rendimiento cayera, y recomienda a los demás hacer lo mismo. La explicación es que, a medida que los modelos mejoran, necesitan menos reglas y menos estructura porque ya saben qué hacer. De ahí se sigue una consecuencia incómoda: fórmulas heredadas como "no cometas errores" o "revisa tu trabajo dos veces" no solo sobran, sino que perjudican el resultado. Berman enmarca el asunto en tres capas que todo usuario de IA ajusta sin darse cuenta —el prompt, la memoria, el *harness* de herramientas y el contexto— y anuncia dos matices que desarrollará después: hay un caso en que las reglas estrictas sí son buenas, y hay un tipo de modelo al que la sobreespecificación todavía le ayuda.
+
+#### Lo que costaba mantener el andamiaje
+El vídeo desglosa el precio concreto de las instrucciones heredadas. Pedirle al modelo que compruebe su trabajo, algo que las versiones actuales ya hacen de forma nativa desde la generación de Opus 5, encarece una tarea alrededor de un 23% porque repite todas las llamadas a herramientas, sin ninguna ganancia de rendimiento. El caso de las tareas largas es aún más claro: en modelos anteriores, revisar acciones intermedias o añadir un agente evaluador tras cada fase de construcción compensaba la falta de fiabilidad; al llegar a Opus 4.6, el evaluador se trasladó a una única comprobación final y aun así el coste por tarea subió cerca del 90%, de nuevo sin beneficio. El mismo patrón detectó Berman en su propia práctica con la función *slash goal*, que forzaba al modelo a seguir trabajando hasta cumplir un objetivo: empezó a notar que el modelo llegaba igualmente a la meta solo con describirla en el prompt, y dejó de usarla casi sin darse cuenta. Recuerda también el caso histórico del razonamiento paso a paso, que había que pedir explícitamente hasta que quedó integrado en los modelos con cadena de pensamiento.
+
+#### Boris Cherny y la "deuda estructural" del prompt
+La base conceptual viene de Boris Cherny, creador original de Claude Code, en una charla de hace unos meses en la escuela de startups de Y Combinator. Su argumento es que herramientas y prompts se cambian constantemente porque cada modelo es distinto y lo que funcionaba con uno puede no traducirse al siguiente; con Opus 5, buena parte del *system prompt* corregía comportamientos que el modelo debería conocer y ya ejecuta por sí solo, de ahí el recorte del 80%. Cherny ofrece dos experimentos concretos: lanzar el agente con un *system prompt* propio y probar el modo simple —una variable de entorno que elimina todos los prompts de sistema, incluidos los de las herramientas— que su equipo usa como ablación para averiguar si un prompt aporta algo. El resultado que reporta es contraintuitivo y central: el modelo es ligeramente más inteligente sin esos prompts. De ahí la noción que Berman subraya, la de *deuda estructural*: cada regla se escribió para suplir una carencia de un modelo anterior, y mantenerla cuando la carencia desapareció es deuda que se paga en tokens y en interferencia.
+
+#### Lance Martin: deshobbling del harness
+El segundo soporte teórico es un artículo de Lance Martin, miembro del equipo técnico de Anthropic, titulado *Unhobbling agent harnesses*. Su tesis es que el diseño de *harnesses* debe equilibrar añadir estructura y apartarse del camino del modelo: se añaden instrucciones prescriptivas para parchear limitaciones, pero a medida que el modelo se vuelve más capaz hay que retirar la estructura que ya no ayuda. Berman extiende el argumento más allá de los *harnesses* a los prompts de usuario, al contexto y al archivo de instrucciones que muchos mantienen desde hace años. Lo conecta con la *bitter lesson* de Rich Sutton —las heurísticas escritas a mano nunca superan a un modelo que simplemente escala— y con una analogía que le parece decisiva: en los primeros años de Google había que saber operadores para buscar bien, pero Google estaba incentivado a hacer la búsqueda buena para el usuario menos hábil; los laboratorios de IA persiguen lo mismo, y por eso ser un virtuoso del prompt no es una habilidad en la que invertir tiempo.
+
+#### Convergencia: Google DeepMind, Microsoft y el harness mínimo
+Berman reúne evidencia de que no es una postura aislada de Anthropic. Un miembro del equipo de Google DeepMind relata que eliminó el 90% de su *harness*: con un conjunto propio de unos 350 tareas de programación, trabajo de conocimiento y comandos de terminal, comparó varios *harnesses* y herramientas personalizadas frente a dar al modelo únicamente acceso a *bash*, y las puntuaciones fueron las mismas mientras los tokens consumidos diferían un 40% —especificar todo salía mucho más caro que dejar que el modelo decidiera—. Su diagnóstico cualitativo: las herramientas a medida hacen que el modelo edite de una en una, consumiendo turnos y tiempo, mientras que la ruta libre paraleliza la lectura y resuelve antes. A esto suma el paper de Microsoft sobre *Freehand*, un *harness* de propósito general construido sobre una sola regla —dar al modelo un *shell*, su propia memoria y un contador, y que decida lo demás—, que en cinco dominios y tres familias de modelos frontera supera al *harness* propietario de cada modelo en las once configuraciones probadas, por 5,1 puntos de media y casi la mitad de coste. La lectura estratégica de Berman es que la mejora de los modelos erosiona la diferenciación de cualquier negocio construido sobre la debilidad actual del modelo.
+
+#### La excepción correcta: mover las reglas a código determinista
+El contrapunto lo aporta Lauren Tan, responsable de producto de Grokbot, en una charla titulada *All code is slop (except mine)*. Su propuesta no es borrar los límites, sino cambiar de soporte: cuando se corrige al agente, conviene convertir esa corrección en una comprobación determinista dentro del código en lugar de añadir otra línea al archivo de instrucciones, porque el código es reproducible y verificable al cien por cien. La analogía que usa es la del jardín: el código llegaba antes a cuentagotas —tres *pull requests* de colegas en 2024 frente a unos trescientos hoy—, cada ingeniero es ahora un equipo de cientos o miles de agentes, y el código existente funciona como el sustrato sobre el que crece lo nuevo. Por eso los atajos, el código deprecado y los anti-patrones se copian solos: son malas hierbas que se propagan si el terreno no está limpio. Berman suscribe el corolario: cualquier patrón que se quiera garantizar debe estar en una comprobación determinista, no confiado a lenguaje natural que el modelo puede olvidar.
+
+#### La otra excepción: los modelos pequeños sí agradecen la sobreespecificación
+El giro final es la advertencia que evita conclusiones precipitadas: lo que estorba a los modelos frontera ayuda a los pequeños. Si se usa un modelo abierto pequeño o uno cerrado menos capaz, todas las instrucciones manuscritas y los prompts sobreespecificados siguen mejorando el desempeño, porque en la línea temporal del rendimiento esos modelos van una o varias generaciones por detrás. De ahí una recomendación práctica poco obvia: conviene mantener archivos de instrucciones, prompts y *skills* distintos para cada modelo y familia de modelos, porque ninguno responde igual. Eso convierte a los *harnesses* multimodelo en el trabajo más difícil del sector, ya que deben diseñar contexto y memoria para cada modelo por separado; aun así, Berman sostiene que mezclar modelos en una misma tarea le ha dado mejor rendimiento a menor precio.
+
+#### Qué hacer con esto, hoy
+La receta práctica que cierra el vídeo es un calendario de olvido deliberado: cada tres o seis meses, tirar las convicciones sobre el modelo y empezar de cero, incluidos prompts, memoria y archivo de instrucciones, porque además esos archivos acumulan instrucciones contradictorias —pedir respuestas concisas y, dos versiones después, pedir más detalle— que degradan la calidad. Para usuarios cotidianos, tratarlo como construir una relación nueva con cada modelo. Para quienes construyen, dos reglas: cuestionar cada línea del *system prompt* por su coste en tokens y trasladar lo importante a comprobaciones deterministas. Y un criterio para despejar dudas: eliminar de los archivos toda formulación del tipo "haz siempre esto", "nunca hagas aquello", "revisa dos veces tu trabajo" o las instrucciones paso a paso, sustituyéndolas por el objetivo, que el modelo ya sabe descomponer. Termina insistiendo en el método: guardar copias, probar A/B y no fiarse ni de él ni de Anthropic a ciegas.
+
+### 🔗 Referencias
+
+| Referencia | Tipo | Dónde encontrarla |
+|---|---|---|
+| Informe de Anthropic sobre reducción del 80% de instrucciones en Claude Code | Informe técnico | Publicación de Anthropic |
+| Boris Cherny, creador de Claude Code (charla en YC Startup School) | Charla | Y Combinator |
+| *Unhobbling agent harnesses* (Lance Martin, Anthropic) | Artículo | Blog de Anthropic |
+| *The Bitter Lesson* (Rich Sutton) | Ensayo | Página personal de R. Sutton |
+| Claude Code (modo simple / *system prompt* configurable) | Herramienta | Anthropic |
+| Opus 4.5 / 4.6 / Opus 5 | Modelos | Anthropic |
+| Google DeepMind (evaluaciones de *harnesses* con ~350 tareas) | Investigación interna | Citada en el vídeo |
+| *Freehand* (Microsoft) | Paper + harness | Investigación de Microsoft |
+| *All code is slop (except mine)* (Lauren Tan) | Charla | AI Engineer |
+| Grokbot (Slack y Teams) | Producto | Patrocinador del vídeo |
+| Gemini 4 / Gemini CLI | Modelos y CLI | Google |
+| Codex CLI | Herramienta | OpenAI |
+
+---
+## [Matt Wolfe] Sneaky AI Breakthroughs Everybody Missed
+**Fecha:** 2026-12-09
+**URL:** https://www.youtube.com/watch?v=Bf2pAcn394M
+**Video ID:** Bf2pAcn394M
+
+### 📝 Resumen
+
+#### Simulon Spaces: tu salón convertido en decorado 3D
+Wolfe abre con Simulon, la herramienta que el mes anterior había usado para poner un gorila sobre su escritorio. La novedad es *Spaces*, una función que toma cualquier imagen, la convierte en un escenario 3D y permite grabarse dentro de él con el móvil. Muestra el ejemplo del fundador: la mitad superior del vídeo es el resultado final y la inferior la habitación real, y el detalle que destaca es el ajuste físico entre ambos mundos —el personaje pisa un charco y salpica, o al arrancar un coche las luces traseras iluminan su brazo— sin que el usuario haya escrito nada, solo pidiéndolo. Aclara que no es tiempo real: se graba, el material va a la nube y minutos después llega el vídeo procesado; su propia prueba tardó unos 28 minutos en generar el espacio. Está disponible en iPhone, el primer vídeo es gratis y a partir de ahí consume créditos, que a su juicio se gastan rápido, por lo que solo lo recomienda para clips cortos o para quien no tenga una localización digna.
+
+#### Flux 3.1: la ventaja no es generar rápido, es editar rápido
+La imagen que usó como punto de partida salió de Flux 3.1, el nuevo modelo de Black Forest Labs, que puede probarse gratis en su estudio de imágenes. Su rasgo distintivo es la velocidad: edita en torno a cuatro segundos frente a los quince o dieciséis de Nano Banana 2.1, el siguiente más rápido. Wolfe lo demuestra cronometrando peticiones y ediciones puntuales con el pincel —cambiar una palabra de un cartel, sustituir el fondo por morado neón— y confiesa una opinión poco habitual: la generación ultrarrápida le da igual, porque pasar de diez a cuatro segundos no altera su flujo de trabajo; lo que realmente le entusiasma es la velocidad de *edición*, donde cada iteración sí importa. En coste, sitúa la API en aproximadamente un centavo y medio por imagen y el triple en modo calidad, con 4K en menos de quince segundos, y añade que preferiría esperar seis segundos más por una imagen de mayor calidad.
+
+#### Zeta: aprender a jugar viendo jugar
+El siguiente hallazgo es Zeta, de un grupo de investigación chino (OpenMOSS): una IA que juega a Grand Theft Auto mirando la pantalla y pulsando botones de un mando. Su arquitectura se divide en dos piezas: una rápida que observa y elige acciones cinco veces por segundo, y un "cerebro" más lento que gestiona el seguimiento de la misión y que aprendió viendo unas 4.000 horas de partidas humanas a GTA V. En los clips se le ve deducir por sí misma cómo perder a la policía o disparar desde un helicóptero. Lo más llamativo es la transferencia: entrenada solo en GTA V, funcionó también en GTA VI, un juego que nunca había visto. Advierte de que no corre en un PC doméstico —su configuración usa ocho GPU de centro de datos— y de que por ahora solo se publican el código y las grabaciones. La reflexión que extrae es que GTA es lo más parecido al mundo real caótico que ofrece un entorno de entrenamiento, y que una IA capaz de aprender observando a humanos es justo el tipo de IA que uno querría pilotando un robot.
+
+#### Emma y Nora: el avatar que de verdad te mira
+A petición de un comentario de su audiencia, Wolfe investiga Emma AI, de Nuance Labs: una IA a la que se llama por videollamada, gratuita, en navegador y sin necesidad de cuenta. Hay dos personalidades, Emma y Nora, y en la demo conversa con Nora, que comenta su decorado, bromea sobre que ambos hacen el mismo trabajo "pero con barba" y admite que nunca ha hablado con Emma pese a compartir laboratorio. El valor técnico está en que la mayoría de avatares encadenan módulos —uno escucha, otro escribe, otro sintetiza voz, otro anima la cara—, mientras que Nuance afirma tener un único modelo que hace todo a la vez, lo que le permite reaccionar mientras el interlocutor aún habla. Citan una sincronización del 89% frente al 35% del siguiente sistema, PersonaPlex, aunque el propio Wolfe pide cautela porque son pruebas del fabricante; en su experiencia se sintió bastante natural y la sitúa en la línea de Dessa, que el mes anterior le había parecido la voz más humana que había oído. El producto sigue cerrado y no puede descargarse.
+
+#### LongCat Video Avatar 1.6 y el estado de los avatares parlantes
+Frente a lo cerrado, presenta un generador de caras parlantes descargable: LongCat Video Avatar 1.6, de Meituan. Basta una foto y una pista de audio para animar a la persona, y su ventaja es la duración: donde la mayoría se degrada al minuto, este aguanta más de diez, y además puede cantar. En la prueba ciega de Meituan, OmniHuman 2.0 quedó primero y LongCat segundo, pero por delante de HeyGen y Kling, que son de pago; este es abierto. Wolfe mantiene su escepticismo sobre el sincronizado labial —sigue notando algo que no encaja— y aporta los requisitos prácticos: unos 30 GB, dos GPU para ejecutarse, demos limitadas a uso académico y archivos disponibles en Hugging Face, por lo que recomienda leer la licencia antes de un uso comercial.
+
+#### Ronda rápida: del objeto 3D al mundo navegable
+En cuatro pinceladas repasa herramientas de generación espacial. Hi3D 3.6 —el antiguo Hunyuan 3D de Tencent— convierte una imagen en un modelo 3D de hasta dos millones de caras y exporta a impresión 3D y motores de juego; es API de pago, no abierta, a alrededor de un dólar por modelo, y está pensada para personajes y atrezo, no para piezas que exijan medidas exactas. Combinada con Flux, permite montar reparto y decorado propios, pero solo genera objetos; para mundos enteros está Abot World, del equipo de mapas de Alibaba, con demo en navegador donde el texto modifica el entorno y los efectos persisten —el suelo queda chamuscado tras un hechizo de fuego—. No pudo probarlo por exigir un número de teléfono chino: la versión pequeña es abierta y corre a unos 20 fotogramas por segundo en una RTX 5090, la grande añade sonido pero requiere hardware de centro de datos, y las métricas de física fueron evaluadas por otra IA solo contra sus propios modelos. Cierra el bloque con el proyecto de NVIDIA *A Mesh to Remember*, que pinta vídeo realista sobre una malla 3D fija para que lo que se ve permanezca en su sitio —un cajón reabierto contiene lo mismo, un tranvía que regresa es el mismo tranvía—, por ahora solo un artículo sin código; y con Vision S2, del equipo de investigación de Tether, un modelo visual pequeño que lee documentos y responde sobre fotos sin internet, gratis en Hugging Face y GitHub, que ocupa poco más de un gigabyte en un Galaxy S26 Plus y empata con modelos del doble de tamaño gracias a eliminar idiomas de alfabetos no latinos.
+
+#### Robots: navegar sin mapa y ser el robot desde fuera
+Cierra con dos aproximaciones a la robótica. LightNav 0.5, de Light Origins, es el módulo que decide a dónde ir y es de código abierto: recibe indicaciones de texto giro a giro, como las de un navegador, y resuelve el resto con sus cámaras, sin mapa detallado, tanto en ciudad como en interiores de supermercado, garaje o centro comercial. Su punto fuerte es que nunca se entrenó en el mundo real, sino en más de diez mil mundos virtuales generados por código, y que un solo modelo sirve para humanoide, coche teledirigido, barco y dron; Wolfe advierte que los resultados son los *benchmarks* de la propia empresa y que no se detalla el hardware necesario. En el extremo opuesto está Unitree Avatar Embedded v3: una persona con sensores de movimiento controla un humanoide que copia su cuerpo —patadas, giros, volteretas— y que en el vídeo boxea con alguien disfrazado de oso. La empresa declara 99,8% de sincronización con 80 milisegundos de retraso, sin explicar cómo lo mide y sin pruebas externas. El motivo declarado es doble: trabajo remoto y, sobre todo, recogida de datos, porque cada minuto de teleoperación queda registrado como ejemplo de cómo hacer la tarea y alimenta después a las versiones autónomas. Wolfe conecta las tres piezas del vídeo —una IA que aprende de ver jugar, robots que aprenden en mundos inventados, humanos que enseñan con el cuerpo— y concluye que, sumadas, la utilidad robótica puede llegar antes de lo que el consenso espera.
+
+### 🔗 Referencias
+
+| Referencia | Tipo | Dónde encontrarla |
+|---|---|---|
+| Simulon (función Spaces) | Producto | App para iPhone |
+| Flux 3.1 (Black Forest Labs) | Modelo de imagen | Estudio de imágenes de Black Forest Labs |
+| Nano Banana 2.1 | Modelo de imagen | Plataforma de Google |
+| Zeta / OpenMOSS | Investigación + código | Publicación y repositorio del grupo |
+| Grand Theft Auto V / VI (Rockstar) | Videojuego | rockstargames.com |
+| Emma AI / Nora (Nuance Labs) | Producto cerrado | Web de Nuance Labs |
+| PersonaPlex | Sistema de voz/avatar | Referencia comparativa citada en el vídeo |
+| Dessa | Producto de voz | Mencionado en vídeo previo del canal |
+| LongCat Video Avatar 1.6 (Meituan) | Modelo abierto | Hugging Face |
+| OmniHuman 2.0 | Modelo de avatar | ByteDance |
+| HeyGen / Kling | Productos de vídeo | Respectivos sitios oficiales |
+| Hi3D 3.6 (Tencent, ex-Hunyuan3D) | API de pago | Plataforma de Tencent |
+| Abot World (Alibaba, equipo de mapas) | Demo / modelo | Demo web + versión pequeña abierta |
+| *A Mesh to Remember* (NVIDIA) | Paper | Investigación de NVIDIA |
+| Vision S2 (Tether) | Modelo abierto | Hugging Face y GitHub |
+| LightNav 0.5 (Light Origins) | Código abierto | Repositorio del proyecto |
+| Unitree Avatar Embedded v3 | Producto / teleoperación | Unitree |
+| FutureTools (boletín de Matt Wolfe) | Recurso | futuretools.io |
+
+---
+## [Javier Garzás] La IA deja ATRÁS al Product Manager Tradicional: las 9 cosas que te van a pedir en 2027
+**Fecha:** 2026-12-09
+**URL:** https://www.youtube.com/watch?v=5eXJgkE77w4
+**Video ID:** 5eXJgkE77w4
+
+### 📝 Resumen
+
+#### El cambio de marco: el cuello de botella ya no es escribir código
+Javier Garzás arranca contraponiendo el punto de partida de 2026 con el de su cierre: el año empezó con la convicción de que solo los perfiles técnicos creaban software, con equipos cien por cien humanos y con escepticismo sobre que una IA pudiera programar; termina con equipos híbridos de personas y agentes, con perfiles no técnicos —product managers, product owners, jefes de proyecto— generando software, y con la idea de que escribir código a mano se ha convertido en el cuello de botella. Recuerda que él ya lo anticipó en 2024 con charlas en las que niños construían pequeños videojuegos, y menciona como corroboración los datos públicos de grandes tecnológicas y la prédica continua de referentes del desarrollo como Uncle Bob. La consecuencia central es que, si el código lo pone la IA, cambia el ciclo de vida completo del producto digital, y eso responsabiliza directamente a quien lidera producto: ya no necesita escribir líneas de código, pero sí necesita ser capaz de obtenerlas de un modelo.
+
+#### 1. Evaluar lo que no es determinista: la competencia de Evals
+El primer consejo es aprender a testear y validar aplicaciones que responden mediante un LLM. Pone como ejemplo a Leia, el asistente conversacional entrenado con los 3.000 posts del blog y todos los vídeos del canal que atiende a los visitantes de su web. El punto técnico es que ese tipo de aplicación no es determinista: dos respuestas distintas pueden ser ambas correctas, y algunas pueden ser errores, algo que rompe el esquema del testing clásico de entrada y salida que él mismo practicó durante años. Al área que se ocupa de este testeo funcional la llama *Evals*, y sostiene que está escalando posiciones en las ofertas de empleo hasta colarse entre las diez competencias más solicitadas para el rol de product manager. Cuenta que en su propio caso revisan manualmente conjuntos de conversaciones —casi dos mil— como parte del proceso de evaluación, y que esa responsabilidad cae de lleno sobre el IA Product Manager.
+
+#### 2. Discovery clásico, acelerado y con agentes sintéticos
+El segundo bloque recupera el Discovery —descubrir problemas que merecen la pena y que la organización puede resolver de forma viable— y señala que se vuelve más crítico cuanto más se comprime el ciclo: donde antes había sprints de semanas, ahora hay iteraciones de días que en algunos marcos ya ni se llaman sprints. Recomienda dominar las técnicas clásicas (personas, value proposition canvas, modelo Kano) y potenciarlas con soporte de IA, pero reserva la parte más novedosa para el *discovery sintético*: sustituir la validación con *friends and family* y grupos beta humanos por bots con personalidad, contexto laboral y motivaciones definidas que simulan personas reales. La ventaja que describe es de coste y velocidad: probar una funcionalidad con cientos de agentes antes de llevarla a producción resulta más barato que exponerla a usuarios reales y más fiable que la intuición del equipo.
+
+#### 3. Metodologías nacidas de que el código lo escriba una IA
+El tercer consejo es que el cambio de quién escribe el código obliga a cambiar cómo se organiza el trabajo, y que eso deja obsoleto el Scrum tradicional. Cita como ejemplo que AWS sustituyó el sprint por *bolts* de duración máxima de días y idealmente de horas, y menciona el trasfondo de SDD (spec-driven development): cómo redactar una especificación para algo que va a ejecutar una IA, qué riesgos tiene y cómo refinarla mediante la noción de *intent*. Su conclusión es que quien lidere producto debe conocer los nuevos marcos, metodologías y ciclos de vida que están apareciendo para el desarrollo asistido por agentes, sin aferrarse al vocabulario del pasado.
+
+#### 4. Coordinar equipos híbridos de humanos y agentes
+El cuarto aprendizaje es la coordinación de equipos formados por personas y agentes de IA. Aporta un dato de Anthropic: en sus propias sesiones, los agentes pasan alrededor del ochenta por ciento del tiempo esperando instrucciones humanas, de modo que el freno actual son las personas. La competencia, por tanto, no consiste en apartarse, sino en supervisar sin bloquear: definir qué hace cada agente, validar su trabajo y evitar convertirse en el embudo. Ilustra la escala con su propia experiencia en 233 Academy, donde se manejan más de veinte agentes de IA por persona, y subraya que los agentes no se coordinan bien entre ellos, lo que convierte esa orquestación en uno de los retos abiertos del momento.
+
+#### 5. Perder el miedo a las herramientas de desarrollador
+El quinto consejo ataca un sesgo cultural: asociar herramientas como Claude Code, Codex o Cursor con programación densa y, por tanto, con algo ajeno a un perfil de producto. Garzás sostiene que ese miedo hay que eliminarlo y salir de la IA de navegador, porque estos entornos trabajan sobre los ficheros locales del ordenador y el sistema operativo, lo que multiplica lo que se puede pedir. Relata que alrededor del noventa por ciento de su tiempo de escritorio lo pasa en Claude Code, y no solo para desarrollar: también para montar los vídeos del canal, fusionar hojas de cálculo y PDFs, generar JSON o escribir scripts que él mismo no sabría construir. Aclara que no son modelos locales —el LLM sigue en la nube—, sino una interfaz mucho menos limitada que el chat, y respalda la idea con otro dato de Anthropic: cuarenta y cuatro de cada cien sesiones de Claude Code ya no son para programar.
+
+#### 6 y 7. Abandonar el rol clásico y reforzar las bases que sobreviven
+El sexto consejo es directo: si se ocupa un rol clásico —product manager que mueve Jira y redacta actas, scrum master o product owner tradicional— conviene abandonarlo cuanto antes, porque el mercado se está reorganizando en torno a tres figuras: el *IA Product Manager* (el PM de siempre con IA para todas sus competencias, incluida la evaluación), el *IA Engineer* (cercano al antiguo desarrollo) y el *FDE* o ingeniero de implantación, más próximo al consultor que despliega herramientas de IA. Para sustentarlo remite a un estudio propio del panorama laboral y a un "radar de competencias" que ordena lo que piden las ofertas. El séptimo consejo matiza que no todo es novedad: en ese radar, el top ten de lo más solicitado en ofertas estadounidenses lo encabezan estrategia y roadmap, y comunicación, incluso por delante de Evals o de la coordinación de agentes, de modo que conviene consolidarse en esas bases clásicas que se potencian en lugar de extinguirse.
+
+#### 8 y 9. Comunidad y ponerse a construir software ya
+El octavo consejo es no ir solo: la velocidad de cambio hace imposible acumular experiencia propia sobre todo lo que pasa, así que membresías, comunidades y foros —como la comunidad de más de quinientos profesionales de 233 Academy— funcionan como atajo para validar aprendizajes y errores ajenos. El noveno cierra con la llamada a la acción más práctica: crear software ya, automatizar procesos internos, dejar de abrir hojas de cálculo y conectar bases de datos de facturación o email marketing a la IA para producir dashboards y pequeñas aplicaciones que se conviertan en la interfaz de trabajo diaria. Aclara el alcance para evitar la parálisis: no se trata de lanzar productos a millones de usuarios ni de discutir mantenibilidad y escalabilidad, sino de saber automatizar el propio trabajo y el del equipo. Ese es el sentido último del mensaje: romper la especialización estrecha y aceptar un perfil más multifuncional —un poco de diseño, un poco de programación, un poco de testing— porque, para la gran mayoría de tareas que cambian la vida cotidiana de un equipo, no hace falta entender el código que hay detrás.
+
+### 🔗 Referencias
+
+| Referencia | Tipo | Dónde encontrarla |
+|---|---|---|
+| Leia, asistente de IA del autor | Producto | Botón de WhatsApp en javiergarzas.com |
+| *Irremplazable en la era de la IA* (Javier Garzás) | Libro | Enlazado en la descripción del vídeo |
+| Radar de competencias / estudio del panorama laboral | Informe | Enlazado en la descripción del vídeo |
+| 233 Academy | Comunidad / formación | Web del autor |
+| Claude Code (Anthropic) | Herramienta | Anthropic |
+| Codex (OpenAI) / Cursor | Herramientas | Respectivos sitios oficiales |
+| *Bolts* de AWS (sustituto del sprint) | Marco de trabajo | Documentación de AWS |
+| SDD / *intent* (spec-driven development) | Metodología | Vídeos previos del canal |
+| Value Proposition Canvas, modelo Kano, personas | Técnicas de Discovery | Bibliografía clásica de producto |
+| Uncle Bob (Robert C. Martin), datos de Meta y Sonos | Fuentes citadas | Canal de X de Uncle Bob / informes públicos |
+
+---
 ## [Matthew Berman] So AI just BROKE Video Editing... Let's talk about it.
 **Fecha:** 2026-12-09
 **URL:** https://www.youtube.com/watch?v=FKAAgghZliI

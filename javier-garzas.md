@@ -1,5 +1,52 @@
 # 📹 Resúmenes — Javier Garzás
 
+## [Javier Garzás] La IA deja ATRÁS al Product Manager Tradicional: las 9 cosas que te van a pedir en 2027
+**Fecha:** 2026-12-09
+**URL:** https://www.youtube.com/watch?v=5eXJgkE77w4
+**Video ID:** 5eXJgkE77w4
+
+### 📝 Resumen
+
+#### El cambio de marco: el cuello de botella ya no es escribir código
+Javier Garzás arranca contraponiendo el punto de partida de 2026 con el de su cierre: el año empezó con la convicción de que solo los perfiles técnicos creaban software, con equipos cien por cien humanos y con escepticismo sobre que una IA pudiera programar; termina con equipos híbridos de personas y agentes, con perfiles no técnicos —product managers, product owners, jefes de proyecto— generando software, y con la idea de que escribir código a mano se ha convertido en el cuello de botella. Recuerda que él ya lo anticipó en 2024 con charlas en las que niños construían pequeños videojuegos, y menciona como corroboración los datos públicos de grandes tecnológicas y la prédica continua de referentes del desarrollo como Uncle Bob. La consecuencia central es que, si el código lo pone la IA, cambia el ciclo de vida completo del producto digital, y eso responsabiliza directamente a quien lidera producto: ya no necesita escribir líneas de código, pero sí necesita ser capaz de obtenerlas de un modelo.
+
+#### 1. Evaluar lo que no es determinista: la competencia de Evals
+El primer consejo es aprender a testear y validar aplicaciones que responden mediante un LLM. Pone como ejemplo a Leia, el asistente conversacional entrenado con los 3.000 posts del blog y todos los vídeos del canal que atiende a los visitantes de su web. El punto técnico es que ese tipo de aplicación no es determinista: dos respuestas distintas pueden ser ambas correctas, y algunas pueden ser errores, algo que rompe el esquema del testing clásico de entrada y salida que él mismo practicó durante años. Al área que se ocupa de este testeo funcional la llama *Evals*, y sostiene que está escalando posiciones en las ofertas de empleo hasta colarse entre las diez competencias más solicitadas para el rol de product manager. Cuenta que en su propio caso revisan manualmente conjuntos de conversaciones —casi dos mil— como parte del proceso de evaluación, y que esa responsabilidad cae de lleno sobre el IA Product Manager.
+
+#### 2. Discovery clásico, acelerado y con agentes sintéticos
+El segundo bloque recupera el Discovery —descubrir problemas que merecen la pena y que la organización puede resolver de forma viable— y señala que se vuelve más crítico cuanto más se comprime el ciclo: donde antes había sprints de semanas, ahora hay iteraciones de días que en algunos marcos ya ni se llaman sprints. Recomienda dominar las técnicas clásicas (personas, value proposition canvas, modelo Kano) y potenciarlas con soporte de IA, pero reserva la parte más novedosa para el *discovery sintético*: sustituir la validación con *friends and family* y grupos beta humanos por bots con personalidad, contexto laboral y motivaciones definidas que simulan personas reales. La ventaja que describe es de coste y velocidad: probar una funcionalidad con cientos de agentes antes de llevarla a producción resulta más barato que exponerla a usuarios reales y más fiable que la intuición del equipo.
+
+#### 3. Metodologías nacidas de que el código lo escriba una IA
+El tercer consejo es que el cambio de quién escribe el código obliga a cambiar cómo se organiza el trabajo, y que eso deja obsoleto el Scrum tradicional. Cita como ejemplo que AWS sustituyó el sprint por *bolts* de duración máxima de días y idealmente de horas, y menciona el trasfondo de SDD (spec-driven development): cómo redactar una especificación para algo que va a ejecutar una IA, qué riesgos tiene y cómo refinarla mediante la noción de *intent*. Su conclusión es que quien lidere producto debe conocer los nuevos marcos, metodologías y ciclos de vida que están apareciendo para el desarrollo asistido por agentes, sin aferrarse al vocabulario del pasado.
+
+#### 4. Coordinar equipos híbridos de humanos y agentes
+El cuarto aprendizaje es la coordinación de equipos formados por personas y agentes de IA. Aporta un dato de Anthropic: en sus propias sesiones, los agentes pasan alrededor del ochenta por ciento del tiempo esperando instrucciones humanas, de modo que el freno actual son las personas. La competencia, por tanto, no consiste en apartarse, sino en supervisar sin bloquear: definir qué hace cada agente, validar su trabajo y evitar convertirse en el embudo. Ilustra la escala con su propia experiencia en 233 Academy, donde se manejan más de veinte agentes de IA por persona, y subraya que los agentes no se coordinan bien entre ellos, lo que convierte esa orquestación en uno de los retos abiertos del momento.
+
+#### 5. Perder el miedo a las herramientas de desarrollador
+El quinto consejo ataca un sesgo cultural: asociar herramientas como Claude Code, Codex o Cursor con programación densa y, por tanto, con algo ajeno a un perfil de producto. Garzás sostiene que ese miedo hay que eliminarlo y salir de la IA de navegador, porque estos entornos trabajan sobre los ficheros locales del ordenador y el sistema operativo, lo que multiplica lo que se puede pedir. Relata que alrededor del noventa por ciento de su tiempo de escritorio lo pasa en Claude Code, y no solo para desarrollar: también para montar los vídeos del canal, fusionar hojas de cálculo y PDFs, generar JSON o escribir scripts que él mismo no sabría construir. Aclara que no son modelos locales —el LLM sigue en la nube—, sino una interfaz mucho menos limitada que el chat, y respalda la idea con otro dato de Anthropic: cuarenta y cuatro de cada cien sesiones de Claude Code ya no son para programar.
+
+#### 6 y 7. Abandonar el rol clásico y reforzar las bases que sobreviven
+El sexto consejo es directo: si se ocupa un rol clásico —product manager que mueve Jira y redacta actas, scrum master o product owner tradicional— conviene abandonarlo cuanto antes, porque el mercado se está reorganizando en torno a tres figuras: el *IA Product Manager* (el PM de siempre con IA para todas sus competencias, incluida la evaluación), el *IA Engineer* (cercano al antiguo desarrollo) y el *FDE* o ingeniero de implantación, más próximo al consultor que despliega herramientas de IA. Para sustentarlo remite a un estudio propio del panorama laboral y a un "radar de competencias" que ordena lo que piden las ofertas. El séptimo consejo matiza que no todo es novedad: en ese radar, el top ten de lo más solicitado en ofertas estadounidenses lo encabezan estrategia y roadmap, y comunicación, incluso por delante de Evals o de la coordinación de agentes, de modo que conviene consolidarse en esas bases clásicas que se potencian en lugar de extinguirse.
+
+#### 8 y 9. Comunidad y ponerse a construir software ya
+El octavo consejo es no ir solo: la velocidad de cambio hace imposible acumular experiencia propia sobre todo lo que pasa, así que membresías, comunidades y foros —como la comunidad de más de quinientos profesionales de 233 Academy— funcionan como atajo para validar aprendizajes y errores ajenos. El noveno cierra con la llamada a la acción más práctica: crear software ya, automatizar procesos internos, dejar de abrir hojas de cálculo y conectar bases de datos de facturación o email marketing a la IA para producir dashboards y pequeñas aplicaciones que se conviertan en la interfaz de trabajo diaria. Aclara el alcance para evitar la parálisis: no se trata de lanzar productos a millones de usuarios ni de discutir mantenibilidad y escalabilidad, sino de saber automatizar el propio trabajo y el del equipo. Ese es el sentido último del mensaje: romper la especialización estrecha y aceptar un perfil más multifuncional —un poco de diseño, un poco de programación, un poco de testing— porque, para la gran mayoría de tareas que cambian la vida cotidiana de un equipo, no hace falta entender el código que hay detrás.
+
+### 🔗 Referencias
+
+| Referencia | Tipo | Dónde encontrarla |
+|---|---|---|
+| Leia, asistente de IA del autor | Producto | Botón de WhatsApp en javiergarzas.com |
+| *Irremplazable en la era de la IA* (Javier Garzás) | Libro | Enlazado en la descripción del vídeo |
+| Radar de competencias / estudio del panorama laboral | Informe | Enlazado en la descripción del vídeo |
+| 233 Academy | Comunidad / formación | Web del autor |
+| Claude Code (Anthropic) | Herramienta | Anthropic |
+| Codex (OpenAI) / Cursor | Herramientas | Respectivos sitios oficiales |
+| *Bolts* de AWS (sustituto del sprint) | Marco de trabajo | Documentación de AWS |
+| SDD / *intent* (spec-driven development) | Metodología | Vídeos previos del canal |
+| Value Proposition Canvas, modelo Kano, personas | Técnicas de Discovery | Bibliografía clásica de producto |
+| Uncle Bob (Robert C. Martin), datos de Meta y Sonos | Fuentes citadas | Canal de X de Uncle Bob / informes públicos |
+
+---
 ## [Javier Garzás] Sin reuniones ni informes, y broncas en público: así gestiona Jensen Huang. ¿HÉROE o villano?
 **Fecha:** 2026-12-02
 **URL:** https://www.youtube.com/watch?v=yg9TQDEZDm8

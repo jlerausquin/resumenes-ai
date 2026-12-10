@@ -1,5 +1,54 @@
 # 📹 Resúmenes — Matthew Berman
 
+## [Matthew Berman] Why Claude's Creators Deleted their Agent Instructions
+**Fecha:** 2026-12-10
+**URL:** https://www.youtube.com/watch?v=wxKtyHbCT1w
+**Video ID:** wxKtyHbCT1w
+
+### 📝 Resumen
+
+#### La tesis: borrar el prompt ya no es una herejía
+Matthew Berman arranca con el hallazgo que estructura todo el vídeo: el equipo que construye Claude Code publicó un informe en el que afirma haber eliminado el 80% de las instrucciones que daba al modelo sin que el rendimiento cayera, y recomienda a los demás hacer lo mismo. La explicación es que, a medida que los modelos mejoran, necesitan menos reglas y menos estructura porque ya saben qué hacer. De ahí se sigue una consecuencia incómoda: fórmulas heredadas como "no cometas errores" o "revisa tu trabajo dos veces" no solo sobran, sino que perjudican el resultado. Berman enmarca el asunto en tres capas que todo usuario de IA ajusta sin darse cuenta —el prompt, la memoria, el *harness* de herramientas y el contexto— y anuncia dos matices que desarrollará después: hay un caso en que las reglas estrictas sí son buenas, y hay un tipo de modelo al que la sobreespecificación todavía le ayuda.
+
+#### Lo que costaba mantener el andamiaje
+El vídeo desglosa el precio concreto de las instrucciones heredadas. Pedirle al modelo que compruebe su trabajo, algo que las versiones actuales ya hacen de forma nativa desde la generación de Opus 5, encarece una tarea alrededor de un 23% porque repite todas las llamadas a herramientas, sin ninguna ganancia de rendimiento. El caso de las tareas largas es aún más claro: en modelos anteriores, revisar acciones intermedias o añadir un agente evaluador tras cada fase de construcción compensaba la falta de fiabilidad; al llegar a Opus 4.6, el evaluador se trasladó a una única comprobación final y aun así el coste por tarea subió cerca del 90%, de nuevo sin beneficio. El mismo patrón detectó Berman en su propia práctica con la función *slash goal*, que forzaba al modelo a seguir trabajando hasta cumplir un objetivo: empezó a notar que el modelo llegaba igualmente a la meta solo con describirla en el prompt, y dejó de usarla casi sin darse cuenta. Recuerda también el caso histórico del razonamiento paso a paso, que había que pedir explícitamente hasta que quedó integrado en los modelos con cadena de pensamiento.
+
+#### Boris Cherny y la "deuda estructural" del prompt
+La base conceptual viene de Boris Cherny, creador original de Claude Code, en una charla de hace unos meses en la escuela de startups de Y Combinator. Su argumento es que herramientas y prompts se cambian constantemente porque cada modelo es distinto y lo que funcionaba con uno puede no traducirse al siguiente; con Opus 5, buena parte del *system prompt* corregía comportamientos que el modelo debería conocer y ya ejecuta por sí solo, de ahí el recorte del 80%. Cherny ofrece dos experimentos concretos: lanzar el agente con un *system prompt* propio y probar el modo simple —una variable de entorno que elimina todos los prompts de sistema, incluidos los de las herramientas— que su equipo usa como ablación para averiguar si un prompt aporta algo. El resultado que reporta es contraintuitivo y central: el modelo es ligeramente más inteligente sin esos prompts. De ahí la noción que Berman subraya, la de *deuda estructural*: cada regla se escribió para suplir una carencia de un modelo anterior, y mantenerla cuando la carencia desapareció es deuda que se paga en tokens y en interferencia.
+
+#### Lance Martin: deshobbling del harness
+El segundo soporte teórico es un artículo de Lance Martin, miembro del equipo técnico de Anthropic, titulado *Unhobbling agent harnesses*. Su tesis es que el diseño de *harnesses* debe equilibrar añadir estructura y apartarse del camino del modelo: se añaden instrucciones prescriptivas para parchear limitaciones, pero a medida que el modelo se vuelve más capaz hay que retirar la estructura que ya no ayuda. Berman extiende el argumento más allá de los *harnesses* a los prompts de usuario, al contexto y al archivo de instrucciones que muchos mantienen desde hace años. Lo conecta con la *bitter lesson* de Rich Sutton —las heurísticas escritas a mano nunca superan a un modelo que simplemente escala— y con una analogía que le parece decisiva: en los primeros años de Google había que saber operadores para buscar bien, pero Google estaba incentivado a hacer la búsqueda buena para el usuario menos hábil; los laboratorios de IA persiguen lo mismo, y por eso ser un virtuoso del prompt no es una habilidad en la que invertir tiempo.
+
+#### Convergencia: Google DeepMind, Microsoft y el harness mínimo
+Berman reúne evidencia de que no es una postura aislada de Anthropic. Un miembro del equipo de Google DeepMind relata que eliminó el 90% de su *harness*: con un conjunto propio de unos 350 tareas de programación, trabajo de conocimiento y comandos de terminal, comparó varios *harnesses* y herramientas personalizadas frente a dar al modelo únicamente acceso a *bash*, y las puntuaciones fueron las mismas mientras los tokens consumidos diferían un 40% —especificar todo salía mucho más caro que dejar que el modelo decidiera—. Su diagnóstico cualitativo: las herramientas a medida hacen que el modelo edite de una en una, consumiendo turnos y tiempo, mientras que la ruta libre paraleliza la lectura y resuelve antes. A esto suma el paper de Microsoft sobre *Freehand*, un *harness* de propósito general construido sobre una sola regla —dar al modelo un *shell*, su propia memoria y un contador, y que decida lo demás—, que en cinco dominios y tres familias de modelos frontera supera al *harness* propietario de cada modelo en las once configuraciones probadas, por 5,1 puntos de media y casi la mitad de coste. La lectura estratégica de Berman es que la mejora de los modelos erosiona la diferenciación de cualquier negocio construido sobre la debilidad actual del modelo.
+
+#### La excepción correcta: mover las reglas a código determinista
+El contrapunto lo aporta Lauren Tan, responsable de producto de Grokbot, en una charla titulada *All code is slop (except mine)*. Su propuesta no es borrar los límites, sino cambiar de soporte: cuando se corrige al agente, conviene convertir esa corrección en una comprobación determinista dentro del código en lugar de añadir otra línea al archivo de instrucciones, porque el código es reproducible y verificable al cien por cien. La analogía que usa es la del jardín: el código llegaba antes a cuentagotas —tres *pull requests* de colegas en 2024 frente a unos trescientos hoy—, cada ingeniero es ahora un equipo de cientos o miles de agentes, y el código existente funciona como el sustrato sobre el que crece lo nuevo. Por eso los atajos, el código deprecado y los anti-patrones se copian solos: son malas hierbas que se propagan si el terreno no está limpio. Berman suscribe el corolario: cualquier patrón que se quiera garantizar debe estar en una comprobación determinista, no confiado a lenguaje natural que el modelo puede olvidar.
+
+#### La otra excepción: los modelos pequeños sí agradecen la sobreespecificación
+El giro final es la advertencia que evita conclusiones precipitadas: lo que estorba a los modelos frontera ayuda a los pequeños. Si se usa un modelo abierto pequeño o uno cerrado menos capaz, todas las instrucciones manuscritas y los prompts sobreespecificados siguen mejorando el desempeño, porque en la línea temporal del rendimiento esos modelos van una o varias generaciones por detrás. De ahí una recomendación práctica poco obvia: conviene mantener archivos de instrucciones, prompts y *skills* distintos para cada modelo y familia de modelos, porque ninguno responde igual. Eso convierte a los *harnesses* multimodelo en el trabajo más difícil del sector, ya que deben diseñar contexto y memoria para cada modelo por separado; aun así, Berman sostiene que mezclar modelos en una misma tarea le ha dado mejor rendimiento a menor precio.
+
+#### Qué hacer con esto, hoy
+La receta práctica que cierra el vídeo es un calendario de olvido deliberado: cada tres o seis meses, tirar las convicciones sobre el modelo y empezar de cero, incluidos prompts, memoria y archivo de instrucciones, porque además esos archivos acumulan instrucciones contradictorias —pedir respuestas concisas y, dos versiones después, pedir más detalle— que degradan la calidad. Para usuarios cotidianos, tratarlo como construir una relación nueva con cada modelo. Para quienes construyen, dos reglas: cuestionar cada línea del *system prompt* por su coste en tokens y trasladar lo importante a comprobaciones deterministas. Y un criterio para despejar dudas: eliminar de los archivos toda formulación del tipo "haz siempre esto", "nunca hagas aquello", "revisa dos veces tu trabajo" o las instrucciones paso a paso, sustituyéndolas por el objetivo, que el modelo ya sabe descomponer. Termina insistiendo en el método: guardar copias, probar A/B y no fiarse ni de él ni de Anthropic a ciegas.
+
+### 🔗 Referencias
+
+| Referencia | Tipo | Dónde encontrarla |
+|---|---|---|
+| Informe de Anthropic sobre reducción del 80% de instrucciones en Claude Code | Informe técnico | Publicación de Anthropic |
+| Boris Cherny, creador de Claude Code (charla en YC Startup School) | Charla | Y Combinator |
+| *Unhobbling agent harnesses* (Lance Martin, Anthropic) | Artículo | Blog de Anthropic |
+| *The Bitter Lesson* (Rich Sutton) | Ensayo | Página personal de R. Sutton |
+| Claude Code (modo simple / *system prompt* configurable) | Herramienta | Anthropic |
+| Opus 4.5 / 4.6 / Opus 5 | Modelos | Anthropic |
+| Google DeepMind (evaluaciones de *harnesses* con ~350 tareas) | Investigación interna | Citada en el vídeo |
+| *Freehand* (Microsoft) | Paper + harness | Investigación de Microsoft |
+| *All code is slop (except mine)* (Lauren Tan) | Charla | AI Engineer |
+| Grokbot (Slack y Teams) | Producto | Patrocinador del vídeo |
+| Gemini 4 / Gemini CLI | Modelos y CLI | Google |
+| Codex CLI | Herramienta | OpenAI |
+
+---
 ## [Matthew Berman] So AI just BROKE Video Editing... Let's talk about it.
 **Fecha:** 2026-12-09
 **URL:** https://www.youtube.com/watch?v=FKAAgghZliI

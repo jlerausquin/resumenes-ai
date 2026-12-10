@@ -1,5 +1,57 @@
 # 📹 Resúmenes — Matt Wolfe
 
+## [Matt Wolfe] Sneaky AI Breakthroughs Everybody Missed
+**Fecha:** 2026-12-09
+**URL:** https://www.youtube.com/watch?v=Bf2pAcn394M
+**Video ID:** Bf2pAcn394M
+
+### 📝 Resumen
+
+#### Simulon Spaces: tu salón convertido en decorado 3D
+Wolfe abre con Simulon, la herramienta que el mes anterior había usado para poner un gorila sobre su escritorio. La novedad es *Spaces*, una función que toma cualquier imagen, la convierte en un escenario 3D y permite grabarse dentro de él con el móvil. Muestra el ejemplo del fundador: la mitad superior del vídeo es el resultado final y la inferior la habitación real, y el detalle que destaca es el ajuste físico entre ambos mundos —el personaje pisa un charco y salpica, o al arrancar un coche las luces traseras iluminan su brazo— sin que el usuario haya escrito nada, solo pidiéndolo. Aclara que no es tiempo real: se graba, el material va a la nube y minutos después llega el vídeo procesado; su propia prueba tardó unos 28 minutos en generar el espacio. Está disponible en iPhone, el primer vídeo es gratis y a partir de ahí consume créditos, que a su juicio se gastan rápido, por lo que solo lo recomienda para clips cortos o para quien no tenga una localización digna.
+
+#### Flux 3.1: la ventaja no es generar rápido, es editar rápido
+La imagen que usó como punto de partida salió de Flux 3.1, el nuevo modelo de Black Forest Labs, que puede probarse gratis en su estudio de imágenes. Su rasgo distintivo es la velocidad: edita en torno a cuatro segundos frente a los quince o dieciséis de Nano Banana 2.1, el siguiente más rápido. Wolfe lo demuestra cronometrando peticiones y ediciones puntuales con el pincel —cambiar una palabra de un cartel, sustituir el fondo por morado neón— y confiesa una opinión poco habitual: la generación ultrarrápida le da igual, porque pasar de diez a cuatro segundos no altera su flujo de trabajo; lo que realmente le entusiasma es la velocidad de *edición*, donde cada iteración sí importa. En coste, sitúa la API en aproximadamente un centavo y medio por imagen y el triple en modo calidad, con 4K en menos de quince segundos, y añade que preferiría esperar seis segundos más por una imagen de mayor calidad.
+
+#### Zeta: aprender a jugar viendo jugar
+El siguiente hallazgo es Zeta, de un grupo de investigación chino (OpenMOSS): una IA que juega a Grand Theft Auto mirando la pantalla y pulsando botones de un mando. Su arquitectura se divide en dos piezas: una rápida que observa y elige acciones cinco veces por segundo, y un "cerebro" más lento que gestiona el seguimiento de la misión y que aprendió viendo unas 4.000 horas de partidas humanas a GTA V. En los clips se le ve deducir por sí misma cómo perder a la policía o disparar desde un helicóptero. Lo más llamativo es la transferencia: entrenada solo en GTA V, funcionó también en GTA VI, un juego que nunca había visto. Advierte de que no corre en un PC doméstico —su configuración usa ocho GPU de centro de datos— y de que por ahora solo se publican el código y las grabaciones. La reflexión que extrae es que GTA es lo más parecido al mundo real caótico que ofrece un entorno de entrenamiento, y que una IA capaz de aprender observando a humanos es justo el tipo de IA que uno querría pilotando un robot.
+
+#### Emma y Nora: el avatar que de verdad te mira
+A petición de un comentario de su audiencia, Wolfe investiga Emma AI, de Nuance Labs: una IA a la que se llama por videollamada, gratuita, en navegador y sin necesidad de cuenta. Hay dos personalidades, Emma y Nora, y en la demo conversa con Nora, que comenta su decorado, bromea sobre que ambos hacen el mismo trabajo "pero con barba" y admite que nunca ha hablado con Emma pese a compartir laboratorio. El valor técnico está en que la mayoría de avatares encadenan módulos —uno escucha, otro escribe, otro sintetiza voz, otro anima la cara—, mientras que Nuance afirma tener un único modelo que hace todo a la vez, lo que le permite reaccionar mientras el interlocutor aún habla. Citan una sincronización del 89% frente al 35% del siguiente sistema, PersonaPlex, aunque el propio Wolfe pide cautela porque son pruebas del fabricante; en su experiencia se sintió bastante natural y la sitúa en la línea de Dessa, que el mes anterior le había parecido la voz más humana que había oído. El producto sigue cerrado y no puede descargarse.
+
+#### LongCat Video Avatar 1.6 y el estado de los avatares parlantes
+Frente a lo cerrado, presenta un generador de caras parlantes descargable: LongCat Video Avatar 1.6, de Meituan. Basta una foto y una pista de audio para animar a la persona, y su ventaja es la duración: donde la mayoría se degrada al minuto, este aguanta más de diez, y además puede cantar. En la prueba ciega de Meituan, OmniHuman 2.0 quedó primero y LongCat segundo, pero por delante de HeyGen y Kling, que son de pago; este es abierto. Wolfe mantiene su escepticismo sobre el sincronizado labial —sigue notando algo que no encaja— y aporta los requisitos prácticos: unos 30 GB, dos GPU para ejecutarse, demos limitadas a uso académico y archivos disponibles en Hugging Face, por lo que recomienda leer la licencia antes de un uso comercial.
+
+#### Ronda rápida: del objeto 3D al mundo navegable
+En cuatro pinceladas repasa herramientas de generación espacial. Hi3D 3.6 —el antiguo Hunyuan 3D de Tencent— convierte una imagen en un modelo 3D de hasta dos millones de caras y exporta a impresión 3D y motores de juego; es API de pago, no abierta, a alrededor de un dólar por modelo, y está pensada para personajes y atrezo, no para piezas que exijan medidas exactas. Combinada con Flux, permite montar reparto y decorado propios, pero solo genera objetos; para mundos enteros está Abot World, del equipo de mapas de Alibaba, con demo en navegador donde el texto modifica el entorno y los efectos persisten —el suelo queda chamuscado tras un hechizo de fuego—. No pudo probarlo por exigir un número de teléfono chino: la versión pequeña es abierta y corre a unos 20 fotogramas por segundo en una RTX 5090, la grande añade sonido pero requiere hardware de centro de datos, y las métricas de física fueron evaluadas por otra IA solo contra sus propios modelos. Cierra el bloque con el proyecto de NVIDIA *A Mesh to Remember*, que pinta vídeo realista sobre una malla 3D fija para que lo que se ve permanezca en su sitio —un cajón reabierto contiene lo mismo, un tranvía que regresa es el mismo tranvía—, por ahora solo un artículo sin código; y con Vision S2, del equipo de investigación de Tether, un modelo visual pequeño que lee documentos y responde sobre fotos sin internet, gratis en Hugging Face y GitHub, que ocupa poco más de un gigabyte en un Galaxy S26 Plus y empata con modelos del doble de tamaño gracias a eliminar idiomas de alfabetos no latinos.
+
+#### Robots: navegar sin mapa y ser el robot desde fuera
+Cierra con dos aproximaciones a la robótica. LightNav 0.5, de Light Origins, es el módulo que decide a dónde ir y es de código abierto: recibe indicaciones de texto giro a giro, como las de un navegador, y resuelve el resto con sus cámaras, sin mapa detallado, tanto en ciudad como en interiores de supermercado, garaje o centro comercial. Su punto fuerte es que nunca se entrenó en el mundo real, sino en más de diez mil mundos virtuales generados por código, y que un solo modelo sirve para humanoide, coche teledirigido, barco y dron; Wolfe advierte que los resultados son los *benchmarks* de la propia empresa y que no se detalla el hardware necesario. En el extremo opuesto está Unitree Avatar Embedded v3: una persona con sensores de movimiento controla un humanoide que copia su cuerpo —patadas, giros, volteretas— y que en el vídeo boxea con alguien disfrazado de oso. La empresa declara 99,8% de sincronización con 80 milisegundos de retraso, sin explicar cómo lo mide y sin pruebas externas. El motivo declarado es doble: trabajo remoto y, sobre todo, recogida de datos, porque cada minuto de teleoperación queda registrado como ejemplo de cómo hacer la tarea y alimenta después a las versiones autónomas. Wolfe conecta las tres piezas del vídeo —una IA que aprende de ver jugar, robots que aprenden en mundos inventados, humanos que enseñan con el cuerpo— y concluye que, sumadas, la utilidad robótica puede llegar antes de lo que el consenso espera.
+
+### 🔗 Referencias
+
+| Referencia | Tipo | Dónde encontrarla |
+|---|---|---|
+| Simulon (función Spaces) | Producto | App para iPhone |
+| Flux 3.1 (Black Forest Labs) | Modelo de imagen | Estudio de imágenes de Black Forest Labs |
+| Nano Banana 2.1 | Modelo de imagen | Plataforma de Google |
+| Zeta / OpenMOSS | Investigación + código | Publicación y repositorio del grupo |
+| Grand Theft Auto V / VI (Rockstar) | Videojuego | rockstargames.com |
+| Emma AI / Nora (Nuance Labs) | Producto cerrado | Web de Nuance Labs |
+| PersonaPlex | Sistema de voz/avatar | Referencia comparativa citada en el vídeo |
+| Dessa | Producto de voz | Mencionado en vídeo previo del canal |
+| LongCat Video Avatar 1.6 (Meituan) | Modelo abierto | Hugging Face |
+| OmniHuman 2.0 | Modelo de avatar | ByteDance |
+| HeyGen / Kling | Productos de vídeo | Respectivos sitios oficiales |
+| Hi3D 3.6 (Tencent, ex-Hunyuan3D) | API de pago | Plataforma de Tencent |
+| Abot World (Alibaba, equipo de mapas) | Demo / modelo | Demo web + versión pequeña abierta |
+| *A Mesh to Remember* (NVIDIA) | Paper | Investigación de NVIDIA |
+| Vision S2 (Tether) | Modelo abierto | Hugging Face y GitHub |
+| LightNav 0.5 (Light Origins) | Código abierto | Repositorio del proyecto |
+| Unitree Avatar Embedded v3 | Producto / teleoperación | Unitree |
+| FutureTools (boletín de Matt Wolfe) | Recurso | futuretools.io |
+
+---
 ## [Matt Wolfe] AI News: Did AI Just Break The Entire Internet?
 
 **Fecha:** 2026-12-04
