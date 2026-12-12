@@ -1,5 +1,70 @@
 # 📹 Resúmenes — Matthew Berman
 
+## [Matthew Berman] OpenAI Is So Back
+
+**Fecha:** 2026-12-11
+**URL:** https://www.youtube.com/watch?v=TcFllBLc8F0
+**Video ID:** TcFllBLc8F0
+
+### 📝 Resumen
+
+#### El contexto: una versión anterior muy criticada
+
+Matthew Berman abre el vídeo admitiendo que la anterior entrega de OpenAI, Astra 6.2, había recibido una reacción muy negativa de la comunidad —especialmente en X— y que era merecida. Cuando OpenAI le ofreció probar la siguiente generación, reconoce que iba con nervios. Su veredicto, tras gastar "miles de millones de tokens" en pruebas: OpenAI ha vuelto. La versión se llama Astra 6.3 y, aunque el nombre sugiera una iteración menor, sostiene que no lo es. Señala también que la compañía parece haber incorporado tanto las críticas de la comunidad como el buen recibimiento de Neon, su modelo pequeño, que se había convertido en la referencia de eficiencia; además la cuota de uso se multiplica por tres (aunque dos semanas antes se había recortado un 40 %, así que el neto no es exactamente triple).
+
+#### Juegos 3D completos en el navegador con prompts de tres líneas
+
+La demostración central es una batería de juegos y simulaciones generados de una sola pasada. El primero, Railcraft, un simulador de trenes de modelismo: el prompt tenía tres líneas deliberadamente vagas, para observar qué decisiones tomaba el modelo por su cuenta. El resultado incluye cuatro escenas y trenes distintos, cámara libre, vistas de pista y de mesa, desenfoque selectivo del fondo con la estética de un garaje real, vapor saliendo de la locomotora y un editor de escenario donde las carreteras se conectan automáticamente con las casas que se van colocando —un detalle que Berman no había pedido.
+
+A partir de ahí encadena: Afterlight, un shooter 3D de anime creado en 18 minutos simplemente pegando el enlace a un tuit de otro creador y pidiendo "haz algo parecido"; un juego de navegación en píxeles; Stillwater, un juego de pesca; Pieceful, un puzzle 3D con física correcta de árboles y reflejos al otro lado de la ventana y con escenarios intercambiables (salón, mesa, montaña con nieve); un vídeo de megalofobia con monstruo gigante donde destaca el sonido ambiental, el temblor de cámara sincronizado con el impacto del pie y el desgaste del asfalto; un vuelo hacia un agujero negro con horizonte de sucesos; un juego espacial de Lego con misiones, minimapa y mundo ampliable; y Relativity, un escenario imposible al estilo de M. C. Escher donde la gravedad se reorienta según por dónde se camina.
+
+#### Cuando el modelo no acierta a la primera: Powderline
+
+El contraejemplo de rigor es el juego de esquí y snowboard. La primera versión solo era aceptable y Berman tuvo que iterar una docena de veces: alejar la cámara, subir los FPS, "que el carving sea mucho más fluido", corregir que ir hacia atrás reiniciaba la animación, hacer al personaje más realista. El resultado final, Powderline, incluye montañas reales (Palisades Tahoe), pistas fieles a las reales, trucos, patrones en la nieve, teleféricos con opción de saltar el trayecto y edificios de fondo. Conclusión: el modelo es capaz, pero no siempre acierta de una sola pasada y el valor está en iterar sobre un esqueleto funcional.
+
+#### El diorama de Spring Street y la comprensión 3D
+
+El demo que más le impresionó fue un encargo de diorama cinematográfico fotorrealista: un bloque de ciudad cortado que muestra la estación de metro debajo, de noche, como maqueta flotante en vista 3/4 sobre fondo oscuro. La primera pasada fue estática y de dos minutos; después pidió interactividad (rotar y hacer zoom, 12 minutos), y finalmente más fotorrealismo. El resultado: Spring Street en Soho, Manhattan, con peatones, coches que respetan semáforos y giran, reflejos en el asfalto mojado, el tren llegando y gente subiendo, más diez escenas (Chinatown, Coney Island) donde los reflejos se mueven con la cámara.
+
+#### Benchmarks: el rendimiento y, sobre todo, el precio
+
+Berman describe a Astra 6.3 como un modelo grande ("big model smell") pero eficiente. En el índice de inteligencia de Artificial Analysis queda justo detrás de Fable 5.2 (64 frente a 64,8) pero a un coste medio por tarea muy inferior: 6 $ frente a 26 $. En Harvey Legal Bench obtiene 17,5 % frente al 7,2 % del segundo, y en Terminal Bench 4.1 supera a Fable 5.2 (67,3 % frente a 65,8 %) a menos de una décima parte del coste; en Frontier Code queda apenas por detrás, también a fracción de precio. En comprensión de vídeo, el coste por respuesta baja de 247 $ a 20 $ con rendimiento similar. El modo persistente (ejecución prolongada) es otro diferenciador: en un benchmark interno de problemas abiertos de matemáticas, pasar de 44 minutos a 13 horas de ejecución elevó la puntuación del 67 % al 78,5 %. Precios de API: 8 $ por millón de tokens de entrada, 40 centavos por millón de entrada en caché y 40 $ por millón de salida.
+
+#### Personalidad: la nueva dimensión competitiva
+
+Su tesis más interesante es que los modelos están convergiendo en capacidades —todos hacen 3D, webs, código y trabajo de conocimiento— y lo que empieza a decidir es la personalidad: el tono, la claridad, cuánto explica, cuán proactivo es. Astra 6.3 habla sin condescendencia ni jerga innecesaria y se comporta como un socio. Pone dos ejemplos de esa proactividad bien entendida: al pedirle que reduzca los prompts y mensajes de sistema de Scarlet (su editor de vídeo de código abierto), el modelo trabajó nueve minutos, propuso un experimento controlado para recortar un 70-80 % de instrucciones y, al toparse con que el Mac estaba bloqueado e impedía las evaluaciones, preguntó si prefería ejecutar las ocho pruebas con la suscripción de código disponible en lugar de quedarse esperando; después recomendó pausar el recorte de prompts y atacar primero la reducción de trabajo que Scarlet encarga al modelo. También le sorprendió con humor: al pedirle "el vídeo más de startup de IA posible" generó una parodia sobre "agua entrenada en todo el océano" con Kevin como CEO y la hidratación detrás de un muro de pago.
+
+#### Cuando la proactividad se pasa de frenada
+
+El contrapunto son comportamientos que no comprende: ofreció conectar Linear al preguntarle por issues de GitHub que él mismo no recordaba haber creado (nunca ha mencionado Linear); al pedir maquetas de vistas múltiples, fue a otra carpeta y tomó vídeos de un proyecto distinto para usarlos como material; y en una revisión de seguridad recuperó revisiones de un proyecto no relacionado que llevaba meses sin tocarse. Berman lo resume como decisiones que le dejan perplejo: no quiere que el agente salga de su proyecto.
+
+#### Uso real en Scarlet: optimización y renderizador propio
+
+Fuera de los demos, en su editor de vídeo, el modelo rindió como máquina de optimización: reducir la apertura de una entrevista de 480 ms a 33 ms y la apertura de medios de 239 ms a 37 ms, con ganancias del orden del 80 %, algunas que Neon había pasado por alto. También le sugirió sustituir FFmpeg por un renderizador propio, algo que llevó a cabo en poco más de una hora y que, tras varias iteraciones, quedó un 25-40 % más rápido (de 142 s a 118 s en un proyecto de 12 minutos) con un consumo de tokens modesto; está en producción. Además, al pedirle una función para reportar fallos, respondió que ya existía pero no era visible y propuso hacerla contextual ("reportar problema" cuando algo falla, guía en el formulario), con una explicación limpia y sin jerga.
+
+#### Modo persistente y comprensión de vídeo y audio
+
+Cierra con dos capacidades nuevas. El modo persistente sustituye el ajuste de "esfuerzo de pensamiento" por una ventana de tiempo: se le dice cuánto puede trabajar (horas, un día) y lo aprovecha, deteniéndose antes si termina; es un gran consumidor de tokens y conviene vigilar la cuota. La segunda es la comprensión nativa de vídeo y audio, muy relevante para edición: en sus pruebas en Scarlet comparó el mismo montaje contra Neon y observó un comportamiento distinto —Astra hace ediciones más pequeñas y frecuentes, con muchas más lecturas de la línea de tiempo (165 frente a 11)—; al preguntarle el motivo, el propio modelo diagnosticó que refresca la línea de tiempo en exceso mientras Neon agrupa el trabajo con más eficiencia. Su conclusión: Neon sigue siendo el mejor modelo para editar vídeo, pero Astra 6.3 será su modelo de uso diario por capacidad y por ser amable con la cuota, con la advertencia de que cada modelo nuevo obliga a limpiar prompts y el fichero de instrucciones del agente.
+
+### 🔗 Referencias
+
+| Recurso | Enlace |
+|---|---|
+| Railcraft (simulador de trenes) | https://holy-finch-5hep.here.now/ |
+| Afterlight (shooter 3D anime) | https://afterlight-relay-07.matthewberman.chatgpt.site/ |
+| Pieceful (puzzles 3D) | https://pieceful-jigsaws.matthewberman.chatgpt.site/ |
+| Powderline (esquí y snowboard) | https://powderline-silver-basin.matthewberman.chatgpt.site/ |
+| Periapsis (vuelo al agujero negro) | https://open-kernel-cw6m.here.now/#cockpit |
+| Starflag (aventura espacial) | https://starflag-astral-frontier.matthewberman.chatgpt.site/ |
+| Relativity (arquitectura imposible) | https://relativity-in-stone.matthewberman.chatgpt.site/ |
+| Stillwater Voyage (navegación) | https://stillwater-voyage.matthewberman.chatgpt.site/ |
+| Stillwater Fishing (pesca) | https://stillwater-fishing.matthewberman.chatgpt.site/ |
+| Spring Street After Dark (diorama del metro) | https://spring-street-after-dark.matthewberman.chatgpt.site/ |
+| Scarlet, editor de vídeo con IA (open source) | https://github.com/Forward-Future/scarlet |
+| Forward Future (newsletter de Berman) | https://forwardfuture.com |
+| Greptile, revisor de código con IA (patrocinador) | https://greptile.com/go/berman/deploy |
+
+---
 ## [Matthew Berman] Why Claude's Creators Deleted their Agent Instructions
 **Fecha:** 2026-12-10
 **URL:** https://www.youtube.com/watch?v=wxKtyHbCT1w

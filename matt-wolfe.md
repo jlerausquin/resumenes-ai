@@ -1,5 +1,73 @@
 # 📹 Resúmenes — Matt Wolfe
 
+## [Matt Wolfe] AI News: 5 Things That Blew My Mind This Week
+
+**Fecha:** 2026-12-11
+**URL:** https://www.youtube.com/watch?v=4jnAd8OTUCg
+**Video ID:** 4jnAd8OTUCg
+
+### 📝 Resumen
+
+#### Nano Banana 3: la imagen deja de ser plana
+
+Google publicó el martes Nano Banana 3, nueva versión de su modelo de imagen. Wolfe explica que la mejora no es solo estética: el cambio sustancial es la comprensión de la escena. El modelo distingue dónde termina un objeto y empieza otro, de modo que una imagen plana se comporta casi como una imagen por capas: se puede seleccionar un objeto, moverlo, redimensionarlo y recortarlo sin que el resto se regenere. Detecta mejor lo que hay detrás (al cambiar una rana cambia también su reflejo en el espejo), acepta códigos de color exactos para un objeto concreto y por fin genera fondos realmente transparentes, algo que mejora logotipos y pegatinas. Su valor práctico está en la edición fina: pedir un retoque pequeño ya no devuelve una imagen completamente distinta. Está disponible gratis en la app de Gemini y, con planes de pago, dentro de Docs, Slides y la app de Google Pics.
+
+En su prueba en directo crea un food truck para "Lone Wolf Tacos" y luego edita el texto de la lona ("Saturday at 5:00" por "Sunday at noon") y recolorea la furgoneta a naranja sin alterar nada más. En el ranking de Artificial Analysis queda cuarto en generación de imagen, por detrás de tres modelos de imagen de GPT que, sin embargo, cuestan unas seis veces más por imagen (210 $ frente a 33 $ por millar).
+
+#### Los casos que más impresionaron (Mollick y Alex Michael)
+
+Wolfe recopila ejemplos de terceros: Ethan Mollick pidió un cartel de Hamlet compuesto íntegramente con el texto del acto III, escena I, y obtuvo una imagen de 4000×6000 px donde la escena completa forma el retrato y el monólogo "To be or not to be" aparece en la frente. Alex Michael muestra una escena que se vuelve tridimensional: al mover una lámpara se recalcula la luz en suelo, pared, sillas y reflejos en tiempo real, a partir de una sola imagen y a través de la API.
+
+#### Midjourney V9: por fin obedece y escribe bien
+
+Un día después, Midjourney lanzó su versión 9, centrada en corregir sus dos puntos débiles históricos: la escasa fidelidad al prompt y los problemas con texto y ortografía. La V9 admite prompts mucho más largos, escribe texto real e incluso párrafos completos dentro de la imagen, incorpora un modo de "pensamiento" para tareas complejas, sube el escalado de 2K a 4K y rediseña la interfaz. La novedad más vistosa es la previsualización en tiempo real: mientras se escribe, el panel superior izquierdo va generando un boceto que se actualiza con cada palabra. Sigue siendo de pago (desde 10 $/mes) y devuelve cuatro variantes frente a la única de Nano Banana. Con el mismo prompt del food truck, la calidad tipográfica es claramente superior; en los ejemplos de la comunidad (David Girido, Johnny Wang) el detalle a 4K —poros, vello, imperfecciones de piel— y el sello estilístico inconfundible del modelo se mantienen.
+
+#### Rivian: conducción punto a punto, robotaxi D2 y dos laboratorios dentro del coche
+
+Wolfe viajó al Autonomy & AI Day de Rivian en Palo Alto (la marca pagó vuelo y hotel, sin control editorial). Probó el sistema "point-to-point": se introduce el destino y el coche conduce solo, frena en rojos, gira y navega intersecciones, aunque el conductor debe seguir atento y con las manos cerca. En su experiencia funcionó más suave que el Full Self-Driving de Tesla, con dos incidencias: una vez inició un giro a la izquierda no pedido (corregido al instante con el volante) y otra se quedó parado en un rojo con vía libre hasta que se tocó el acelerador. Llegará primero a testers la semana siguiente y al resto por actualización OTA a mediados de 2027, para R2 y R1 de 2025 en adelante, a 50 $/mes o 2.500 $ en un pago.
+
+También se presentó el D2, un robotaxi sin puesto de conductor construido sobre la base del R2, que se pedirá desde la app de Uber a partir de 2028 en San Francisco y Miami, con planes de 25 ciudades más. El diseño resuelve detalles de taxi moderno: sin guantera ni bolsillos donde olvidar el móvil, cámaras que revisan el interior al terminar el viaje y avisan si algo se queda dentro, y cierre automático de puertas. En software, Rivian integra Claude en su asistente de voz —con acceso a las conexiones ya existentes del usuario, como calendario, Gmail o la lista de la compra— y prevé usar el modelo de voz de OpenAI al año siguiente; además prepara pedidos por voz en Starbucks sincronizados con la ruta y la hora de llegada. Wolfe subraya la estrategia: mantener a Anthropic y OpenAI dentro del coche para poder migrar al mejor modelo en cada momento.
+
+#### Canva Cora: un agente de diseño que trabaja dentro del editor
+
+Canva lanzó Cora, su agente de IA integrado en el editor (Wolfe declara una pequeña inversión en la empresa). Se describe el proyecto completo —una web, una presentación, un menú, publicaciones sociales— y devuelve todo el conjunto en un mismo estilo, con cada texto, color y elemento editable como en un diseño normal de Canva. Tras un despliegue en abril que hubo de pausarse por coste (el uso se triplicó de la noche a la mañana), Canva rehízo el sistema durante tres meses y afirma que ahora cuesta un 95 % menos, lo que le permite incluirlo en los planes gratuitos y de pago. El despliegue inicial es en EE. UU., Canadá, Reino Unido, Australia y Nueva Zelanda. En su prueba generó tarjetas de regalo, etiquetas y una invitación coordinadas en unos 25 segundos, y pudo aplicar un cambio masivo de paleta (azul marino y oro) a todo el conjunto. El ejemplo de Poonam Soni, un modelo 3D interactivo del cerebro humano hecho íntegramente en Canva, ilustra hasta dónde llega.
+
+#### Perfect: 70 millones para un feed sin creadores (la historia que Wolfe rechaza)
+
+La startup Perfect anunció el martes 70 millones de dólares de ronda semilla, con solo 61 días de vida y con Sequoia, Index y el fondo de OpenAI entre los inversores. Su propuesta: conectar el algoritmo que decide qué se muestra en el feed directamente a un generador de vídeo por IA, de modo que la plataforma no busque el vídeo que te gustará sino que lo fabrique, observe tu reacción y genere el siguiente. Sin creadores, sin suscripciones, sin intervención humana: un flujo teóricamente infinito de contenido sintético optimizado para retener. Wolfe lo califica de mala idea y de máquina de adicción, y traza la distinción clave: una herramienta que ayuda a una persona a crear algo no es lo mismo que un sistema que sustituye a la persona y se configura para que no puedas desengancharte.
+
+#### Música con IA, Delphi y el repaso rápido
+
+En contraste, YouTube anunció que retirará de los pagos de suscripción musical las canciones íntegramente generadas por IA y etiquetará las pistas con participación significativa de IA; Suno dijo apoyar el criterio y añade sus propias etiquetas, mientras Tidal, Bandcamp e iHeartRadio van más lejos limitando ese contenido. En la dirección opuesta en filosofía, Delphi lanzó su red con más de 15.000 "personalidades" de IA construidas a partir de las palabras de personas reales —podcasts, libros, vídeos, publicaciones— con consentimiento, control editorial y propiedad de su voz; se pregunta algo y se reciben respuestas firmadas por quien las da, gratis. Wolfe es una de las voces del catálogo.
+
+El repaso final: Claude Duet sale de preview como asistente de trabajo siempre activo que vigila correo y calendario y actúa antes de que se le pida (más de 150 países, planes Pro, Max, Ultra y Team; Europa y Reino Unido aún fuera); los GPT de OpenAI ya tienen dirección de correo propia y pueden recibir correos reenviados; Google responde con Gemini Minis en Gmail, Docs, Sheets y Chat, cada uno con su propia dirección; Claude Explore añade una página para explorar y copiar artefactos de otros usuarios; Gemini in Chrome estrena habilidades reutilizables con archivos de referencia; las gafas Gemini de Google, con Warby Parker y Gentle Monster, salen a 395 $; Black Forest Labs publica FLUX 3.1 Video, que mantiene la consistencia de personaje o producto a partir de imágenes, clips o audio (5 s en unos 28 s); ElevenLabs añade efectos de audio (llamada, walkie-talkie, estadio, cafetería) al generar voces; y Gemini Notebook convierte apuntes en cómic con Nano Banana 3 (Pro y Ultra). La conclusión de Wolfe: los dos grandes modelos de imagen ya sirven para trabajo real y todos los laboratorios tienen un asistente que sigue trabajando cuando el usuario no está.
+
+### 🔗 Referencias
+
+| Recurso | Enlace |
+|---|---|
+| Nano Banana 3 (blog de Google) | https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/ |
+| Leaderboard text-to-image de Artificial Analysis | https://artificialanalysis.ai/image/leaderboard/text-to-image |
+| Midjourney V9 (notas de versión) | https://www.midjourney.com/updates/version-9 |
+| Rivian Autonomy & AI Day | https://rivian.com/newsroom/article/2026-rivian-autonomy-and-ai-day |
+| Artículo de CNBC sobre Rivian | https://www.cnbc.com/2026/12/09/rivian-autonomy-ai-day.html |
+| Canva Cora (newsroom) | https://www.canva.com/newsroom/news/cora-ai-creative-partner/ |
+| The Verge sobre Cora | https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch |
+| Perfect (anuncio de la ronda) | https://x.com/Perfect/status/2130377192735711372 |
+| YouTube sobre protección de música con IA | https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/ |
+| TechCrunch sobre el etiquetado de Suno | https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/ |
+| Delphi | https://www.delphi.co |
+| Claude Duet (fin del waitlist) | https://claude.com/resources/articles/claude-duet-waitlist-lifted |
+| Claude Explore | https://claude.com/resources/articles/explore-artifacts |
+| Gemini Minis (CNBC) | https://www.cnbc.com/2026/12/09/google-gemini-minis-ai-agents.html |
+| Gemini skills en Chrome (blog de Google) | https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/ |
+| FLUX 3.1 Video (Black Forest Labs) | https://bfl.ai/blog/flux-3-1-video |
+| ElevenLabs Audio Effects | https://elevenlabs.io/blog/introducing-audio-effects |
+| Gafas Gemini: precios (TNW) | https://thenextweb.com/news/google-samsung-smart-glasses-preorders-warby-parker-gentle-monster |
+| Hyperagent (patrocinador) | https://hyperagent.com |
+| Future Tools (herramientas y noticias de Wolfe) | https://futuretools.io/ |
+
+---
 ## [Matt Wolfe] Sneaky AI Breakthroughs Everybody Missed
 **Fecha:** 2026-12-09
 **URL:** https://www.youtube.com/watch?v=Bf2pAcn394M

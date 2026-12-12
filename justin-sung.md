@@ -1,5 +1,50 @@
 # 📹 Resúmenes — Justin Sung
 
+## [Justin Sung] How to Force Yourself To Achieve Any Goal in 2027 (my full system)
+
+**Fecha:** 2026-12-11
+**URL:** https://www.youtube.com/watch?v=3xjTfXQUHxQ
+**Video ID:** 3xjTfXQUHxQ
+
+### 📝 Resumen
+
+#### Por qué fracasan los propósitos de año nuevo
+
+Justin Sung, exmédico y coach de rendimiento cognitivo, abre el vídeo con el dato que enmarca todo: menos del 20 % de las personas que se fijan propósitos de año nuevo los mantienen a largo plazo. Su tesis es que la explicación habitual —"falta motivación" o "no he construido el hábito"— es una simplificación que en sí misma explica el fracaso: reduce un problema complejo a una sola variable y deja intactas las causas reales. El vídeo identifica tres errores de planteamiento que dificultan que el cerebro construya hábitos nuevos y que aumentan la probabilidad de repetir exactamente los mismos fallos del año anterior.
+
+#### Error 1: planificar hacia adelante en lugar de empezar por el "retro"
+
+El primer error es empezar desde la posición actual: "estoy aquí, quiero llegar allí, ¿qué hago para llegar?". Aunque parece intuitivo, este punto de partida ignora las barreras que probablemente impedirán alcanzar el objetivo, que suelen ser las mismas que ya lo bloquearon el año pasado. El sistema empieza, por tanto, con una retrospectiva: mirar atrás sin complacencia, identificar qué objetivos se intentaron y por qué no funcionaron. Sung afirma que, como coach, puede predecir con bastante fiabilidad quién tendrá éxito simplemente comprobando si la persona hace o no este ejercicio. El ejemplo que usa son estudiantes universitarios que suspenden el primer año y al siguiente no cambian nada del proceso: solo deciden "esforzarse más".
+
+#### La mala atribución como raíz del estancamiento
+
+La razón de fondo no es falta de introspección, sino mala atribución: asignar el resultado a una causa que en realidad no lo produjo. En objetivos complejos —un ascenso, el trabajo deseado, mejores notas— no basta con cambiar una sola cosa para desbloquear el resultado, y muchas veces la causa más importante es algo que la persona ni siquiera ha considerado que esté bajo su control. Resulta tentador quedarse con las explicaciones más obvias ("no le dediqué suficiente tiempo", "no me esforcé lo suficiente"), cuando lo que hace falta es sentarse a analizar el proceso ya intentado y descubrir por qué no funcionó. Al descomponerlo, aparecen palancas que se creían fuera de control y que en realidad se pueden gestionar o amortiguar.
+
+#### Error 2: intenciones disfrazadas de planes
+
+El segundo error es confundir intención con plan. Poner "salir a correr cinco veces por semana" como vía para ponerse en forma no es un plan: es una intención, una de las muchas rutas posibles (club de tenis, entrenamiento de fuerza en el gimnasio). No hay razón para creer que funcionará si nunca se ha corrido ni dos veces por semana y ya se ha fracasado antes con ese hábito. Un plan real incorpora los hallazgos del retro: hacer la carrera el fin de semana y antes del trabajo porque después de la jornada laboral la persona llega agotada; buscar un compañero de carrera para rendir cuentas; añadir un entrenador no por ser atleta élite sino como capa extra de responsabilidad; empezar con carreras muy cortas para desmontar la creencia de "no soy bueno corriendo". El plan, por tanto, es personalizado respecto a los hábitos, sistemas y creencias detectados, y convierte los errores pasados en información para el siguiente intento. Lo ilustra con la imagen de la mosca que se golpea contra el cristal junto a una ventana abierta: tiene la intención de salir, pero solo intención.
+
+#### Error 3: juzgar el rendimiento como si fuera el resultado
+
+El tercer error es evaluar el desempeño como si fuera el resultado final. Sung distingue performance (cómo se va hoy) de outcome (si se alcanza el objetivo a fin de año). Se puede fallar el rendimiento actual y que eso sea precisamente la causa del éxito posterior. El problema aparece cuando alguien que ya ha fracasado varias veces interpreta un mal mes como prueba de que volverá a fracasar: eso genera ansiedad e inseguridad innecesarias. Lo esperable es que el rendimiento inicial sea inestable; lo importante es preguntar por qué y convertir el fallo en feedback.
+
+#### El bucle corto: rendimiento → retro → plan más afinado
+
+De ahí surge el mecanismo central del sistema: acortar los bucles de retroalimentación. En lugar de fijar un objetivo en enero y esperar doce meses para saber si funcionó, se prueba el plan un mes, se mide el rendimiento y, si es malo, se vuelve al retro con esa información nueva. Cada iteración revela hábitos, creencias y sistemas desconocidos y permite un plan más personalizado. La consistencia no se consigue por fuerza de voluntad, sino acumulando iteraciones: se acaba construyendo un sistema que encaja con la persona, con su cerebro y con su estilo de vida.
+
+#### La herramienta: un planificador conversacional sobre Claude
+
+Para quien no tiene acceso a un coach, Sung ha construido un planificador como artefacto dentro de Claude: hace preguntas guiadas, insiste en los puntos ciegos y ayuda a identificar los hábitos, creencias y sistemas que pueden sabotear el año siguiente. Tarda unos veinte minutos, se puede repetir varias veces al año, y todos los datos se guardan solo en el dispositivo local del usuario. Al finalizar sugiere planes y experimentos diseñados para acortar el tiempo de iteración. El cierre del vídeo es explícito sobre el público al que habla: gente capaz y proactiva que no fracasa por falta de capacidad, sino porque sus bucles de feedback son demasiado lentos.
+
+### 🔗 Referencias
+
+| Recurso | Enlace |
+|---|---|
+| Goal Planner Tool (artefacto en Claude, gratuito) | https://go.icanstudy.com/goalplannerapp |
+| Newsletter Learning Drops | https://go.icanstudy.com/newsletter-goalplannerapp |
+| Programa de habilidades de aprendizaje (de pago) | https://go.icanstudy.com/program-goalplannerapp |
+
+---
 ## [Justin Sung] Psychology of Verbal Intelligence: How To Articulate Your Thoughts Intelligently
 **Fecha:** 2026-12-03
 **URL:** https://www.youtube.com/watch?v=wPF6uxqFXRE

@@ -1,6 +1,139 @@
 # 📹 Resúmenes AI YouTubers  
 Canales: Javier Garzás, Matt Wolfe, Matthew Berman
 
+## [Matthew Berman] OpenAI Is So Back
+
+**Fecha:** 2026-12-11
+**URL:** https://www.youtube.com/watch?v=TcFllBLc8F0
+**Video ID:** TcFllBLc8F0
+
+### 📝 Resumen
+
+#### El contexto: una versión anterior muy criticada
+
+Matthew Berman abre el vídeo admitiendo que la anterior entrega de OpenAI, Astra 6.2, había recibido una reacción muy negativa de la comunidad —especialmente en X— y que era merecida. Cuando OpenAI le ofreció probar la siguiente generación, reconoce que iba con nervios. Su veredicto, tras gastar "miles de millones de tokens" en pruebas: OpenAI ha vuelto. La versión se llama Astra 6.3 y, aunque el nombre sugiera una iteración menor, sostiene que no lo es. Señala también que la compañía parece haber incorporado tanto las críticas de la comunidad como el buen recibimiento de Neon, su modelo pequeño, que se había convertido en la referencia de eficiencia; además la cuota de uso se multiplica por tres (aunque dos semanas antes se había recortado un 40 %, así que el neto no es exactamente triple).
+
+#### Juegos 3D completos en el navegador con prompts de tres líneas
+
+La demostración central es una batería de juegos y simulaciones generados de una sola pasada. El primero, Railcraft, un simulador de trenes de modelismo: el prompt tenía tres líneas deliberadamente vagas, para observar qué decisiones tomaba el modelo por su cuenta. El resultado incluye cuatro escenas y trenes distintos, cámara libre, vistas de pista y de mesa, desenfoque selectivo del fondo con la estética de un garaje real, vapor saliendo de la locomotora y un editor de escenario donde las carreteras se conectan automáticamente con las casas que se van colocando —un detalle que Berman no había pedido.
+
+A partir de ahí encadena: Afterlight, un shooter 3D de anime creado en 18 minutos simplemente pegando el enlace a un tuit de otro creador y pidiendo "haz algo parecido"; un juego de navegación en píxeles; Stillwater, un juego de pesca; Pieceful, un puzzle 3D con física correcta de árboles y reflejos al otro lado de la ventana y con escenarios intercambiables (salón, mesa, montaña con nieve); un vídeo de megalofobia con monstruo gigante donde destaca el sonido ambiental, el temblor de cámara sincronizado con el impacto del pie y el desgaste del asfalto; un vuelo hacia un agujero negro con horizonte de sucesos; un juego espacial de Lego con misiones, minimapa y mundo ampliable; y Relativity, un escenario imposible al estilo de M. C. Escher donde la gravedad se reorienta según por dónde se camina.
+
+#### Cuando el modelo no acierta a la primera: Powderline
+
+El contraejemplo de rigor es el juego de esquí y snowboard. La primera versión solo era aceptable y Berman tuvo que iterar una docena de veces: alejar la cámara, subir los FPS, "que el carving sea mucho más fluido", corregir que ir hacia atrás reiniciaba la animación, hacer al personaje más realista. El resultado final, Powderline, incluye montañas reales (Palisades Tahoe), pistas fieles a las reales, trucos, patrones en la nieve, teleféricos con opción de saltar el trayecto y edificios de fondo. Conclusión: el modelo es capaz, pero no siempre acierta de una sola pasada y el valor está en iterar sobre un esqueleto funcional.
+
+#### El diorama de Spring Street y la comprensión 3D
+
+El demo que más le impresionó fue un encargo de diorama cinematográfico fotorrealista: un bloque de ciudad cortado que muestra la estación de metro debajo, de noche, como maqueta flotante en vista 3/4 sobre fondo oscuro. La primera pasada fue estática y de dos minutos; después pidió interactividad (rotar y hacer zoom, 12 minutos), y finalmente más fotorrealismo. El resultado: Spring Street en Soho, Manhattan, con peatones, coches que respetan semáforos y giran, reflejos en el asfalto mojado, el tren llegando y gente subiendo, más diez escenas (Chinatown, Coney Island) donde los reflejos se mueven con la cámara.
+
+#### Benchmarks: el rendimiento y, sobre todo, el precio
+
+Berman describe a Astra 6.3 como un modelo grande ("big model smell") pero eficiente. En el índice de inteligencia de Artificial Analysis queda justo detrás de Fable 5.2 (64 frente a 64,8) pero a un coste medio por tarea muy inferior: 6 $ frente a 26 $. En Harvey Legal Bench obtiene 17,5 % frente al 7,2 % del segundo, y en Terminal Bench 4.1 supera a Fable 5.2 (67,3 % frente a 65,8 %) a menos de una décima parte del coste; en Frontier Code queda apenas por detrás, también a fracción de precio. En comprensión de vídeo, el coste por respuesta baja de 247 $ a 20 $ con rendimiento similar. El modo persistente (ejecución prolongada) es otro diferenciador: en un benchmark interno de problemas abiertos de matemáticas, pasar de 44 minutos a 13 horas de ejecución elevó la puntuación del 67 % al 78,5 %. Precios de API: 8 $ por millón de tokens de entrada, 40 centavos por millón de entrada en caché y 40 $ por millón de salida.
+
+#### Personalidad: la nueva dimensión competitiva
+
+Su tesis más interesante es que los modelos están convergiendo en capacidades —todos hacen 3D, webs, código y trabajo de conocimiento— y lo que empieza a decidir es la personalidad: el tono, la claridad, cuánto explica, cuán proactivo es. Astra 6.3 habla sin condescendencia ni jerga innecesaria y se comporta como un socio. Pone dos ejemplos de esa proactividad bien entendida: al pedirle que reduzca los prompts y mensajes de sistema de Scarlet (su editor de vídeo de código abierto), el modelo trabajó nueve minutos, propuso un experimento controlado para recortar un 70-80 % de instrucciones y, al toparse con que el Mac estaba bloqueado e impedía las evaluaciones, preguntó si prefería ejecutar las ocho pruebas con la suscripción de código disponible en lugar de quedarse esperando; después recomendó pausar el recorte de prompts y atacar primero la reducción de trabajo que Scarlet encarga al modelo. También le sorprendió con humor: al pedirle "el vídeo más de startup de IA posible" generó una parodia sobre "agua entrenada en todo el océano" con Kevin como CEO y la hidratación detrás de un muro de pago.
+
+#### Cuando la proactividad se pasa de frenada
+
+El contrapunto son comportamientos que no comprende: ofreció conectar Linear al preguntarle por issues de GitHub que él mismo no recordaba haber creado (nunca ha mencionado Linear); al pedir maquetas de vistas múltiples, fue a otra carpeta y tomó vídeos de un proyecto distinto para usarlos como material; y en una revisión de seguridad recuperó revisiones de un proyecto no relacionado que llevaba meses sin tocarse. Berman lo resume como decisiones que le dejan perplejo: no quiere que el agente salga de su proyecto.
+
+#### Uso real en Scarlet: optimización y renderizador propio
+
+Fuera de los demos, en su editor de vídeo, el modelo rindió como máquina de optimización: reducir la apertura de una entrevista de 480 ms a 33 ms y la apertura de medios de 239 ms a 37 ms, con ganancias del orden del 80 %, algunas que Neon había pasado por alto. También le sugirió sustituir FFmpeg por un renderizador propio, algo que llevó a cabo en poco más de una hora y que, tras varias iteraciones, quedó un 25-40 % más rápido (de 142 s a 118 s en un proyecto de 12 minutos) con un consumo de tokens modesto; está en producción. Además, al pedirle una función para reportar fallos, respondió que ya existía pero no era visible y propuso hacerla contextual ("reportar problema" cuando algo falla, guía en el formulario), con una explicación limpia y sin jerga.
+
+#### Modo persistente y comprensión de vídeo y audio
+
+Cierra con dos capacidades nuevas. El modo persistente sustituye el ajuste de "esfuerzo de pensamiento" por una ventana de tiempo: se le dice cuánto puede trabajar (horas, un día) y lo aprovecha, deteniéndose antes si termina; es un gran consumidor de tokens y conviene vigilar la cuota. La segunda es la comprensión nativa de vídeo y audio, muy relevante para edición: en sus pruebas en Scarlet comparó el mismo montaje contra Neon y observó un comportamiento distinto —Astra hace ediciones más pequeñas y frecuentes, con muchas más lecturas de la línea de tiempo (165 frente a 11)—; al preguntarle el motivo, el propio modelo diagnosticó que refresca la línea de tiempo en exceso mientras Neon agrupa el trabajo con más eficiencia. Su conclusión: Neon sigue siendo el mejor modelo para editar vídeo, pero Astra 6.3 será su modelo de uso diario por capacidad y por ser amable con la cuota, con la advertencia de que cada modelo nuevo obliga a limpiar prompts y el fichero de instrucciones del agente.
+
+### 🔗 Referencias
+
+| Recurso | Enlace |
+|---|---|
+| Railcraft (simulador de trenes) | https://holy-finch-5hep.here.now/ |
+| Afterlight (shooter 3D anime) | https://afterlight-relay-07.matthewberman.chatgpt.site/ |
+| Pieceful (puzzles 3D) | https://pieceful-jigsaws.matthewberman.chatgpt.site/ |
+| Powderline (esquí y snowboard) | https://powderline-silver-basin.matthewberman.chatgpt.site/ |
+| Periapsis (vuelo al agujero negro) | https://open-kernel-cw6m.here.now/#cockpit |
+| Starflag (aventura espacial) | https://starflag-astral-frontier.matthewberman.chatgpt.site/ |
+| Relativity (arquitectura imposible) | https://relativity-in-stone.matthewberman.chatgpt.site/ |
+| Stillwater Voyage (navegación) | https://stillwater-voyage.matthewberman.chatgpt.site/ |
+| Stillwater Fishing (pesca) | https://stillwater-fishing.matthewberman.chatgpt.site/ |
+| Spring Street After Dark (diorama del metro) | https://spring-street-after-dark.matthewberman.chatgpt.site/ |
+| Scarlet, editor de vídeo con IA (open source) | https://github.com/Forward-Future/scarlet |
+| Forward Future (newsletter de Berman) | https://forwardfuture.com |
+| Greptile, revisor de código con IA (patrocinador) | https://greptile.com/go/berman/deploy |
+
+---
+## [Matt Wolfe] AI News: 5 Things That Blew My Mind This Week
+
+**Fecha:** 2026-12-11
+**URL:** https://www.youtube.com/watch?v=4jnAd8OTUCg
+**Video ID:** 4jnAd8OTUCg
+
+### 📝 Resumen
+
+#### Nano Banana 3: la imagen deja de ser plana
+
+Google publicó el martes Nano Banana 3, nueva versión de su modelo de imagen. Wolfe explica que la mejora no es solo estética: el cambio sustancial es la comprensión de la escena. El modelo distingue dónde termina un objeto y empieza otro, de modo que una imagen plana se comporta casi como una imagen por capas: se puede seleccionar un objeto, moverlo, redimensionarlo y recortarlo sin que el resto se regenere. Detecta mejor lo que hay detrás (al cambiar una rana cambia también su reflejo en el espejo), acepta códigos de color exactos para un objeto concreto y por fin genera fondos realmente transparentes, algo que mejora logotipos y pegatinas. Su valor práctico está en la edición fina: pedir un retoque pequeño ya no devuelve una imagen completamente distinta. Está disponible gratis en la app de Gemini y, con planes de pago, dentro de Docs, Slides y la app de Google Pics.
+
+En su prueba en directo crea un food truck para "Lone Wolf Tacos" y luego edita el texto de la lona ("Saturday at 5:00" por "Sunday at noon") y recolorea la furgoneta a naranja sin alterar nada más. En el ranking de Artificial Analysis queda cuarto en generación de imagen, por detrás de tres modelos de imagen de GPT que, sin embargo, cuestan unas seis veces más por imagen (210 $ frente a 33 $ por millar).
+
+#### Los casos que más impresionaron (Mollick y Alex Michael)
+
+Wolfe recopila ejemplos de terceros: Ethan Mollick pidió un cartel de Hamlet compuesto íntegramente con el texto del acto III, escena I, y obtuvo una imagen de 4000×6000 px donde la escena completa forma el retrato y el monólogo "To be or not to be" aparece en la frente. Alex Michael muestra una escena que se vuelve tridimensional: al mover una lámpara se recalcula la luz en suelo, pared, sillas y reflejos en tiempo real, a partir de una sola imagen y a través de la API.
+
+#### Midjourney V9: por fin obedece y escribe bien
+
+Un día después, Midjourney lanzó su versión 9, centrada en corregir sus dos puntos débiles históricos: la escasa fidelidad al prompt y los problemas con texto y ortografía. La V9 admite prompts mucho más largos, escribe texto real e incluso párrafos completos dentro de la imagen, incorpora un modo de "pensamiento" para tareas complejas, sube el escalado de 2K a 4K y rediseña la interfaz. La novedad más vistosa es la previsualización en tiempo real: mientras se escribe, el panel superior izquierdo va generando un boceto que se actualiza con cada palabra. Sigue siendo de pago (desde 10 $/mes) y devuelve cuatro variantes frente a la única de Nano Banana. Con el mismo prompt del food truck, la calidad tipográfica es claramente superior; en los ejemplos de la comunidad (David Girido, Johnny Wang) el detalle a 4K —poros, vello, imperfecciones de piel— y el sello estilístico inconfundible del modelo se mantienen.
+
+#### Rivian: conducción punto a punto, robotaxi D2 y dos laboratorios dentro del coche
+
+Wolfe viajó al Autonomy & AI Day de Rivian en Palo Alto (la marca pagó vuelo y hotel, sin control editorial). Probó el sistema "point-to-point": se introduce el destino y el coche conduce solo, frena en rojos, gira y navega intersecciones, aunque el conductor debe seguir atento y con las manos cerca. En su experiencia funcionó más suave que el Full Self-Driving de Tesla, con dos incidencias: una vez inició un giro a la izquierda no pedido (corregido al instante con el volante) y otra se quedó parado en un rojo con vía libre hasta que se tocó el acelerador. Llegará primero a testers la semana siguiente y al resto por actualización OTA a mediados de 2027, para R2 y R1 de 2025 en adelante, a 50 $/mes o 2.500 $ en un pago.
+
+También se presentó el D2, un robotaxi sin puesto de conductor construido sobre la base del R2, que se pedirá desde la app de Uber a partir de 2028 en San Francisco y Miami, con planes de 25 ciudades más. El diseño resuelve detalles de taxi moderno: sin guantera ni bolsillos donde olvidar el móvil, cámaras que revisan el interior al terminar el viaje y avisan si algo se queda dentro, y cierre automático de puertas. En software, Rivian integra Claude en su asistente de voz —con acceso a las conexiones ya existentes del usuario, como calendario, Gmail o la lista de la compra— y prevé usar el modelo de voz de OpenAI al año siguiente; además prepara pedidos por voz en Starbucks sincronizados con la ruta y la hora de llegada. Wolfe subraya la estrategia: mantener a Anthropic y OpenAI dentro del coche para poder migrar al mejor modelo en cada momento.
+
+#### Canva Cora: un agente de diseño que trabaja dentro del editor
+
+Canva lanzó Cora, su agente de IA integrado en el editor (Wolfe declara una pequeña inversión en la empresa). Se describe el proyecto completo —una web, una presentación, un menú, publicaciones sociales— y devuelve todo el conjunto en un mismo estilo, con cada texto, color y elemento editable como en un diseño normal de Canva. Tras un despliegue en abril que hubo de pausarse por coste (el uso se triplicó de la noche a la mañana), Canva rehízo el sistema durante tres meses y afirma que ahora cuesta un 95 % menos, lo que le permite incluirlo en los planes gratuitos y de pago. El despliegue inicial es en EE. UU., Canadá, Reino Unido, Australia y Nueva Zelanda. En su prueba generó tarjetas de regalo, etiquetas y una invitación coordinadas en unos 25 segundos, y pudo aplicar un cambio masivo de paleta (azul marino y oro) a todo el conjunto. El ejemplo de Poonam Soni, un modelo 3D interactivo del cerebro humano hecho íntegramente en Canva, ilustra hasta dónde llega.
+
+#### Perfect: 70 millones para un feed sin creadores (la historia que Wolfe rechaza)
+
+La startup Perfect anunció el martes 70 millones de dólares de ronda semilla, con solo 61 días de vida y con Sequoia, Index y el fondo de OpenAI entre los inversores. Su propuesta: conectar el algoritmo que decide qué se muestra en el feed directamente a un generador de vídeo por IA, de modo que la plataforma no busque el vídeo que te gustará sino que lo fabrique, observe tu reacción y genere el siguiente. Sin creadores, sin suscripciones, sin intervención humana: un flujo teóricamente infinito de contenido sintético optimizado para retener. Wolfe lo califica de mala idea y de máquina de adicción, y traza la distinción clave: una herramienta que ayuda a una persona a crear algo no es lo mismo que un sistema que sustituye a la persona y se configura para que no puedas desengancharte.
+
+#### Música con IA, Delphi y el repaso rápido
+
+En contraste, YouTube anunció que retirará de los pagos de suscripción musical las canciones íntegramente generadas por IA y etiquetará las pistas con participación significativa de IA; Suno dijo apoyar el criterio y añade sus propias etiquetas, mientras Tidal, Bandcamp e iHeartRadio van más lejos limitando ese contenido. En la dirección opuesta en filosofía, Delphi lanzó su red con más de 15.000 "personalidades" de IA construidas a partir de las palabras de personas reales —podcasts, libros, vídeos, publicaciones— con consentimiento, control editorial y propiedad de su voz; se pregunta algo y se reciben respuestas firmadas por quien las da, gratis. Wolfe es una de las voces del catálogo.
+
+El repaso final: Claude Duet sale de preview como asistente de trabajo siempre activo que vigila correo y calendario y actúa antes de que se le pida (más de 150 países, planes Pro, Max, Ultra y Team; Europa y Reino Unido aún fuera); los GPT de OpenAI ya tienen dirección de correo propia y pueden recibir correos reenviados; Google responde con Gemini Minis en Gmail, Docs, Sheets y Chat, cada uno con su propia dirección; Claude Explore añade una página para explorar y copiar artefactos de otros usuarios; Gemini in Chrome estrena habilidades reutilizables con archivos de referencia; las gafas Gemini de Google, con Warby Parker y Gentle Monster, salen a 395 $; Black Forest Labs publica FLUX 3.1 Video, que mantiene la consistencia de personaje o producto a partir de imágenes, clips o audio (5 s en unos 28 s); ElevenLabs añade efectos de audio (llamada, walkie-talkie, estadio, cafetería) al generar voces; y Gemini Notebook convierte apuntes en cómic con Nano Banana 3 (Pro y Ultra). La conclusión de Wolfe: los dos grandes modelos de imagen ya sirven para trabajo real y todos los laboratorios tienen un asistente que sigue trabajando cuando el usuario no está.
+
+### 🔗 Referencias
+
+| Recurso | Enlace |
+|---|---|
+| Nano Banana 3 (blog de Google) | https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/ |
+| Leaderboard text-to-image de Artificial Analysis | https://artificialanalysis.ai/image/leaderboard/text-to-image |
+| Midjourney V9 (notas de versión) | https://www.midjourney.com/updates/version-9 |
+| Rivian Autonomy & AI Day | https://rivian.com/newsroom/article/2026-rivian-autonomy-and-ai-day |
+| Artículo de CNBC sobre Rivian | https://www.cnbc.com/2026/12/09/rivian-autonomy-ai-day.html |
+| Canva Cora (newsroom) | https://www.canva.com/newsroom/news/cora-ai-creative-partner/ |
+| The Verge sobre Cora | https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch |
+| Perfect (anuncio de la ronda) | https://x.com/Perfect/status/2130377192735711372 |
+| YouTube sobre protección de música con IA | https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/ |
+| TechCrunch sobre el etiquetado de Suno | https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/ |
+| Delphi | https://www.delphi.co |
+| Claude Duet (fin del waitlist) | https://claude.com/resources/articles/claude-duet-waitlist-lifted |
+| Claude Explore | https://claude.com/resources/articles/explore-artifacts |
+| Gemini Minis (CNBC) | https://www.cnbc.com/2026/12/09/google-gemini-minis-ai-agents.html |
+| Gemini skills en Chrome (blog de Google) | https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/ |
+| FLUX 3.1 Video (Black Forest Labs) | https://bfl.ai/blog/flux-3-1-video |
+| ElevenLabs Audio Effects | https://elevenlabs.io/blog/introducing-audio-effects |
+| Gafas Gemini: precios (TNW) | https://thenextweb.com/news/google-samsung-smart-glasses-preorders-warby-parker-gentle-monster |
+| Hyperagent (patrocinador) | https://hyperagent.com |
+| Future Tools (herramientas y noticias de Wolfe) | https://futuretools.io/ |
+
+---
 ## [Matthew Berman] Why Claude's Creators Deleted their Agent Instructions
 **Fecha:** 2026-12-10
 **URL:** https://www.youtube.com/watch?v=wxKtyHbCT1w
