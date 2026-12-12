@@ -2,6 +2,56 @@
 Programa de Rubén Amón, Rosa Belmonte, Guillermo Altares, Sergio del Molino e Isabel Vázquez.
 Una entrada por programa, la más reciente arriba: qué recomiendan, quién y en qué minuto.
 
+## [La Cultureta] La cultureta 12/12/2026
+**Fecha:** 2026-12-12
+**Programa:** Gran Reserva · 89 min
+**URL:** https://www.ondacero.es/podcast/programas/la-cultureta/cultureta-12122026_202612126b1cad21c9472278f7718853.html
+**GUID:** 6b1cad21c9472278f7718853
+
+### 📚 Recomendaciones
+
+- **Exposición** — *Rilke en el arte español*, en el Museo del Prado, conmemorativa del centenario del poeta y comisariada por Javier Arnaldo y Javier Barón. Lo recomienda la mesa [22:40]. Por qué: reconstruye el itinerario que llevó a Rilke de Duino a Ronda siguiendo al Greco, a Velázquez y a Goya, con cartas, cuadernos y poemas que muestran hasta qué punto la pintura española moldeó su sensibilidad; el montaje en penumbra y la *Vista de Toledo* prestada por el Metropolitan son lo más celebrado.
+- **Exposición** — Nueva sala dedicada a Cristina de Suecia, al fondo del Prado y pintada de negro. Lo menciona la mesa [03:59]. Por qué: reúne las esculturas que fueron de la reina y el retrato que todos confunden con Descartes, en un museo donde su colección explica buena parte de lo que hoy se cuelga; es una novedad reciente que el programa descubre sobre el terreno.
+- **Libro** — *Mirar el Prado*, de Alejandro Vergara Sharp, publicado por Geoplaneta. Lo recomienda **Rubén Amón** [54:35], y **Guillermo Altares** [59:40] confirma que le ha encantado. Por qué: dieciocho obras del museo contadas desde la técnica y desde la emoción —la pincelada más seca de las Meninas, el barniz de Goya, los siete autorretratos escondidos de Clara Peeters, el *San Jerónimo* de quince centímetros que nunca había salido de Bayona—; sirve para entrar en el Prado "sin las prisas y la superstición turística" de haberlo visto todo.
+- **Cine** — Ciclo *MK2 Cult* de los cines Paz de Madrid, los jueves a las 20:00 en versión original subtitulada. Lo recomienda la mesa, en el marco de la sección de Nacho y Bernardo [51:11]. Por qué: *Delitos y faltas* de Woody Allen como cumbre del ciclo, y en diciembre *Blade Runner*, *Fargo* y *Gremlins*.
+- **Música** — Maceo Parker: *Doing Their Own Thing* (1970), *Roots Revisited* (1990) y el directo *Life on Planet Groove* (1992). Lo recomienda la mesa [87:05]. Por qué: obituario del saxofonista, muerto a los 83 años, con el consejo de rescatar esos discos y su lectura de "Georgia on My Mind"; su fórmula era "un 2% de jazz y un 98% de funk".
+- **Libro** — *La hija* (título dudoso), volumen sobre Goya que **Sergio del Molino** propone como regalo navideño [65:37]. Por qué: lo cita al hilo de la erudición con que Goya preparaba sus encargos, y lo pone como uno de los libros que conviene tener a mano sobre el pintor.
+
+### 🗒️ De qué se habló
+
+- Programa grabado en la sala de las musas del Museo del Prado, entre el trasiego de visitantes y las audioguías, con Guillermo Altares, Rosa Belmonte, Sergio del Molino e Isabel Vázquez; el eje es el centenario de Rilke y su manera de mirar la pintura española.
+- Radiografía del visitante: un 25% llega de la Comunidad de Madrid, un 22% del resto de España y un 53% del extranjero; los grandes acontecimientos —elecciones, eclipse— y el mal tiempo hacen bajar la afluencia, y cada nueva línea de AVE dispara la visita de provincias.
+- La vieja capilla de las Meninas, con espejo, velas y luz natural, hasta que hace un siglo las condiciones de conservación forzaron la mudanza; la definición de Javier Portús de que las Meninas son "inútiles" y la restauración de John Brealey como operación de Estado.
+- La técnica como puerta de entrada al cuadro: pinceladas secas que dejan la trama del lienzo, capas de barniz que amarillean y cambian los colores, las grietas de Goya como información, y el escrúpulo material de Van der Weyden en *El descendimiento*.
+- La pintura como conversación entre artistas —la copia de Fortuny no es inferior, es otra obra— y la advertencia de que las pinturas negras que hoy admiramos deben buena parte de su efecto al traslado y a la restauración, no solo a Goya.
+- Cierre con los reyes que hicieron el museo: Cristina de Suecia, Isabel de Farnesio e Isabel II, más un guiño a Paco Gento en el arranque del titiritero.
+
+> ✅ Nota de fiabilidad: transcripción ASR con **Groq** (`whisper-large-v3-turbo`), buena calidad en nombres y títulos. Aun así, lo marcado como *dudoso* conviene verificarlo en el audio.
+
+
+## [La Cultureta] La Cultureta 13x15: La Alemania de Thomas Mann (y Johann Sebastian Bach)
+**Fecha:** 2026-12-11
+**Programa:** Cultureta 13x15 · 29 min
+**URL:** https://www.ondacero.es/podcast/programas/mas-de-uno/cultureta/cultureta-13x15-alemania-thomas-mann-johann-sebastian-bach_202612116b1bd977e0a713000765e406.html
+**GUID:** 6b1bd977e0a713000765e406
+
+### 📚 Recomendaciones
+
+- **Cine** — *Fatherland*, de Paweł Pawlikowski, en blanco y negro, con Sandra Hüller en el papel de Erika Mann. Lo recomienda la mesa [16:51]. Por qué: cuenta el viaje de Thomas Mann a la Alemania destruida de 1949 en 82 minutos, con una economía de medios extrema —ni un solo compás de Wagner, aunque Wagner esté en el centro del relato— y tomando como punto de partida las últimas páginas de *El mago* de Colm Tóibín; la mesa coincide en que es la película cultureta por excelencia y en que vale más por lo que calla.
+- **Libro** — *El mago*, de Colm Tóibín. Lo menciona la mesa [17:24] como fuente declarada del filme —los créditos se lo agradecen— y **Rosa Belmonte** [24:15] cuenta que lo leyó después de ver la película. Por qué: la escena del libro de honor con las páginas en blanco de los años de exilio es la que mejor explica de qué habla *Fatherland*, la cultura que Thomas Mann comparte con quienes expulsaron a su país de la civilización.
+- **Cine** — *Cold War* (2018), del mismo Paweł Pawlikowski. Lo recomienda **Rosa Belmonte** [17:05]. Por qué: le gusta "por lo bonito que es", aunque le llega menos como película intensa; sirve de contrapunto para medir hasta dónde llega el cine de Pawlikowski.
+
+### 🗒️ De qué se habló
+
+- Monográfico sobre *Fatherland*: Thomas Mann vuelve en 1949 a una Alemania ocupada, pasa por Frankfurt y por Weimar, se encuentra con un país materialmente reconstruido y moralmente en ruinas, y descubre la inutilidad de su autoridad como intelectual.
+- Arranque con el viaje a pie de Johann Sebastian Bach desde Arnstadt a Lübeck para escuchar a Buxtehude, citando el relato de John Eliot Gardiner, y con el pasaje de *Consideraciones de un apolítico* sobre la música alemana como imagen de la propia vida alemana.
+- Las licencias del guion respecto a la biografía: el viaje lo hace con la hija y no con la mujer, el suicidio del hijo se desplaza al viaje, y la escena con los hijos de Winifred Wagner a propósito de la reapertura de Bayreuth.
+- Tesis de fondo: la cultura alemana como pacto fáustico —explícito en *Doctor Faustus*—, la pregunta de cómo se reconstruye la conciencia de un país y el paralelismo con la extrema derecha que vuelve a gobernar en un Land.
+- El concurso de cine, con *Vente a Alemania, Pepe* como película escondida, el repaso de la clasificación y el anuncio de la sección de Nacho Vigalondo para la semana siguiente.
+
+> ✅ Nota de fiabilidad: transcripción ASR con **Groq** (`whisper-large-v3-turbo`), buena calidad en nombres y títulos. Aun así, lo marcado como *dudoso* conviene verificarlo en el audio.
+
+
 ## [La Cultureta] La cultureta 05/12/2026
 **Fecha:** 2026-12-05
 **Programa:** Gran Reserva · 91 min
@@ -28,7 +78,6 @@ Una entrada por programa, la más reciente arriba: qué recomiendan, quién y en
 
 > ✅ Nota de fiabilidad: transcripción ASR con **Groq** (`whisper-large-v3-turbo`), buena calidad en nombres y títulos. Aun así, lo marcado como *dudoso* conviene verificarlo en el audio.
 
-
 ## [La Cultureta] Un recorrido por El Prado con Alejandro Vergara Sharp
 **Fecha:** 2026-12-04
 **Programa:** Cultureta de los viernes (Más de uno) · 43 min
@@ -50,7 +99,6 @@ Una entrada por programa, la más reciente arriba: qué recomiendan, quién y en
 - Cierre de la prórroga con el concurso de bandas sonoras y la despedida del programa, que esa misma noche emitía la Cultureta grabada en Chiclana.
 
 > ✅ Nota de fiabilidad: transcripción ASR con **Groq** (`whisper-large-v3-turbo`), buena calidad en nombres y títulos. Aun así, lo marcado como *dudoso* conviene verificarlo en el audio.
-
 
 ## [La Cultureta] La Cultureta Gran Reserva: Jornada de reflexión
 **Fecha:** 2026-11-28
@@ -80,7 +128,6 @@ Una entrada por programa, la más reciente arriba: qué recomiendan, quién y en
 
 > ✅ Nota de fiabilidad: transcripción ASR con **Groq** (`whisper-large-v3-turbo`), buena calidad en nombres y títulos. Aun así, lo marcado como *dudoso* conviene verificarlo en el audio.
 
-
 ## [La Cultureta] La Cultureta 13x13: Más pesao que el cuñao de Rocky (50 años después)
 **Fecha:** 2026-11-27
 **Programa:** Cultureta 13x13 · 28 min
@@ -101,7 +148,6 @@ _Sin recomendaciones explícitas este programa._
 - El doblaje como historia cultural: en la versión portuguesa el combate termina en empate y buena parte del público brasileño cree desde hace 50 años que Rocky no perdió nunca; en España el estreno llegó en mayo del 77, en plena campaña electoral.
 
 > ✅ Nota de fiabilidad: transcripción ASR con **Groq** (`whisper-large-v3-turbo`), buena calidad en nombres y títulos. Aun así, lo marcado como *dudoso* conviene verificarlo en el audio.
-
 
 ## [La Cultureta] La cultureta 21/11/2026
 **Fecha:** 2026-11-21
