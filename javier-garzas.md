@@ -1,5 +1,55 @@
 # 📹 Resúmenes — Javier Garzás
 
+## [Javier Garzás] La IA se está cargando el trabajo en equipo
+
+**Fecha:** 2026-12-14
+**URL:** https://www.youtube.com/watch?v=m1NpnRtbuno
+**Video ID:** m1NpnRtbuno
+
+### 📝 Resumen
+
+Garzás parte de una paradoja que ve en los equipos que asesora: nunca había sido tan alta la productividad por persona y, al mismo tiempo, nunca se había trabajado tan poco en equipo. El vídeo analiza cómo la adopción individual de la IA está reconstruyendo al "programador cowboy solitario" que la cultura ágil había intentado desterrar, y propone recuperar prácticas de coordinación adaptadas a equipos de dos a cuatro personas.
+
+#### El individualismo que vuelve con la IA
+
+En 233 Academy y en las empresas con las que colabora se repite el mismo patrón: cada profesional monta su propio "chiringuito" con sus agentes, sus MCPs, sus skills y sus herramientas, y deja de compartir lo que descubre. El resultado es que dos personas resuelven el mismo problema por duplicado, se repiten errores ya resueltos y, sobre todo, aparece un riesgo nuevo: el conocimiento creado con IA es frágil y volatiliza cuando alguien se va de la empresa o simplemente desaparece un portátil. Garzás cita casos anónimos de compañías medianas y grandes que ya han perdido conocimiento útil por esta vía, y observa con ironía que herramientas "muy viejunas" como GitHub estén volviendo a la vida precisamente por eso: porque obligan a versionar, compartir y respaldar.
+
+#### Productividad alta, equipos más pequeños y menos coordinación
+
+La segunda pieza del diagnóstico es el tamaño. Los equipos de trabajo del conocimiento son hoy mucho más pequeños —dos, tres, cuatro personas— y muchas de las prácticas heredadas de la agilidad estaban pensadas para grupos de siete más menos dos. Eso ha hecho caer en desuso rituales que antes parecían imprescindibles. Pero, según Garzás, no es solo una cuestión de tamaño: ahora también hay que coordinarse con los agentes de IA de cada persona, lo que añade una capa de complejidad nueva a la coordinación humana. El profesional pasa el día "de agente en agente validando y validando", abstraído del resto del equipo.
+
+#### El daily como ceremonia de coordinación
+
+La práctica más antigua y peor implementada de todas —el daily— se ha convertido para ellos en una ceremonia vital. No por metodología, sino por función: obliga a hablarse directamente, a poner en común qué hace cada uno, a evitar duplicidades y a impedir que una buena práctica descubierta por una persona se pierda porque no se la contó a otra. Es el ejemplo que Garzás usa para sostener que las prácticas "de mínimos y de sentido común" están resolviendo mejor el problema que cualquier herramienta sofisticada.
+
+#### Repositorios, skills y plugins como memoria del equipo
+
+Garzás defiende que todo lo que se produce con IA debe vivir en repositorios compartidos: no solo código, también las skills (carpetas con `SKILL.md`) que encapsulan procesos que antes costaban días y ahora se resuelven en minutos. Añade una segunda capa: los plugins del entorno de Anthropic, que permiten empaquetar skills, conectores y formas de trabajar con cierta arquitectura y estandarización, funcionando como un onboarding interno. Es repositorio, conversión de conocimiento tácito en activo reutilizable y forma de que un avance individual se convierta en capacidad del equipo. El mismo argumento aplica a las herramientas antiguas: si se marcha una máquina o una persona, lo que estaba solo en su equipo se pierde.
+
+#### Redescubrir el pair programming y el mob programming
+
+La propuesta operativa concreta es recuperar dos prácticas de la Extreme Programming y del arsenal ágil, reutilizadas en clave actual. El pair programming —dos personas en el mismo equipo, no necesariamente para programar, sino para que el perfil de uno sepa lo que hace el otro— y el mob programming —todo el grupo frente a un único monitor, todas las mentes en la misma pantalla, tanto para producir como para aprender—. Garzás insiste en que el valor no está en la práctica literal, sino en la idea de fondo: forzar la visibilidad del trabajo ajeno y el aprendizaje compartido en un contexto donde cada uno trabaja con su propia flota de agentes.
+
+#### La tercera era de la gestión y el retorno de la cultura ágil
+
+Garzás sitúa el momento actual como una "tercera era" de la ingeniería de software y la gestión de proyectos, comparable al momento en que nació el manifiesto ágil: hay que inventar nuevas formas de coordinarse entre humanos y de coordinarse con agentes. Aclara que sigue criticando lo que de Scrum no funciona hoy, pero reivindica que toda la parte cultural y humana de la agilidad —colaboración, objetivo común, especialización multifuncional, retroalimentación constante, equipos planos, limitación de canales de comunicación, motivación— es hoy más necesaria que nunca, no menos. Recuerda además la genealogía de esa corriente: agilidad, Management 3.0 y, antes, Peopleware.
+
+#### Lo que se pierde cuando el conocimiento no se comparte
+
+El cierre es una advertencia en forma de espejo: el "cowboy solitario" que se criticaba hace años en la programación ha vuelto, pero con profesionales que usan IA y trabajan en equipos diminutos. Cada uno gestiona sus agentes, sus skills, sus APIs y sus MCPs, con el riesgo consiguiente de clima laboral y de pérdida de conocimiento. Garzás abre explícitamente la conversación a los comentarios para saber cómo otros equipos están resolviendo el problema, y menciona su libro *Irremplazable en la era de la IA* como ampliación de estos temas.
+
+### 🔗 Referencias
+
+| Tipo | Referencia | Enlace |
+|---|---|---|
+| Libro | Javier Garzás, *Irremplazable en la era de la IA* | — (enlace en la descripción del vídeo de YouTube) |
+| Repositorio | GitHub (gestión de versiones y conocimiento compartido) | https://github.com |
+| Concepto | Manifiesto ágil y Extreme Programming (pair / mob programming) | — |
+| Marco | Management 3.0 | — |
+| Libro | *Peopleware*, DeMarco y Lister | — |
+| Producto | Plugins y skills del entorno Anthropic / Claude | https://www.anthropic.com |
+
+---
 ## [Javier Garzás] La IA deja ATRÁS al Product Manager Tradicional: las 9 cosas que te van a pedir en 2027
 **Fecha:** 2026-12-09
 **URL:** https://www.youtube.com/watch?v=5eXJgkE77w4

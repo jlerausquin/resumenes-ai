@@ -1,5 +1,52 @@
 # 📹 Resúmenes — Matthew Berman
 
+## [Matthew Berman] What xQc Gets Right About AI
+
+**Fecha:** 2026-12-15
+**URL:** https://www.youtube.com/watch?v=I_DQY3v5Hfo
+**Video ID:** I_DQY3v5Hfo
+
+### 📝 Resumen
+
+Berman analiza el caso de xQc, uno de los mayores streamers del mundo, que hasta hace una semana nunca había hecho *vibe coding* y que en pocos días se ha convertido en el tema de conversación de la industria de la IA. Su tesis es que, lejos de ser un espectáculo, xQc está inventando técnicas de prompting que mezclan intuición de jugador con mecánicas reales de agentes: uso exclusivo de voz, subagentes en paralelo, tolerancia total al gasto y prompting con el cuerpo. Berman separa lo que funciona de lo que es puro estilo.
+
+#### Un novato expuesto en directo
+
+El punto de partida es vulnerable y reconocible: xQc buscaba un juego en Steam, no lo encontró y decidió construir el suyo. Su primer prompt es un FPS de extracción en Roblox con una isla unida por puentes a zonas mayores, voz a voz, sin apoyo de texto. A partir de ahí, el vídeo sigue el aprendizaje a ciegas: descubrir que el agente también juega al juego mientras lo construye, que existe Git —pregunta literalmente qué es—, que existe GitHub, que existe un orquestador y que existen subagentes. Berman señala que esa exposición, sin pudor y sin jerga, es lo más valioso del fenómeno: un público enorme e inmune a los matices está viendo en directo qué es la IA útil.
+
+#### Voz, flujo y "rage prompting"
+
+xQc escribe únicamente hablando, sin borrar: dice lo que quiere, se equivoca, se contesta, se lo repite al modelo y sigue adelante. Berman lo considera una buena técnica —dejar fluir el pensamiento y corregirse sobre la marcha— y lo conecta con una inversión de la vieja ortodoxia: hace dos años se enseñaba a pulir el prompt con las palabras exactas; ahora basta con decir qué se quiere y seguir hablando. De ahí nace el "rage prompting": gritarle al agente, ordenar "no hables cuando yo hable", amenazar con despedirlo, reprogramar sesiones de trabajo con arengas de fábrica. Berman recuerda que hubo una época en que amenazar al agente mejoraba su rendimiento y ve en xQc la versión extrema de ese instinto.
+
+#### Swarm, mega cook y subagentes en paralelo
+
+El vocabulario propio de xQc se ha convertido en doctrina. "Swarm" significa lanzar subagentes a docenas y en paralelo; "mega cook" significa, sencillamente, hacer el mejor trabajo posible; "overcooked" es la retractación. Berman explica que el streamer puede permitírselo porque el coste le da igual: pide expresamente el mayor número de agentes y la mayor velocidad posibles. Ahí entra el consejo de Tibo, de OpenAI: permitir hasta 128 subagentes y el modo persistente en Codex, incluso añadiendo una instrucción global que ordene buscar siempre acciones en paralelo sin esperar petición explícita. Berman avisa de que ese truco consume la cuota de forma casi instantánea, y de paso cuenta que OpenAI incluyó un patrocinio de Firecrawl para dar al agente datos web y benchmarks en vivo.
+
+#### Orquestación y control del vocabulario
+
+Más allá del volumen, Berman destaca la evolución conceptual: xQc nombra a un agente como orquestador, reparte funciones entre modelos —Claude, Codex, otros—, y trata los subagentes como personal al que se asigna trabajo. También aparece un problema real, vivo en un salón con niños: los asistentes se interrumpen y responden a quien no les habla; de esa fricción sale su orden "no hables cuando yo hable". En paralelo, Lauren Tan —Potto— le da uno de los consejos más prácticos del vídeo: si conoces los términos correctos, ganas control; con vocabulario alto y vago solo puedes expresar el objetivo, mientras que la terminología técnica da palanca. Berman lo confirma desde su propia experiencia con edición de vídeo: su equipo no lanza archivos y recibe vídeos perfectos, sigue prompteando, y funciona mejor cuanto conoce las palabras de keyframe, tipo de zoom o iluminación global. xQc lleva esa idea más lejos y propone construir un "traductor" que convierta su jerga de gamer en el término técnico preciso.
+
+#### Prompting con el cuerpo y con la pantalla
+
+La técnica que Berman considera más original es el prompting corporal. Cuando el texto no consigue que un personaje haga una animación concreta, xQc grabó un vídeo de sí mismo, en su oficina, ejecutando el movimiento que quería —rodar al pulsar shift, ataque, animación de reposo— y lo subió como referencia. El modelo lo replicó. Berman generaliza la idea: si sirve en el mundo físico, sirve también en una app —señalar un elemento y decir "muévelo ahí"— y funciona porque el vídeo comunica simultáneamente la intención y la geometría del movimiento. Es un contrapunto directo al problema de la interfaz textual: hay cosas que cuesta enunciar y que basta con mostrar.
+
+#### Qué significa para el futuro del software
+
+La conversación deriva hacia empleo y creación. Lauren Tan plantea que el usuario medio acabará construyendo sus propios juegos y software, pero seguirá usando lo que construyan los ingenieros, y se pregunta quién hará Unreal o Roblox. Berman discrepa en parte: la IA podría construir el propio motor, y de hecho él ha visto demostraciones fotorrealistas en 3D escritas directamente en C, sin Unreal. El consenso matizado es que los ingenieros no desaparecen, pero que los roles se mezclan —diseñadores de juego que hacen ingeniería, comerciales que hacen ingeniería— y que cada vez más gente podrá construir cosas. El cierre es una instantánea personal: una semana antes xQc buscaba juegos en Steam; ahora construye los suyos, le gustan y su equipo los juega. Berman subraya que sigue aprendiendo lo básico y que su uso es todavía torpe, lo que hace más llamativo el avance, y menciona que todo se hizo con Astra 6.3, link a su propia revisión.
+
+### 🔗 Referencias
+
+| Tipo | Referencia | Enlace |
+|---|---|---|
+| Producto | OpenAI · Codex (subagentes, modo persistente) | https://openai.com |
+| Producto | GPT-6.3 Astra | https://openai.com |
+| Empresa | Firecrawl · Alexandria (patrocinador) | https://www.firecrawl.dev |
+| Plataforma | Roblox | https://www.roblox.com |
+| Plataforma | Steam | https://store.steampowered.com |
+| Motor | Unreal Engine | https://www.unrealengine.com |
+| Personas | Lauren Tan ("Potto") y Tibo, de OpenAI | — |
+
+---
 ## [Matthew Berman] Anthropic Is WAY Further Ahead Than We Thought
 **Fecha:** 2026-12-13
 **URL:** https://www.youtube.com/watch?v=ykamGE8Eghg

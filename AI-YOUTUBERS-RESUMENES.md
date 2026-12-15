@@ -1,6 +1,163 @@
 # 📹 Resúmenes AI YouTubers  
 Canales: Javier Garzás, Matt Wolfe, Matthew Berman
 
+## [Matthew Berman] What xQc Gets Right About AI
+
+**Fecha:** 2026-12-15
+**URL:** https://www.youtube.com/watch?v=I_DQY3v5Hfo
+**Video ID:** I_DQY3v5Hfo
+
+### 📝 Resumen
+
+Berman analiza el caso de xQc, uno de los mayores streamers del mundo, que hasta hace una semana nunca había hecho *vibe coding* y que en pocos días se ha convertido en el tema de conversación de la industria de la IA. Su tesis es que, lejos de ser un espectáculo, xQc está inventando técnicas de prompting que mezclan intuición de jugador con mecánicas reales de agentes: uso exclusivo de voz, subagentes en paralelo, tolerancia total al gasto y prompting con el cuerpo. Berman separa lo que funciona de lo que es puro estilo.
+
+#### Un novato expuesto en directo
+
+El punto de partida es vulnerable y reconocible: xQc buscaba un juego en Steam, no lo encontró y decidió construir el suyo. Su primer prompt es un FPS de extracción en Roblox con una isla unida por puentes a zonas mayores, voz a voz, sin apoyo de texto. A partir de ahí, el vídeo sigue el aprendizaje a ciegas: descubrir que el agente también juega al juego mientras lo construye, que existe Git —pregunta literalmente qué es—, que existe GitHub, que existe un orquestador y que existen subagentes. Berman señala que esa exposición, sin pudor y sin jerga, es lo más valioso del fenómeno: un público enorme e inmune a los matices está viendo en directo qué es la IA útil.
+
+#### Voz, flujo y "rage prompting"
+
+xQc escribe únicamente hablando, sin borrar: dice lo que quiere, se equivoca, se contesta, se lo repite al modelo y sigue adelante. Berman lo considera una buena técnica —dejar fluir el pensamiento y corregirse sobre la marcha— y lo conecta con una inversión de la vieja ortodoxia: hace dos años se enseñaba a pulir el prompt con las palabras exactas; ahora basta con decir qué se quiere y seguir hablando. De ahí nace el "rage prompting": gritarle al agente, ordenar "no hables cuando yo hable", amenazar con despedirlo, reprogramar sesiones de trabajo con arengas de fábrica. Berman recuerda que hubo una época en que amenazar al agente mejoraba su rendimiento y ve en xQc la versión extrema de ese instinto.
+
+#### Swarm, mega cook y subagentes en paralelo
+
+El vocabulario propio de xQc se ha convertido en doctrina. "Swarm" significa lanzar subagentes a docenas y en paralelo; "mega cook" significa, sencillamente, hacer el mejor trabajo posible; "overcooked" es la retractación. Berman explica que el streamer puede permitírselo porque el coste le da igual: pide expresamente el mayor número de agentes y la mayor velocidad posibles. Ahí entra el consejo de Tibo, de OpenAI: permitir hasta 128 subagentes y el modo persistente en Codex, incluso añadiendo una instrucción global que ordene buscar siempre acciones en paralelo sin esperar petición explícita. Berman avisa de que ese truco consume la cuota de forma casi instantánea, y de paso cuenta que OpenAI incluyó un patrocinio de Firecrawl para dar al agente datos web y benchmarks en vivo.
+
+#### Orquestación y control del vocabulario
+
+Más allá del volumen, Berman destaca la evolución conceptual: xQc nombra a un agente como orquestador, reparte funciones entre modelos —Claude, Codex, otros—, y trata los subagentes como personal al que se asigna trabajo. También aparece un problema real, vivo en un salón con niños: los asistentes se interrumpen y responden a quien no les habla; de esa fricción sale su orden "no hables cuando yo hable". En paralelo, Lauren Tan —Potto— le da uno de los consejos más prácticos del vídeo: si conoces los términos correctos, ganas control; con vocabulario alto y vago solo puedes expresar el objetivo, mientras que la terminología técnica da palanca. Berman lo confirma desde su propia experiencia con edición de vídeo: su equipo no lanza archivos y recibe vídeos perfectos, sigue prompteando, y funciona mejor cuanto conoce las palabras de keyframe, tipo de zoom o iluminación global. xQc lleva esa idea más lejos y propone construir un "traductor" que convierta su jerga de gamer en el término técnico preciso.
+
+#### Prompting con el cuerpo y con la pantalla
+
+La técnica que Berman considera más original es el prompting corporal. Cuando el texto no consigue que un personaje haga una animación concreta, xQc grabó un vídeo de sí mismo, en su oficina, ejecutando el movimiento que quería —rodar al pulsar shift, ataque, animación de reposo— y lo subió como referencia. El modelo lo replicó. Berman generaliza la idea: si sirve en el mundo físico, sirve también en una app —señalar un elemento y decir "muévelo ahí"— y funciona porque el vídeo comunica simultáneamente la intención y la geometría del movimiento. Es un contrapunto directo al problema de la interfaz textual: hay cosas que cuesta enunciar y que basta con mostrar.
+
+#### Qué significa para el futuro del software
+
+La conversación deriva hacia empleo y creación. Lauren Tan plantea que el usuario medio acabará construyendo sus propios juegos y software, pero seguirá usando lo que construyan los ingenieros, y se pregunta quién hará Unreal o Roblox. Berman discrepa en parte: la IA podría construir el propio motor, y de hecho él ha visto demostraciones fotorrealistas en 3D escritas directamente en C, sin Unreal. El consenso matizado es que los ingenieros no desaparecen, pero que los roles se mezclan —diseñadores de juego que hacen ingeniería, comerciales que hacen ingeniería— y que cada vez más gente podrá construir cosas. El cierre es una instantánea personal: una semana antes xQc buscaba juegos en Steam; ahora construye los suyos, le gustan y su equipo los juega. Berman subraya que sigue aprendiendo lo básico y que su uso es todavía torpe, lo que hace más llamativo el avance, y menciona que todo se hizo con Astra 6.3, link a su propia revisión.
+
+### 🔗 Referencias
+
+| Tipo | Referencia | Enlace |
+|---|---|---|
+| Producto | OpenAI · Codex (subagentes, modo persistente) | https://openai.com |
+| Producto | GPT-6.3 Astra | https://openai.com |
+| Empresa | Firecrawl · Alexandria (patrocinador) | https://www.firecrawl.dev |
+| Plataforma | Roblox | https://www.roblox.com |
+| Plataforma | Steam | https://store.steampowered.com |
+| Motor | Unreal Engine | https://www.unrealengine.com |
+| Personas | Lauren Tan ("Potto") y Tibo, de OpenAI | — |
+
+---
+## [Matt Wolfe] GPT-6.3 Astra is WAY Better Than I Expected!
+
+**Fecha:** 2026-12-15
+**URL:** https://www.youtube.com/watch?v=SNiOGPa752Q
+**Video ID:** SNiOGPa752Q
+
+### 📝 Resumen
+
+Wolfe revisa GPT-6.3 Astra tras un fin de semana intensivo de pruebas. El modelo se desplegó un viernes, apenas diez minutos después de que publicara su vídeo semanal de noticias, por lo que dedica el vídeo a mostrar sus propias demos y el aluvión de creaciones que han aparecido en X y en otros canales. Su veredicto: es su nuevo modelo favorito, con un salto mucho mayor en tareas creativas y visuales que en conversación ordinaria.
+
+#### Lanzamiento, disponibilidad y precio
+
+Astra empezó a desplegarse el viernes para los planes Plus, Pro, Business, Enterprise y Edu dentro de ChatGPT y Codex, es decir, desde el nivel de 20 dólares al mes. En la API mantiene el precio del modelo anterior: 8 dólares por millón de tokens de entrada y 40 dólares por millón de salida. Wolfe insiste en que, con ese nivel de precios, la pregunta relevante no es solo qué puntuación saca en benchmarks, sino cuánto cuesta la tarea que resuelve.
+
+#### Benchmarks: cerca del rival, mucho más barato
+
+En el índice de Artificial Analysis, 6.2 sube de 62 a 64 frente a los 65 de Claude Fable 5.2, apenas un punto de diferencia. La distancia se vuelve enorme en coste por tarea: algo más de 6 dólares con Astra frente a más de 26 con Fable. En Terminal Bench, la prueba de programación que OpenAI destaca, Astra marca 67,3% frente al 65,8% del rival. En conocimiento factual el modelo aparece algo más propenso que 6.2 a adivinar y equivocarse. Además, cuando OpenAI dio las mismas 855 instrucciones de sitios web a 6.2 y a 6.3, los revisores eligieron casi cuatro de cada cinco veces la creación de la nueva versión. Wolfe advierte que los benchmarks narran solo una parte de cómo se siente el modelo.
+
+#### Comprensión de vídeo y modo persistente en Codex
+
+La capacidad que más le ilusionaba es la comprensión de vídeo: ahora puede subir un vídeo y verlo y oírlo a la vez, algo que antes solo tenía Gemini. Wolfe lo ilustra con un aplauso: la transcripción o el audio aislado no bastan para saber si las manos se juntan cuando suena el aplauso, y el modelo sí puede detenerse en un tramo concreto de un vídeo largo y revisarlo. A esto se añade un nuevo modo persistente dentro de Codex: un solo comando y el sistema trabaja durante horas, probando, volviendo atrás y corrigiendo detalles por su cuenta.
+
+#### Sitios web, SVG y modelado 3D
+
+Sus pruebas propias recorren tres terrenos. Primero, webs: le pidió que lo impresionara y obtuvo *Offworld*, un sitio con planetas explorables —uno de ellos con un árbol linterna que se enciende al apagar la luz— generado como un único archivo HTML; el diseño le pareció algo menos vistoso que lo que hace Gemini Neon, pero usó el modelo para rediseñar por completo mattwolf.com, con arte generado y un conmutador día/noche. Segundo, código como dibujo: en su *Busey Bench*, donde cada figura es SVG escrito por el modelo, Astra subió de 7,4 a 8,1 puntos según tres jueces, colocándose primero entre 334 modelos, aunque tardó 16 minutos y 40 segundos frente a 5 y 25 de la versión anterior. Tercero, 3D: generó un avatar animado con fondo transparente y un cabezón imprimible en 3D ajustado a través de Bambu Studio tras corregir errores flagrantes de la primera versión.
+
+#### Juegos con IA: de la demo a la iteración real
+
+Donde Wolfe pone más énfasis es en la calidad de diseño. Con 6.3 pidió un juego y devolvió *Hexbound*, un roguelite de 13 minutos y 16 segundos de generación con doble salto, esquiva y mejoras persistentes que sobreviven al cierre del juego. Critica la ingenuidad del circuito demos: todos celebran el clip y nadie vuelve a abrir el juego; él decidió lo contrario, y ha pasado el fin de semana iterando en un juego zombie llamado provisionalmente *Deadfall*, horas de prompt, prueba, arreglo y equilibrado. Para no jugarlo 104 veces él mismo, hizo que un bot creado con Astra jugara ese número de partidas: al principio subía al helicóptero cero veces de 104; tras ajustar mejoras, dificultad de los zombis y condiciones iniciales, pasó a lograrlo 22 de cada 104. El dato dice si el juego es ganable, no si es divertido, pero automatiza el test de equilibrado. Incluye además una misión secundaria que consiste en rescatar a un pingüino.
+
+#### Generación y edición de vídeo
+
+La primera instrucción que le dio fue la de crear un vídeo animado de presentación, y el modelo elaboró una pieza de 52 segundos en unos 15 minutos en la que unos pétalos se mueven al ritmo de un bajo; sin pedirle nada sobre música, escribió código para simular la cuerda pulsada y usó ese mismo tiempo para animar la flor. En edición, resaltan un experimento con 280.000 caídas de canicas simuladas para elegir qué clavo quitar en una máquina de bolas —quitar el clavo correcto convertía 750 fallos en aciertos y perdía 254 entradas válidas— y la reedición con material y gráficos nuevos de dos vídeos previos (Rivian y la bici eléctrica Also), donde generó animaciones explicativas para explicar el sistema de pedales.
+
+#### Lo que está haciendo la comunidad
+
+Wolfe repasa ejemplos muy variados: *Aftershock* de Matt Shumer, con más de 400 actualizaciones y 301 sesiones de Codex, incluido un modo historia y un mapa de Miami; *Slop Water* de Theo Brown; *Linea GT* de Pietro Schirano, con 8 coches, 8 pistas y 32 eventos, ejecutado desde un único prompt que corrió 24 horas; *Mossmere* de Ethan Malik; un sistema casero de captura de movimiento enviado al modelo como vídeo; las animaciones 2D en Grease Pencil de Blender de Claire Voe y su película navideña de diez minutos con voces de ElevenLabs; el Zoom continuo de Thomas Ricard desde un protón hasta un centro de datos; la Sagrada Familia construida en dos minutos; un mundo *Afterlight* recorrible en el navegador; un cámara virtual para Blender; edición con efectos encadenados de Riley Brown; el reajuste de tiempos de voz en off y la reconstrucción de 132 milisegundos de una palabra cortada; el renderizador para el editor Scarlett del equipo de Matthew Berman, 25-40% más rápido; la recuperación de 21 minutos de metraje bloqueado en OBS; la comparación de análisis de un swing de golf con Gemini; drones sobre una obra preguntados por seguridad; una guitarra con notas y batería añadida vía Suno; el corte multicámara entre pianista y violonchelista según quién lleva la melodía; estimaciones de superficie de apartamentos con error medio del 0,13%; la detección de una fecha contradictoria en un correo de boletín; la configuración de seis impresoras 3D desde el móvil; unas Even Realities G2 convertidas en sonar por firmware propio; y los brazos robóticos de Vlad Marian que resolvieron un cubo de Rubik tras 25 horas, 74 habilidades reutilizadas y 597 dólares en API.
+
+#### Veredicto y límites
+
+La conclusión es matizada: para preguntas, resumir artículos o responder correos, el bache entre 6.2 y 6.3 no se nota, porque los modelos ya son buenos en eso. El salto aparece en lo creativo: entender vídeo, encontrar tomas concretas dentro de horas de metraje, animar explicando mecanismos y diseñar juegos. Wolfe lo encontró más rápido que Claude para sus proyectos de vídeo y se sorprendió de lo difícil que ha sido alcanzar los límites de uso, incluso en modo ultra a 1,5x con el plan de 200 dólares, aunque reconoce que esa experiencia puede no replicarse en planes menores. Cierra invitando a compartir juegos jugables —su crítica de fondo a la cultura de demos— y aclara que el vídeo no está patrocinado.
+
+### 🔗 Referencias
+
+| Tipo | Referencia | Enlace |
+|---|---|---|
+| Producto | OpenAI · GPT-6.3 Astra (ChatGPT y Codex) | https://openai.com |
+| Análisis | Artificial Analysis (índice y coste por tarea) | https://artificialanalysis.ai |
+| Benchmark | Terminal Bench (programación) | — |
+| Sitio personal | mattwolf.com (rediseñado con Astra) | https://mattwolf.com |
+| Boletín | FutureTools | https://www.futuretools.io |
+| Proyecto | Busey Bench (retratos SVG generados) | — |
+| Herramienta | Blender · Grease Pencil | https://www.blender.org |
+| Herramienta | ElevenLabs (voces) | https://elevenlabs.io |
+| Herramienta | Suno (música) | https://suno.com |
+| Herramienta | Bambu Studio (impresión 3D) | https://bambulab.com |
+| Producto | Even Realities G2 (gafas) | — |
+| Modelo comparado | Claude Fable 5.2 | https://www.anthropic.com |
+
+---
+## [Javier Garzás] La IA se está cargando el trabajo en equipo
+
+**Fecha:** 2026-12-14
+**URL:** https://www.youtube.com/watch?v=m1NpnRtbuno
+**Video ID:** m1NpnRtbuno
+
+### 📝 Resumen
+
+Garzás parte de una paradoja que ve en los equipos que asesora: nunca había sido tan alta la productividad por persona y, al mismo tiempo, nunca se había trabajado tan poco en equipo. El vídeo analiza cómo la adopción individual de la IA está reconstruyendo al "programador cowboy solitario" que la cultura ágil había intentado desterrar, y propone recuperar prácticas de coordinación adaptadas a equipos de dos a cuatro personas.
+
+#### El individualismo que vuelve con la IA
+
+En 233 Academy y en las empresas con las que colabora se repite el mismo patrón: cada profesional monta su propio "chiringuito" con sus agentes, sus MCPs, sus skills y sus herramientas, y deja de compartir lo que descubre. El resultado es que dos personas resuelven el mismo problema por duplicado, se repiten errores ya resueltos y, sobre todo, aparece un riesgo nuevo: el conocimiento creado con IA es frágil y volatiliza cuando alguien se va de la empresa o simplemente desaparece un portátil. Garzás cita casos anónimos de compañías medianas y grandes que ya han perdido conocimiento útil por esta vía, y observa con ironía que herramientas "muy viejunas" como GitHub estén volviendo a la vida precisamente por eso: porque obligan a versionar, compartir y respaldar.
+
+#### Productividad alta, equipos más pequeños y menos coordinación
+
+La segunda pieza del diagnóstico es el tamaño. Los equipos de trabajo del conocimiento son hoy mucho más pequeños —dos, tres, cuatro personas— y muchas de las prácticas heredadas de la agilidad estaban pensadas para grupos de siete más menos dos. Eso ha hecho caer en desuso rituales que antes parecían imprescindibles. Pero, según Garzás, no es solo una cuestión de tamaño: ahora también hay que coordinarse con los agentes de IA de cada persona, lo que añade una capa de complejidad nueva a la coordinación humana. El profesional pasa el día "de agente en agente validando y validando", abstraído del resto del equipo.
+
+#### El daily como ceremonia de coordinación
+
+La práctica más antigua y peor implementada de todas —el daily— se ha convertido para ellos en una ceremonia vital. No por metodología, sino por función: obliga a hablarse directamente, a poner en común qué hace cada uno, a evitar duplicidades y a impedir que una buena práctica descubierta por una persona se pierda porque no se la contó a otra. Es el ejemplo que Garzás usa para sostener que las prácticas "de mínimos y de sentido común" están resolviendo mejor el problema que cualquier herramienta sofisticada.
+
+#### Repositorios, skills y plugins como memoria del equipo
+
+Garzás defiende que todo lo que se produce con IA debe vivir en repositorios compartidos: no solo código, también las skills (carpetas con `SKILL.md`) que encapsulan procesos que antes costaban días y ahora se resuelven en minutos. Añade una segunda capa: los plugins del entorno de Anthropic, que permiten empaquetar skills, conectores y formas de trabajar con cierta arquitectura y estandarización, funcionando como un onboarding interno. Es repositorio, conversión de conocimiento tácito en activo reutilizable y forma de que un avance individual se convierta en capacidad del equipo. El mismo argumento aplica a las herramientas antiguas: si se marcha una máquina o una persona, lo que estaba solo en su equipo se pierde.
+
+#### Redescubrir el pair programming y el mob programming
+
+La propuesta operativa concreta es recuperar dos prácticas de la Extreme Programming y del arsenal ágil, reutilizadas en clave actual. El pair programming —dos personas en el mismo equipo, no necesariamente para programar, sino para que el perfil de uno sepa lo que hace el otro— y el mob programming —todo el grupo frente a un único monitor, todas las mentes en la misma pantalla, tanto para producir como para aprender—. Garzás insiste en que el valor no está en la práctica literal, sino en la idea de fondo: forzar la visibilidad del trabajo ajeno y el aprendizaje compartido en un contexto donde cada uno trabaja con su propia flota de agentes.
+
+#### La tercera era de la gestión y el retorno de la cultura ágil
+
+Garzás sitúa el momento actual como una "tercera era" de la ingeniería de software y la gestión de proyectos, comparable al momento en que nació el manifiesto ágil: hay que inventar nuevas formas de coordinarse entre humanos y de coordinarse con agentes. Aclara que sigue criticando lo que de Scrum no funciona hoy, pero reivindica que toda la parte cultural y humana de la agilidad —colaboración, objetivo común, especialización multifuncional, retroalimentación constante, equipos planos, limitación de canales de comunicación, motivación— es hoy más necesaria que nunca, no menos. Recuerda además la genealogía de esa corriente: agilidad, Management 3.0 y, antes, Peopleware.
+
+#### Lo que se pierde cuando el conocimiento no se comparte
+
+El cierre es una advertencia en forma de espejo: el "cowboy solitario" que se criticaba hace años en la programación ha vuelto, pero con profesionales que usan IA y trabajan en equipos diminutos. Cada uno gestiona sus agentes, sus skills, sus APIs y sus MCPs, con el riesgo consiguiente de clima laboral y de pérdida de conocimiento. Garzás abre explícitamente la conversación a los comentarios para saber cómo otros equipos están resolviendo el problema, y menciona su libro *Irremplazable en la era de la IA* como ampliación de estos temas.
+
+### 🔗 Referencias
+
+| Tipo | Referencia | Enlace |
+|---|---|---|
+| Libro | Javier Garzás, *Irremplazable en la era de la IA* | — (enlace en la descripción del vídeo de YouTube) |
+| Repositorio | GitHub (gestión de versiones y conocimiento compartido) | https://github.com |
+| Concepto | Manifiesto ágil y Extreme Programming (pair / mob programming) | — |
+| Marco | Management 3.0 | — |
+| Libro | *Peopleware*, DeMarco y Lister | — |
+| Producto | Plugins y skills del entorno Anthropic / Claude | https://www.anthropic.com |
+
+---
 ## [Matthew Berman] Anthropic Is WAY Further Ahead Than We Thought
 **Fecha:** 2026-12-13
 **URL:** https://www.youtube.com/watch?v=ykamGE8Eghg

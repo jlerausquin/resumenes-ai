@@ -1,5 +1,65 @@
 # 📹 Resúmenes — Matt Wolfe
 
+## [Matt Wolfe] GPT-6.3 Astra is WAY Better Than I Expected!
+
+**Fecha:** 2026-12-15
+**URL:** https://www.youtube.com/watch?v=SNiOGPa752Q
+**Video ID:** SNiOGPa752Q
+
+### 📝 Resumen
+
+Wolfe revisa GPT-6.3 Astra tras un fin de semana intensivo de pruebas. El modelo se desplegó un viernes, apenas diez minutos después de que publicara su vídeo semanal de noticias, por lo que dedica el vídeo a mostrar sus propias demos y el aluvión de creaciones que han aparecido en X y en otros canales. Su veredicto: es su nuevo modelo favorito, con un salto mucho mayor en tareas creativas y visuales que en conversación ordinaria.
+
+#### Lanzamiento, disponibilidad y precio
+
+Astra empezó a desplegarse el viernes para los planes Plus, Pro, Business, Enterprise y Edu dentro de ChatGPT y Codex, es decir, desde el nivel de 20 dólares al mes. En la API mantiene el precio del modelo anterior: 8 dólares por millón de tokens de entrada y 40 dólares por millón de salida. Wolfe insiste en que, con ese nivel de precios, la pregunta relevante no es solo qué puntuación saca en benchmarks, sino cuánto cuesta la tarea que resuelve.
+
+#### Benchmarks: cerca del rival, mucho más barato
+
+En el índice de Artificial Analysis, 6.2 sube de 62 a 64 frente a los 65 de Claude Fable 5.2, apenas un punto de diferencia. La distancia se vuelve enorme en coste por tarea: algo más de 6 dólares con Astra frente a más de 26 con Fable. En Terminal Bench, la prueba de programación que OpenAI destaca, Astra marca 67,3% frente al 65,8% del rival. En conocimiento factual el modelo aparece algo más propenso que 6.2 a adivinar y equivocarse. Además, cuando OpenAI dio las mismas 855 instrucciones de sitios web a 6.2 y a 6.3, los revisores eligieron casi cuatro de cada cinco veces la creación de la nueva versión. Wolfe advierte que los benchmarks narran solo una parte de cómo se siente el modelo.
+
+#### Comprensión de vídeo y modo persistente en Codex
+
+La capacidad que más le ilusionaba es la comprensión de vídeo: ahora puede subir un vídeo y verlo y oírlo a la vez, algo que antes solo tenía Gemini. Wolfe lo ilustra con un aplauso: la transcripción o el audio aislado no bastan para saber si las manos se juntan cuando suena el aplauso, y el modelo sí puede detenerse en un tramo concreto de un vídeo largo y revisarlo. A esto se añade un nuevo modo persistente dentro de Codex: un solo comando y el sistema trabaja durante horas, probando, volviendo atrás y corrigiendo detalles por su cuenta.
+
+#### Sitios web, SVG y modelado 3D
+
+Sus pruebas propias recorren tres terrenos. Primero, webs: le pidió que lo impresionara y obtuvo *Offworld*, un sitio con planetas explorables —uno de ellos con un árbol linterna que se enciende al apagar la luz— generado como un único archivo HTML; el diseño le pareció algo menos vistoso que lo que hace Gemini Neon, pero usó el modelo para rediseñar por completo mattwolf.com, con arte generado y un conmutador día/noche. Segundo, código como dibujo: en su *Busey Bench*, donde cada figura es SVG escrito por el modelo, Astra subió de 7,4 a 8,1 puntos según tres jueces, colocándose primero entre 334 modelos, aunque tardó 16 minutos y 40 segundos frente a 5 y 25 de la versión anterior. Tercero, 3D: generó un avatar animado con fondo transparente y un cabezón imprimible en 3D ajustado a través de Bambu Studio tras corregir errores flagrantes de la primera versión.
+
+#### Juegos con IA: de la demo a la iteración real
+
+Donde Wolfe pone más énfasis es en la calidad de diseño. Con 6.3 pidió un juego y devolvió *Hexbound*, un roguelite de 13 minutos y 16 segundos de generación con doble salto, esquiva y mejoras persistentes que sobreviven al cierre del juego. Critica la ingenuidad del circuito demos: todos celebran el clip y nadie vuelve a abrir el juego; él decidió lo contrario, y ha pasado el fin de semana iterando en un juego zombie llamado provisionalmente *Deadfall*, horas de prompt, prueba, arreglo y equilibrado. Para no jugarlo 104 veces él mismo, hizo que un bot creado con Astra jugara ese número de partidas: al principio subía al helicóptero cero veces de 104; tras ajustar mejoras, dificultad de los zombis y condiciones iniciales, pasó a lograrlo 22 de cada 104. El dato dice si el juego es ganable, no si es divertido, pero automatiza el test de equilibrado. Incluye además una misión secundaria que consiste en rescatar a un pingüino.
+
+#### Generación y edición de vídeo
+
+La primera instrucción que le dio fue la de crear un vídeo animado de presentación, y el modelo elaboró una pieza de 52 segundos en unos 15 minutos en la que unos pétalos se mueven al ritmo de un bajo; sin pedirle nada sobre música, escribió código para simular la cuerda pulsada y usó ese mismo tiempo para animar la flor. En edición, resaltan un experimento con 280.000 caídas de canicas simuladas para elegir qué clavo quitar en una máquina de bolas —quitar el clavo correcto convertía 750 fallos en aciertos y perdía 254 entradas válidas— y la reedición con material y gráficos nuevos de dos vídeos previos (Rivian y la bici eléctrica Also), donde generó animaciones explicativas para explicar el sistema de pedales.
+
+#### Lo que está haciendo la comunidad
+
+Wolfe repasa ejemplos muy variados: *Aftershock* de Matt Shumer, con más de 400 actualizaciones y 301 sesiones de Codex, incluido un modo historia y un mapa de Miami; *Slop Water* de Theo Brown; *Linea GT* de Pietro Schirano, con 8 coches, 8 pistas y 32 eventos, ejecutado desde un único prompt que corrió 24 horas; *Mossmere* de Ethan Malik; un sistema casero de captura de movimiento enviado al modelo como vídeo; las animaciones 2D en Grease Pencil de Blender de Claire Voe y su película navideña de diez minutos con voces de ElevenLabs; el Zoom continuo de Thomas Ricard desde un protón hasta un centro de datos; la Sagrada Familia construida en dos minutos; un mundo *Afterlight* recorrible en el navegador; un cámara virtual para Blender; edición con efectos encadenados de Riley Brown; el reajuste de tiempos de voz en off y la reconstrucción de 132 milisegundos de una palabra cortada; el renderizador para el editor Scarlett del equipo de Matthew Berman, 25-40% más rápido; la recuperación de 21 minutos de metraje bloqueado en OBS; la comparación de análisis de un swing de golf con Gemini; drones sobre una obra preguntados por seguridad; una guitarra con notas y batería añadida vía Suno; el corte multicámara entre pianista y violonchelista según quién lleva la melodía; estimaciones de superficie de apartamentos con error medio del 0,13%; la detección de una fecha contradictoria en un correo de boletín; la configuración de seis impresoras 3D desde el móvil; unas Even Realities G2 convertidas en sonar por firmware propio; y los brazos robóticos de Vlad Marian que resolvieron un cubo de Rubik tras 25 horas, 74 habilidades reutilizadas y 597 dólares en API.
+
+#### Veredicto y límites
+
+La conclusión es matizada: para preguntas, resumir artículos o responder correos, el bache entre 6.2 y 6.3 no se nota, porque los modelos ya son buenos en eso. El salto aparece en lo creativo: entender vídeo, encontrar tomas concretas dentro de horas de metraje, animar explicando mecanismos y diseñar juegos. Wolfe lo encontró más rápido que Claude para sus proyectos de vídeo y se sorprendió de lo difícil que ha sido alcanzar los límites de uso, incluso en modo ultra a 1,5x con el plan de 200 dólares, aunque reconoce que esa experiencia puede no replicarse en planes menores. Cierra invitando a compartir juegos jugables —su crítica de fondo a la cultura de demos— y aclara que el vídeo no está patrocinado.
+
+### 🔗 Referencias
+
+| Tipo | Referencia | Enlace |
+|---|---|---|
+| Producto | OpenAI · GPT-6.3 Astra (ChatGPT y Codex) | https://openai.com |
+| Análisis | Artificial Analysis (índice y coste por tarea) | https://artificialanalysis.ai |
+| Benchmark | Terminal Bench (programación) | — |
+| Sitio personal | mattwolf.com (rediseñado con Astra) | https://mattwolf.com |
+| Boletín | FutureTools | https://www.futuretools.io |
+| Proyecto | Busey Bench (retratos SVG generados) | — |
+| Herramienta | Blender · Grease Pencil | https://www.blender.org |
+| Herramienta | ElevenLabs (voces) | https://elevenlabs.io |
+| Herramienta | Suno (música) | https://suno.com |
+| Herramienta | Bambu Studio (impresión 3D) | https://bambulab.com |
+| Producto | Even Realities G2 (gafas) | — |
+| Modelo comparado | Claude Fable 5.2 | https://www.anthropic.com |
+
+---
 ## [Matt Wolfe] AI News: 5 Things That Blew My Mind This Week
 
 **Fecha:** 2026-12-11
