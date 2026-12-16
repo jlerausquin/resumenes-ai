@@ -1,7 +1,7 @@
 # 📹 Resúmenes
 
 Resúmenes de los canales de IA y de aprendizaje monitorizados, y de podcasts.
-Última actualización: 2026-12-15 08:05
+Última actualización: 2026-12-16 08:03
 
 ---
 
