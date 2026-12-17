@@ -1,5 +1,63 @@
 # 📹 Resúmenes — Matt Wolfe
 
+## [Matt Wolfe] ChatGPT Just Changed How I Use My Computer
+
+**Fecha:** 2026-12-17
+**URL:** https://www.youtube.com/watch?v=LMPo_oh-T1U
+**Video ID:** LMPo_oh-T1U
+
+### 📝 Resumen
+
+#### Qué es Skydive y por qué le hizo cambiar de opinión
+Matt Wolfe abre reconociendo que era escéptico: no le gusta hablar con sus dispositivos, prefiere teclado y ratón, y no es usuario de Siri ni de Alexa. Aun así, horas después del lanzamiento de Skydive, la nueva función de OpenAI que controla el ordenador, se encontró caminando por su oficina dictando una lista de tareas y viendo cómo la ejecutaba. El vídeo recoge sus propias pruebas y las de la comunidad en X y YouTube, y plantea la pregunta de si dentro de un año seguiremos usando el ordenador «a la manera antigua».
+
+#### Cómo ve la pantalla y por qué es más rápido que lo anterior
+Skydive está integrado en la app de escritorio de ChatGPT, de momento solo en Mac: aparece un icono junto al perfil y, al pulsarlo, se concede permiso para ver la pantalla y controlar el equipo. Se le puede escribir o hablar por micrófono. La diferencia clave frente a los agentes que hacían capturas de pantalla y «pensaban» entre clic y clic es que Skydive recibe un flujo de vídeo en vivo del escritorio y escucha la voz en tiempo real, así que ve lo que cambia mientras actúa. Según el blog de OpenAI que cita Wolfe, el mismo modelo con precisión similar reduce tareas que antes costaban unos 11 minutos a unos 2 minutos. Además puede dibujar sobre la pantalla: una flecha o un círculo señalan dónde está lo que busca. En el lanzamiento requiere un Mac con macOS 16 o superior y, en cuenta personal, ChatGPT Plus (planes desde 100 $/mes).
+
+#### Luces de estudio y videojuegos: pruebas propias
+Controlando la app Amaran de sus luces, verificó que puede cambiar los colores con las dos manos en el aire y sin mirar hacia abajo, y devolverlas después a su estado original. Con *Slay the Spire 2* (juego por turnos basado en cartas) le pidió que explicara en pantalla por qué tomaba cada decisión: el modelo razona el camino elegido, juega cartas de bloqueo, aplica debilidad y vulnerabilidad y superó el primer combate sin recibir daño, además de justificar qué carta añadía al mazo. Wolfe lo ve útil como entrenador de estrategia cuando se atasca. Con *Dead Cells*, un juego de acción en tiempo real, fue peor: entró en los ajustes para aprender los controles y avanzó bastante, pero acabó eliminado rápido, lo que sirve para medir el límite actual en reflejos. Un aviso persistente de «conexión lenta» le hizo dudar hasta que comprobó que su internet iba bien; el modelo le señaló que el test de velocidad no mide el tramo entre el usuario y Skydive.
+
+#### Blender: tutorial sobre medida y luego «hazlo tú»
+Le pidió generar un lobo 3D en Blender y lo completó en unos 3 minutos y 22 segundos, a un nivel reconocible aunque no espectacular. La parte que más le gustó fue el modo enseñanza: le dijo que no lo hiciera por él, sino que le llevara a la ventana de color y le guiara con flechas y círculos dibujados en pantalla. Skydive encerró en un círculo el color base, explicó que el hocico y las cuatro patas compartían material y señaló el botón para independizarlos, algo que Wolfe no sabía hacer. Es, en sus palabras, un tutorial hiperespecífico adaptado a lo que tiene delante, imposible de encontrar en YouTube. Cuando llegó al pelaje pidió que siguiera enseñándole y, después, que lo hiciera él; el flujo reversible entre aprender y delegar es lo que destaca como diferencial.
+
+#### Gestos, atajos y control por voz
+Inspirado por la demo de lanzamiento y por pruebas de otros creadores, le enseñó un atajo: si chasquea los dedos, abre Chrome; si repite, lo minimiza. El modelo memoriza la orden y la ejecuta cada vez. Wolfe tiene un Stream Deck y probablemente lo siga usando para automatizaciones, pero valora poder crear disparadores nuevos. También aparecen usos en vivo: revisar el chat de Twitch y resaltar comentarios sobre un proyecto, contar muletillas en una llamada, o un caso de GeoGuessr que resolvió con 24.827 puntos de 25.000 abriendo Google para buscar una señal de calle —trampa, admite, pero le pidieron ganar.
+
+#### Lo que hicieron otros usuarios
+Recogió numerosos experimentos: jugar a StarCraft II en nivel muy fácil, conducir en Cyberpunk 2077, llevar la cuenta de piedra-papel-tijera viendo las manos por la cámara, criticar la iluminación de un croma en QuickTime, editar una foto en Lightroom explicando qué hace cada control deslizante y luego hacerla por ti, dibujar un retrato en Freeform, doblar una grulla siguiendo un tutorial de YouTube (con órdenes de «retrocede 10 segundos y pausa»), editar vídeo en Final Cut Pro, montar en Descript y dictar despacio en Excalidraw para convertirlo en teleprompter, construir y probar un pequeño juego de ciudad mientras conecta Codex y Canva, cambiar un ajuste en cien vídeos uno a uno, espejar el iPhone en el Mac para tocar apps del teléfono, o controlar un brazo robótico real desde un panel de botones. Wolfe señala el contraargumento de un creador: si se pueden extraer los datos directamente, esperar a que haga clic en una hoja de cálculo tiene poco sentido — hay tareas donde el control visual es el último recurso. El caso más emotivo es el de Steve Way, que volvió a editar vídeo tras perder la capacidad de usar teclado.
+
+#### Precios y cuota: el mayor inconveniente
+En el plan Pro de 100 $/mes OpenAI estima unas 5 horas semanales de Skydive; en el de 200 $, unas 10; en el de 500 $, unas 25 a velocidad estándar, ampliables con el modelo más rápido. El problema es que la cuota se reparte entre ChatGPT, Codex y Skydive, y que también se consume mientras el sistema escucha y espera mientras piensas qué pedir. Wolfe calcula que, empezando a las 10:00, a las 11:00 ya estaría pensando en apagarlo para reservar contexto para Codex. Ese coste le hace dudar de que sustituya al teclado y el ratón: por 200 $/mes no se pueden dedicar 40 horas semanales a hablar con el ordenador.
+
+#### ¿Debe responder con voz?
+Le resultó extraño no recibir respuesta hablada, y al mismo tiempo lo prefiere: si solo necesita saber qué botón pulsar, que le dibuje un círculo basta; agradecería una voz breve en algunos casos, pero oír leer un tutorial entero sería molestía. El vídeo también señala que esto solo funciona en un entorno tranquilo: en un avión o en una cafetería llena de gente volvería a escribir.
+
+#### Valoración: la prueba será si lo sigue usando
+Wolfe constata que nada de esto es inédito en piezas sueltas —cambiar luces por voz lleva años existiendo—, pero que la combinación de hacer las cosas y enseñar a hacerlas, con opción de delegar cuando se acaba el tiempo, le parece lo más cercano a un Jarvis de Iron Man. Cree que su adopción depende de que se abarate y de que mucha gente lo pruebe; su prueba personal será si en una o dos semanas sigue usándolo en lugar del ratón o vuelve a sus viejos hábitos. Cierra animando a compartir experimentos en los comentarios.
+
+### 🔗 Referencias
+
+| Tipo | Referencia | Enlace |
+| --- | --- | --- |
+| 🎬 Vídeo | Vídeo de lanzamiento de Skydive (OpenAI) | https://www.youtube.com/watch?v=PTuBIC_1tmc |
+| 🎬 Vídeo | Chasquidos y chat de Twitch (Theo) | https://www.youtube.com/watch?v=UJMrCTgJi0I |
+| 🎬 Vídeo | Muletillas y GeoGuessr | https://www.youtube.com/watch?v=Nhs6sTIxsb4 |
+| 🎬 Vídeo | StarCraft II y Cyberpunk 2077 | https://www.youtube.com/watch?v=2lDQHLyMngI |
+| 🎬 Vídeo | Marcador de piedra-papel-tijera | https://www.youtube.com/watch?v=h9cjkIrU-CA |
+| 🎬 Vídeo | Iluminación de croma e Instagram | https://www.youtube.com/watch?v=AxQf3-gJwRY |
+| 🎬 Vídeo | Lightroom y AirDrop | https://www.youtube.com/watch?v=KmiMBQhGaac |
+| 🎬 Vídeo | Retrato en Freeform | https://www.youtube.com/watch?v=RrUdGA1XVZA |
+| 🎬 Vídeo | Edición en Descript y teleprompter | https://www.youtube.com/watch?v=MBM7soMfkBs |
+| 🎬 Vídeo | Tiny City (simulador de ciudad) | https://www.youtube.com/watch?v=eDxivJuAP6k |
+| 🎬 Vídeo | Steve Way vuelve a editar | https://www.youtube.com/watch?v=HyCI00V-rDA |
+| 🐦 Post | Grulla de papel siguiendo un tutorial | https://x.com/annietma/status/2132561445179314680 |
+| 🐦 Post | Edición en Final Cut Pro | https://x.com/Ishansharma7390/status/2132717848091132293 |
+| 🐦 Post | Espejado del iPhone en el Mac | https://x.com/heystefan_/status/2132701670610215242 |
+| 🐦 Post | Blender controlado desde el móvil | https://x.com/betomoedano/status/2132891557359440013 |
+| 🐦 Post | Objetos virtuales en el apartamento | https://x.com/h4nkdog/status/2132846356817485995 |
+| 🐦 Post | Brazo robótico | https://x.com/joshgruenstein/status/2132690652102037679 |
+
+---
 ## [Matt Wolfe] GPT-6.3 Astra is WAY Better Than I Expected!
 
 **Fecha:** 2026-12-15

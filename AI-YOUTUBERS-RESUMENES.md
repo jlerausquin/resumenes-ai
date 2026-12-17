@@ -1,6 +1,109 @@
 # 📹 Resúmenes AI YouTubers  
 Canales: Javier Garzás, Matt Wolfe, Matthew Berman
 
+## [Matt Wolfe] ChatGPT Just Changed How I Use My Computer
+
+**Fecha:** 2026-12-17
+**URL:** https://www.youtube.com/watch?v=LMPo_oh-T1U
+**Video ID:** LMPo_oh-T1U
+
+### 📝 Resumen
+
+#### Qué es Skydive y por qué le hizo cambiar de opinión
+Matt Wolfe abre reconociendo que era escéptico: no le gusta hablar con sus dispositivos, prefiere teclado y ratón, y no es usuario de Siri ni de Alexa. Aun así, horas después del lanzamiento de Skydive, la nueva función de OpenAI que controla el ordenador, se encontró caminando por su oficina dictando una lista de tareas y viendo cómo la ejecutaba. El vídeo recoge sus propias pruebas y las de la comunidad en X y YouTube, y plantea la pregunta de si dentro de un año seguiremos usando el ordenador «a la manera antigua».
+
+#### Cómo ve la pantalla y por qué es más rápido que lo anterior
+Skydive está integrado en la app de escritorio de ChatGPT, de momento solo en Mac: aparece un icono junto al perfil y, al pulsarlo, se concede permiso para ver la pantalla y controlar el equipo. Se le puede escribir o hablar por micrófono. La diferencia clave frente a los agentes que hacían capturas de pantalla y «pensaban» entre clic y clic es que Skydive recibe un flujo de vídeo en vivo del escritorio y escucha la voz en tiempo real, así que ve lo que cambia mientras actúa. Según el blog de OpenAI que cita Wolfe, el mismo modelo con precisión similar reduce tareas que antes costaban unos 11 minutos a unos 2 minutos. Además puede dibujar sobre la pantalla: una flecha o un círculo señalan dónde está lo que busca. En el lanzamiento requiere un Mac con macOS 16 o superior y, en cuenta personal, ChatGPT Plus (planes desde 100 $/mes).
+
+#### Luces de estudio y videojuegos: pruebas propias
+Controlando la app Amaran de sus luces, verificó que puede cambiar los colores con las dos manos en el aire y sin mirar hacia abajo, y devolverlas después a su estado original. Con *Slay the Spire 2* (juego por turnos basado en cartas) le pidió que explicara en pantalla por qué tomaba cada decisión: el modelo razona el camino elegido, juega cartas de bloqueo, aplica debilidad y vulnerabilidad y superó el primer combate sin recibir daño, además de justificar qué carta añadía al mazo. Wolfe lo ve útil como entrenador de estrategia cuando se atasca. Con *Dead Cells*, un juego de acción en tiempo real, fue peor: entró en los ajustes para aprender los controles y avanzó bastante, pero acabó eliminado rápido, lo que sirve para medir el límite actual en reflejos. Un aviso persistente de «conexión lenta» le hizo dudar hasta que comprobó que su internet iba bien; el modelo le señaló que el test de velocidad no mide el tramo entre el usuario y Skydive.
+
+#### Blender: tutorial sobre medida y luego «hazlo tú»
+Le pidió generar un lobo 3D en Blender y lo completó en unos 3 minutos y 22 segundos, a un nivel reconocible aunque no espectacular. La parte que más le gustó fue el modo enseñanza: le dijo que no lo hiciera por él, sino que le llevara a la ventana de color y le guiara con flechas y círculos dibujados en pantalla. Skydive encerró en un círculo el color base, explicó que el hocico y las cuatro patas compartían material y señaló el botón para independizarlos, algo que Wolfe no sabía hacer. Es, en sus palabras, un tutorial hiperespecífico adaptado a lo que tiene delante, imposible de encontrar en YouTube. Cuando llegó al pelaje pidió que siguiera enseñándole y, después, que lo hiciera él; el flujo reversible entre aprender y delegar es lo que destaca como diferencial.
+
+#### Gestos, atajos y control por voz
+Inspirado por la demo de lanzamiento y por pruebas de otros creadores, le enseñó un atajo: si chasquea los dedos, abre Chrome; si repite, lo minimiza. El modelo memoriza la orden y la ejecuta cada vez. Wolfe tiene un Stream Deck y probablemente lo siga usando para automatizaciones, pero valora poder crear disparadores nuevos. También aparecen usos en vivo: revisar el chat de Twitch y resaltar comentarios sobre un proyecto, contar muletillas en una llamada, o un caso de GeoGuessr que resolvió con 24.827 puntos de 25.000 abriendo Google para buscar una señal de calle —trampa, admite, pero le pidieron ganar.
+
+#### Lo que hicieron otros usuarios
+Recogió numerosos experimentos: jugar a StarCraft II en nivel muy fácil, conducir en Cyberpunk 2077, llevar la cuenta de piedra-papel-tijera viendo las manos por la cámara, criticar la iluminación de un croma en QuickTime, editar una foto en Lightroom explicando qué hace cada control deslizante y luego hacerla por ti, dibujar un retrato en Freeform, doblar una grulla siguiendo un tutorial de YouTube (con órdenes de «retrocede 10 segundos y pausa»), editar vídeo en Final Cut Pro, montar en Descript y dictar despacio en Excalidraw para convertirlo en teleprompter, construir y probar un pequeño juego de ciudad mientras conecta Codex y Canva, cambiar un ajuste en cien vídeos uno a uno, espejar el iPhone en el Mac para tocar apps del teléfono, o controlar un brazo robótico real desde un panel de botones. Wolfe señala el contraargumento de un creador: si se pueden extraer los datos directamente, esperar a que haga clic en una hoja de cálculo tiene poco sentido — hay tareas donde el control visual es el último recurso. El caso más emotivo es el de Steve Way, que volvió a editar vídeo tras perder la capacidad de usar teclado.
+
+#### Precios y cuota: el mayor inconveniente
+En el plan Pro de 100 $/mes OpenAI estima unas 5 horas semanales de Skydive; en el de 200 $, unas 10; en el de 500 $, unas 25 a velocidad estándar, ampliables con el modelo más rápido. El problema es que la cuota se reparte entre ChatGPT, Codex y Skydive, y que también se consume mientras el sistema escucha y espera mientras piensas qué pedir. Wolfe calcula que, empezando a las 10:00, a las 11:00 ya estaría pensando en apagarlo para reservar contexto para Codex. Ese coste le hace dudar de que sustituya al teclado y el ratón: por 200 $/mes no se pueden dedicar 40 horas semanales a hablar con el ordenador.
+
+#### ¿Debe responder con voz?
+Le resultó extraño no recibir respuesta hablada, y al mismo tiempo lo prefiere: si solo necesita saber qué botón pulsar, que le dibuje un círculo basta; agradecería una voz breve en algunos casos, pero oír leer un tutorial entero sería molestía. El vídeo también señala que esto solo funciona en un entorno tranquilo: en un avión o en una cafetería llena de gente volvería a escribir.
+
+#### Valoración: la prueba será si lo sigue usando
+Wolfe constata que nada de esto es inédito en piezas sueltas —cambiar luces por voz lleva años existiendo—, pero que la combinación de hacer las cosas y enseñar a hacerlas, con opción de delegar cuando se acaba el tiempo, le parece lo más cercano a un Jarvis de Iron Man. Cree que su adopción depende de que se abarate y de que mucha gente lo pruebe; su prueba personal será si en una o dos semanas sigue usándolo en lugar del ratón o vuelve a sus viejos hábitos. Cierra animando a compartir experimentos en los comentarios.
+
+### 🔗 Referencias
+
+| Tipo | Referencia | Enlace |
+| --- | --- | --- |
+| 🎬 Vídeo | Vídeo de lanzamiento de Skydive (OpenAI) | https://www.youtube.com/watch?v=PTuBIC_1tmc |
+| 🎬 Vídeo | Chasquidos y chat de Twitch (Theo) | https://www.youtube.com/watch?v=UJMrCTgJi0I |
+| 🎬 Vídeo | Muletillas y GeoGuessr | https://www.youtube.com/watch?v=Nhs6sTIxsb4 |
+| 🎬 Vídeo | StarCraft II y Cyberpunk 2077 | https://www.youtube.com/watch?v=2lDQHLyMngI |
+| 🎬 Vídeo | Marcador de piedra-papel-tijera | https://www.youtube.com/watch?v=h9cjkIrU-CA |
+| 🎬 Vídeo | Iluminación de croma e Instagram | https://www.youtube.com/watch?v=AxQf3-gJwRY |
+| 🎬 Vídeo | Lightroom y AirDrop | https://www.youtube.com/watch?v=KmiMBQhGaac |
+| 🎬 Vídeo | Retrato en Freeform | https://www.youtube.com/watch?v=RrUdGA1XVZA |
+| 🎬 Vídeo | Edición en Descript y teleprompter | https://www.youtube.com/watch?v=MBM7soMfkBs |
+| 🎬 Vídeo | Tiny City (simulador de ciudad) | https://www.youtube.com/watch?v=eDxivJuAP6k |
+| 🎬 Vídeo | Steve Way vuelve a editar | https://www.youtube.com/watch?v=HyCI00V-rDA |
+| 🐦 Post | Grulla de papel siguiendo un tutorial | https://x.com/annietma/status/2132561445179314680 |
+| 🐦 Post | Edición en Final Cut Pro | https://x.com/Ishansharma7390/status/2132717848091132293 |
+| 🐦 Post | Espejado del iPhone en el Mac | https://x.com/heystefan_/status/2132701670610215242 |
+| 🐦 Post | Blender controlado desde el móvil | https://x.com/betomoedano/status/2132891557359440013 |
+| 🐦 Post | Objetos virtuales en el apartamento | https://x.com/h4nkdog/status/2132846356817485995 |
+| 🐦 Post | Brazo robótico | https://x.com/joshgruenstein/status/2132690652102037679 |
+
+---
+## [Javier Garzás] El futuro del Product Manager con IA: 3 escenarios y qué hacer
+
+**Fecha:** 2026-12-17
+**URL:** https://www.youtube.com/watch?v=VNzF3sHYmeA
+**Video ID:** VNzF3sHYmeA
+
+### 📝 Resumen
+
+#### El humano como cuello de botella en equipos con 20 agentes por persona
+Garzás parte de su propia experiencia en 2Brains Academy: en su equipo trabaja una media de unos 20 agentes de IA por persona. Los agentes ya se encargan de las tareas repetitivas, la burocracia e incluso la programación, y multiplican por veinte la capacidad del equipo. Pero el cuello de botella es humano: se van horas supervisando lo que producen, validándolo y pidiéndoles nuevas tareas. La broma interna es que la procrastinación ha desaparecido, sustituida por un bucle constante de revisar a un agente, pasar al siguiente y dejar un emoji para cerrar la conversación. La IA necesita que alguien le diga qué hacer, le marque prioridades, la valide y, sobre todo, la coordine.
+
+#### Lo que ya se sabía de los equipos humanos y por qué ya no basta
+El autor recuerda que la disciplina de coordinar equipos tiene décadas de recorrido: desde *Peopleware* y el Management 3.0 hasta Scrum, con su foco en objetivos comunes, resolución de problemas y mejora continua. Nada de eso es nuevo; lo que cambia es el escenario: equipos cada vez más pequeños en humanos y poblados por muchos agentes. Y una lección clásica refundida por un estudio reciente de Google DeepMind (Santosh Narayan Leng, Alex Imas y otros economistas de Chicago y Columbia) bajo el nombre de «inteligencia en mosaico»: juntar perfiles humanos que se complementan dispara la capacidad del grupo, que el paper sitúa pasando de un 1,8 a un 5 (cifras que Garzás toma como orientativas).
+
+#### Tres problemas que hoy sostienen el puesto
+El primer problema es que **los agentes no se complementan entre ellos**: los que salen del mismo modelo comparten puntos fuertes y débiles, así que juntarlos suma «más de lo mismo», al contrario que un equipo humano que cubre las carencias de unos con otros. El segundo es que **no se coordinan solos**: el paper cita sistemas multiagente que fallan entre el 41 % y el 87 % porque pierden contexto, no se ponen de acuerdo y no se verifican entre ellos; otro trabajo de Google y MIT muestra que los errores de un enjambre sin control se pueden amplificar hasta 17 veces. La tercera es que **hace falta alguien que desatasque**: el estudio de DeepMind sostiene que meter un coordinador humano en el equipo multiplica su valor por tres, porque desbloquea el trabajo de los demás, habla con el departamento de al lado, llama a un cliente y conoce el contexto histórico que la IA no tiene. Un directivo le contó que abandonaron Scrum, las estimaciones y las dailies porque «el desarrollo con IA es por ahora un juego de product managers solitarios»: cada persona con su ejército de agentes, sin compartir con el resto.
+
+#### El perfil que escasea: qué debe saber un IA Product Manager
+Garzás describe el rol como distinto del PM burocrático que mueve tickets y facilita ceremonias. El IA PM construye por sí mismo pequeñas aplicaciones con IA para validar supuestas funcionalidades, sabe evaluar productos que responden con LLM (las *evals*), coordina personas y lidera equipos híbridos de humanos y agentes. Avisa, eso sí, de que esas soluciones no están pensadas para ir a producción sin un equipo técnico que las haga mantenibles y robustas. Recomienda posicionarse en ese perfil por escasez, y enlaza un radar gratuito de competencias elaborado a partir de 66 ofertas de empleo de IA product manager.
+
+#### Escenario 1: la IA automatiza lo repetitivo pero no se coordina
+Es prácticamente el presente. La IA se queda con lo procedimental, la síntesis y el análisis, con mejoras continuas, pero sin coordinación. En este escenario sobran perfiles técnicos atados a tareas repetitivas —desarrollo, testing, diseño— y desaparece el PM burócrata; sobreviven el IA PM que domina asignaturas clásicas (estrategia, discovery, priorización) más las nuevas, junto a los superespecialistas senior en nichos complejos. La señal de que algo así está ocurriendo es el «desplazamiento gradual»: se dejan de reponer puestos técnicos y aparecen más puestos de IA PM para gestionar equipos híbridos.
+
+#### Escenario 2: la IA aprende a coordinarse
+Si miles de agentes aprendieran a compartir contexto en tiempo real, sin reuniones ni pérdida de información, se rompería el límite del tamaño de los equipos. El autor anticipa macroempresas de IA, monopolios gigantescos que barren del mercado a compañías tradicionales lastradas por su legacy y su burocracia. Caería el IA PM dedicado solo a coordinar; se salvarían quien domine discovery, estrategia, comunicación y gestión de conflictos con clientes, además de los especialistas en los nichos a los que la IA no llegue. La señal aquí es el «desplazamiento abrupto»: competidores nativos de IA, sin burocracia ni plantilla pesada, que crecen a toda velocidad. Si se detecta, la jugada es moverse hacia discovery, estrategia y comunicación.
+
+#### Escenario 3: la IA lo domina todo
+El más oscuro: IA general o superinteligencia que hace mejor y más barato que cualquier humano el trabajo técnico y el de coordinación. Las empresas se encogerían por dentro, con pocos «superagentes» atendiendo a todo su mercado; desaparecerían incluso los especialistas de nicho y los oficios intelectuales de escritorio. Garzás insiste en que es un escenario posible según el paper, no una predicción, y pide no quedarse en el catastrofismo.
+
+#### Qué hacer hoy para no ser quien sobra
+Su recomendación es ocupar hoy el rol, que considera uno de los más seguros, pero sin limitarse a coordinar agentes: dominar la disciplina clásica del product management, aprender a construir pequeños software que resuelvan problemas internos o sirvan para una demo, entender las evals, y abandonar las burocracias y ceremonias heredadas de Scrum. Moverse a discovery, estrategia y comunicación es lo que define la «irremplazabilidad» en la era de la IA. Nota metodológica del autor: el estudio de DeepMind habla de «coordinadores» y «especialistas» en un modelo teórico y no nombra al Product Manager; llevarlo al IA PM es su lectura.
+
+### 🔗 Referencias
+
+| Tipo | Referencia | Enlace |
+| --- | --- | --- |
+| 📄 Paper | Imas, Koh y Legg (Google DeepMind), «Organizing Intelligence», 2026 | https://arxiv.org/abs/2611.05417 |
+| 📄 Paper | Cemri et al., por qué fallan los sistemas multiagente (41 %–86,7 %), 2025 | https://arxiv.org/abs/2503.13657 |
+| 📄 Paper | Kim et al. (Google Research y MIT), amplificación del error hasta 17×, 2025 | https://arxiv.org/abs/2512.08296 |
+| 📄 Paper | Morris, Legg et al. (Google DeepMind), «Levels of AGI», 2023 | https://arxiv.org/abs/2311.02462 |
+| 🛠️ Herramienta | Radar de competencias del IA Product Manager para 2027 (66 ofertas analizadas) | https://javiergarzas.com/radar-ia-product-manager |
+| 📘 Libro | «Irremplazable en la era de la IA» | https://javiergarzas.com/libro |
+| 📗 Guía | Guía de HubSpot sobre agentes de IA en 2026 (patrocinador) | https://clickhubspot.com/9pay |
+
+---
 ## [Matthew Berman] What xQc Gets Right About AI
 
 **Fecha:** 2026-12-15

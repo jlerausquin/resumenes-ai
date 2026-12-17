@@ -1,5 +1,50 @@
 # 📹 Resúmenes — Javier Garzás
 
+## [Javier Garzás] El futuro del Product Manager con IA: 3 escenarios y qué hacer
+
+**Fecha:** 2026-12-17
+**URL:** https://www.youtube.com/watch?v=VNzF3sHYmeA
+**Video ID:** VNzF3sHYmeA
+
+### 📝 Resumen
+
+#### El humano como cuello de botella en equipos con 20 agentes por persona
+Garzás parte de su propia experiencia en 2Brains Academy: en su equipo trabaja una media de unos 20 agentes de IA por persona. Los agentes ya se encargan de las tareas repetitivas, la burocracia e incluso la programación, y multiplican por veinte la capacidad del equipo. Pero el cuello de botella es humano: se van horas supervisando lo que producen, validándolo y pidiéndoles nuevas tareas. La broma interna es que la procrastinación ha desaparecido, sustituida por un bucle constante de revisar a un agente, pasar al siguiente y dejar un emoji para cerrar la conversación. La IA necesita que alguien le diga qué hacer, le marque prioridades, la valide y, sobre todo, la coordine.
+
+#### Lo que ya se sabía de los equipos humanos y por qué ya no basta
+El autor recuerda que la disciplina de coordinar equipos tiene décadas de recorrido: desde *Peopleware* y el Management 3.0 hasta Scrum, con su foco en objetivos comunes, resolución de problemas y mejora continua. Nada de eso es nuevo; lo que cambia es el escenario: equipos cada vez más pequeños en humanos y poblados por muchos agentes. Y una lección clásica refundida por un estudio reciente de Google DeepMind (Santosh Narayan Leng, Alex Imas y otros economistas de Chicago y Columbia) bajo el nombre de «inteligencia en mosaico»: juntar perfiles humanos que se complementan dispara la capacidad del grupo, que el paper sitúa pasando de un 1,8 a un 5 (cifras que Garzás toma como orientativas).
+
+#### Tres problemas que hoy sostienen el puesto
+El primer problema es que **los agentes no se complementan entre ellos**: los que salen del mismo modelo comparten puntos fuertes y débiles, así que juntarlos suma «más de lo mismo», al contrario que un equipo humano que cubre las carencias de unos con otros. El segundo es que **no se coordinan solos**: el paper cita sistemas multiagente que fallan entre el 41 % y el 87 % porque pierden contexto, no se ponen de acuerdo y no se verifican entre ellos; otro trabajo de Google y MIT muestra que los errores de un enjambre sin control se pueden amplificar hasta 17 veces. La tercera es que **hace falta alguien que desatasque**: el estudio de DeepMind sostiene que meter un coordinador humano en el equipo multiplica su valor por tres, porque desbloquea el trabajo de los demás, habla con el departamento de al lado, llama a un cliente y conoce el contexto histórico que la IA no tiene. Un directivo le contó que abandonaron Scrum, las estimaciones y las dailies porque «el desarrollo con IA es por ahora un juego de product managers solitarios»: cada persona con su ejército de agentes, sin compartir con el resto.
+
+#### El perfil que escasea: qué debe saber un IA Product Manager
+Garzás describe el rol como distinto del PM burocrático que mueve tickets y facilita ceremonias. El IA PM construye por sí mismo pequeñas aplicaciones con IA para validar supuestas funcionalidades, sabe evaluar productos que responden con LLM (las *evals*), coordina personas y lidera equipos híbridos de humanos y agentes. Avisa, eso sí, de que esas soluciones no están pensadas para ir a producción sin un equipo técnico que las haga mantenibles y robustas. Recomienda posicionarse en ese perfil por escasez, y enlaza un radar gratuito de competencias elaborado a partir de 66 ofertas de empleo de IA product manager.
+
+#### Escenario 1: la IA automatiza lo repetitivo pero no se coordina
+Es prácticamente el presente. La IA se queda con lo procedimental, la síntesis y el análisis, con mejoras continuas, pero sin coordinación. En este escenario sobran perfiles técnicos atados a tareas repetitivas —desarrollo, testing, diseño— y desaparece el PM burócrata; sobreviven el IA PM que domina asignaturas clásicas (estrategia, discovery, priorización) más las nuevas, junto a los superespecialistas senior en nichos complejos. La señal de que algo así está ocurriendo es el «desplazamiento gradual»: se dejan de reponer puestos técnicos y aparecen más puestos de IA PM para gestionar equipos híbridos.
+
+#### Escenario 2: la IA aprende a coordinarse
+Si miles de agentes aprendieran a compartir contexto en tiempo real, sin reuniones ni pérdida de información, se rompería el límite del tamaño de los equipos. El autor anticipa macroempresas de IA, monopolios gigantescos que barren del mercado a compañías tradicionales lastradas por su legacy y su burocracia. Caería el IA PM dedicado solo a coordinar; se salvarían quien domine discovery, estrategia, comunicación y gestión de conflictos con clientes, además de los especialistas en los nichos a los que la IA no llegue. La señal aquí es el «desplazamiento abrupto»: competidores nativos de IA, sin burocracia ni plantilla pesada, que crecen a toda velocidad. Si se detecta, la jugada es moverse hacia discovery, estrategia y comunicación.
+
+#### Escenario 3: la IA lo domina todo
+El más oscuro: IA general o superinteligencia que hace mejor y más barato que cualquier humano el trabajo técnico y el de coordinación. Las empresas se encogerían por dentro, con pocos «superagentes» atendiendo a todo su mercado; desaparecerían incluso los especialistas de nicho y los oficios intelectuales de escritorio. Garzás insiste en que es un escenario posible según el paper, no una predicción, y pide no quedarse en el catastrofismo.
+
+#### Qué hacer hoy para no ser quien sobra
+Su recomendación es ocupar hoy el rol, que considera uno de los más seguros, pero sin limitarse a coordinar agentes: dominar la disciplina clásica del product management, aprender a construir pequeños software que resuelvan problemas internos o sirvan para una demo, entender las evals, y abandonar las burocracias y ceremonias heredadas de Scrum. Moverse a discovery, estrategia y comunicación es lo que define la «irremplazabilidad» en la era de la IA. Nota metodológica del autor: el estudio de DeepMind habla de «coordinadores» y «especialistas» en un modelo teórico y no nombra al Product Manager; llevarlo al IA PM es su lectura.
+
+### 🔗 Referencias
+
+| Tipo | Referencia | Enlace |
+| --- | --- | --- |
+| 📄 Paper | Imas, Koh y Legg (Google DeepMind), «Organizing Intelligence», 2026 | https://arxiv.org/abs/2611.05417 |
+| 📄 Paper | Cemri et al., por qué fallan los sistemas multiagente (41 %–86,7 %), 2025 | https://arxiv.org/abs/2503.13657 |
+| 📄 Paper | Kim et al. (Google Research y MIT), amplificación del error hasta 17×, 2025 | https://arxiv.org/abs/2512.08296 |
+| 📄 Paper | Morris, Legg et al. (Google DeepMind), «Levels of AGI», 2023 | https://arxiv.org/abs/2311.02462 |
+| 🛠️ Herramienta | Radar de competencias del IA Product Manager para 2027 (66 ofertas analizadas) | https://javiergarzas.com/radar-ia-product-manager |
+| 📘 Libro | «Irremplazable en la era de la IA» | https://javiergarzas.com/libro |
+| 📗 Guía | Guía de HubSpot sobre agentes de IA en 2026 (patrocinador) | https://clickhubspot.com/9pay |
+
+---
 ## [Javier Garzás] La IA se está cargando el trabajo en equipo
 
 **Fecha:** 2026-12-14
