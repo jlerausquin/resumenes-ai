@@ -1,5 +1,49 @@
 # 📹 Resúmenes — Justin Sung
 
+## [Justin Sung] I Taught CEOs to Learn Faster for 15 Years. Here's What I Learned.
+
+**Fecha:** 2026-12-18
+**URL:** https://www.youtube.com/watch?v=ZAn1lGNGjFw
+**Video ID:** ZAn1lGNGjFw
+
+### 📝 Resumen
+
+Justin Sung comparte, tras casi 15 años como coach de aprendizaje y tras haber entrenado a más de una docena de directivos (incluidos CEO de compañías Fortune 500), los tres principios que comparten los "aprendices ultrarrápidos". Su punto de partida es una observación repetida: algunos profesionales prácticamente no tienen tiempo para estudiar y aun así están siempre al día, mientras otros dedican horas a leer documentación y hacer cursos y no consiguen seguir el ritmo. La diferencia, sostiene, no se explica solo por inteligencia o experiencia.
+
+#### El problema de la velocidad de aprendizaje
+
+Los clientes llegan al coaching por el mismo motivo: hay demasiado que aprender y nadie va a esperar a que uno se ponga al día. Sung detectó hace más de una década que algunas personas extraen mucho más aprendizaje por hora que otras, con perfiles de tiempo muy distintos. Esa brecha le llevó a investigar qué hacían de forma distinta los que rendían más, y muchos de esos procesos los ha empaquetado después en sus propios productos formativos. Los tres principios que presenta aquí se eligieron porque, según él, no requieren práctica técnica previa —cualquiera puede aplicarlos— pero es muy raro encontrar a alguien que use los tres a la vez.
+
+#### Principio 1: el aprendizaje es una profecía autocumplida
+
+Sung contrasta dos formas de hablar ante una dificultad. Los aprendices medios recurren a afirmaciones de atribución de identidad: "no se me da bien aprender esto", "mi cerebro no funciona así", "ese es un genio, yo no puedo pensar así". En los aprendices más rápidos esas frases casi no aparecen: entienden que aprender es una habilidad y no un rasgo, y ante la dificultad preguntan cómo lo hace el otro y por qué ellos se atascan. El mecanismo es que quien cree que no puede, deja de buscar y lo convierte en cierto; quien asume que puede —aunque todavía no haya encontrado cómo— dedica ese tiempo a buscar la vía en lugar de a dudar. No todo el mundo llegará a ser un aprendiz ultrarrápido, pero todos pueden ser mejores de lo que son; lo que frena la mejora de la mayoría en la vida adulta es no empezar creyendo que es posible.
+
+#### Principio 2: buscar activamente la confusión
+
+La confusión al leer documentación densa suele vivirse como sobrecarga: el cerebro se satura, desconecta y aparece el aburrimiento y la somnolencia. Sung la reencuadra como señal valiosa —"una bengala cognitiva"—: es el indicador de que el cerebro está intentando llevar a cabo la asimilación y la acomodación de esquemas, los procesos por los que se integra información nueva y se forma memoria duradera. La confusión aparece cuando el cerebro no encuentra dónde encajar algo nuevo; por eso funcionan los temas claros y desconciertan los discursos incoherentes aunque entendamos cada palabra.
+
+La reacción habitual es huir de la incomodidad apagando el cerebro: dejar de preguntar, dejar de intentar comprender y pasar a memorizar. Sung advierte de que ese conocimiento memorizado es frágil, se olvida rápido y no sirve para resolver problemas nuevos; además es el modelo que la escuela validó para aprobar exámenes y que erróneamente se extrapola al aprendizaje profesional. Los mejores aprendices hacen lo contrario: cuando no están confundidos, se hacen preguntas que los confundan más, forzando un procesamiento más profundo y conectado que produce conocimiento más transferible. Una vez resuelta una confusión, buscan otra; así detectan patrones y tendencias que otros pasan por alto.
+
+#### Principio 3: el conocimiento no es verdad (hasta que cambia una predicción)
+
+Sung recuerda que, al inicio de su carrera, un CEO le explicó que "la experiencia no es lo mismo que la experiencia experta" —que llamó la atención sobre su propia relevancia como coach. La idea de fondo es que el conocimiento no se demuestra por la confianza que uno siente en él, porque la confianza es un predictor sesgado e inexacto de la calidad real de lo que sabemos. La prueba más objetiva es predecir: si alguien realmente entiende qué hace bueno a un contenido, debería poder anticipar su rendimiento; Sung lo ilustra con sus propios vídeos, donde admite no poder predecir con fiabilidad cuántas visualizaciones obtendrán pese a años estudiando el tema.
+
+El mecanismo que convierte ese fallo en aprendizaje son los errores de predicción, uno de los motores más potentes de actualización del conocimiento: formular qué resultado se espera de una acción, actuar, contrastar y usar la discrepancia para aprender. Los aprendices de alto rendimiento provocan errores de predicción de forma deliberada y rápida, de modo que aprovechan mucho más cada error y desperdician menos tiempo en prueba y error. De ahí también el riesgo: es fácil atar el ego a lo aprendido y resistirse a decir "podría estar equivocado" y a comprobarlo.
+
+#### Cierre: principios por encima de técnicas
+
+Sung concluye que estos tres principios importan más que cualquier estrategia, técnica o aplicación, porque moldean la actitud ante los retos y el aprendizaje. Reconocerá que son poco frecuentes en la práctica, pero resalta que no exigen práctica previa y que combinan con la idea de que el progreso está al alcance de cualquiera que empiece asumiéndolo. En el cierre promociona su newsletter semanal gratuita (con estrategias prácticas para aplicar cada semana), que considera una forma de ahorrar el ensayo y error que él ya hizo, y remite a otro vídeo donde desglosa su enfoque sistémico de aprendizaje.
+
+### 🔗 Referencias
+
+| Referencia | Tipo | Enlace |
+|---|---|---|
+| Asimilación y acomodación de esquemas (marco piagetiano del desarrollo cognitivo) | Concepto de ciencia cognitiva citado, sin enlace en el vídeo | — |
+| Errores de predicción (prediction errors) como señal de actualización de memoria | Concepto de neurociencia del aprendizaje citado, sin enlace en el vídeo | — |
+| Newsletter semanal gratuita de Justin Sung | Recurso propio (solo mencionado; enlace en la descripción del vídeo) | — |
+| Vídeo complementario: enfoque sistémico de aprendizaje de Justin Sung | Recurso propio (enlazado al final del vídeo) | — |
+
+---
 ## [Justin Sung] How to Force Yourself To Achieve Any Goal in 2027 (my full system)
 
 **Fecha:** 2026-12-11
