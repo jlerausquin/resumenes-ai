@@ -1,5 +1,53 @@
 # 📹 Resúmenes — Matthew Berman
 
+## [Matthew Berman] The Internet Is Changing Its Mind About AI
+
+**Fecha:** 2026-12-18
+**URL:** https://www.youtube.com/watch?v=b4uvP8CrK6o
+**Video ID:** b4uvP8CrK6o
+
+### 📝 Resumen
+
+Matthew Berman sostiene que la percepción pública de la IA está girando, y lo argumenta con la semana en que GPT-6.3 Astra y Skydive coincidieron con varios creadores de contenido construyendo videojuegos en directo con agentes de IA. El vídeo hilvana la reacción de la comunidad de Smash Bros., el caso de un streamer de masas y un reto entre creadores para mostrar cómo el «vibe coding» se está convirtiendo en un espectáculo de consumo masivo.
+
+#### El detonante: GPT-6.3 Astra y Skydive
+
+La historia arranca el viernes con el lanzamiento de GPT-6.3 Astra y la reacción viral de la cuenta de Clavicular («no puedo confirmarlo, 6.3 es un modelo increíble, bien hecho OpenAI»), a la que Sam Altman respondió 34 minutos después con un «we mogged», es decir, que acababan de dejar mal a todos los demás. El sábado, Asmongold aseguraba que él solo quería jugar a videojuegos; el lunes, más de 50.000 personas lo veían en directo construir uno con IA. El mismo día que Asmongold hacía su juego, OpenAI presentaba Skydive, que permite a ChatGPT usar el ordenador del usuario; Berman bromea con que Jake Paul lo llamó «un paso generacional» tras hacer 15 minutos de trabajo en uno. El contraste entre ambos anuncios es el marco de todo el vídeo: la IA deja de ser una promesa abstracta y aparece como alguien que construye y opera cosas delante de ti.
+
+#### xQc: del «no hay nada que jugar» al vibe coding en directo
+
+xQc, uno de los streamers más grandes del mundo, se queda sin juegos que le apetezcan y anuncia que va a programar el suyo con IA: le dice a Claude lo que quiere, la IA escribe el código, él lo prueba, pide cambios y vuelve a jugar. Empieza con un mapa de Roblox y a los pocos días está en otro juego pidiendo que su caballero esquive de una forma muy concreta: graba un vídeo de 8 minutos y medio haciendo la voltereta con el teclado y se lo manda a Codex como prompt. Berman señala la parte que le divierte: el propio proceso de gritarle a la IA es contenido, aunque algunos espectadores respondan que el producto final sigue siendo malo. De ahí sale el «swarming», la costumbre de xQc de lanzar varios agentes en paralelo sobre distintos chats —por ejemplo, para que equipos de diseñadores de coches «cocinen» ideas a la vez— y un clip con más de 11 millones de reproducciones.
+
+#### Asmongold y Roach Souls: de espectador a diseñador
+
+Al día siguiente de la reacción de Clavicular, a Asmongold le preguntan si alguna vez había querido hacer un juego y responde que no, que solo quiere jugar, aunque admite que quizá de niño sí. Catorce minutos después ve un tuit en el que alguien contó que le dio un párrafo a Astra, se fue a dormir y se despertó con un juego; la condición que pone es que todos sus espectadores puedan compartir el mismo mundo en el navegador. El lunes abre Codex y arranca su primer proyecto, un juego de navegador en el que defiende la habitación de Asmongold de oleadas de cucarachas, con el añadido de «y swarmealo», guiño directo al «swarming» de xQc. Berman reconstruye su reacción de incredulidad al verlo funcionar y comprueba que el pico de su directo en Twitch, con 50.000 espectadores, coincidió con ese momento. El proyecto crece hasta convertirse en «Roach Souls», una suerte de Dark Souls protagonizado por una cucaracha: anuncia que le dedicará tres días porque necesita también la narrativa de los personajes, y al día siguiente comparte notas y arte conceptual en el móvil, pidiendo cambios de luz con una precisión muy concreta («una luz amarilla oscura e intensa, como la de un anuncio de revista de los 80 y 90 en Navidad»), con la que el modelo capta exactamente la referencia. Berman subraya que en cuatro días Asmongold ha pasado de solo querer jugar a tener una opinión estética sobre la luz que atraviesa una puerta.
+
+#### Hungrybox, Crunch y Brawlback: la comunidad de Smash
+
+El otro hilo del vídeo es el conflicto en Super Smash Bros. En 2016, Hungrybox ganaba el EVO con su amigo Crunch como entrenador, después de que este estudiara cientos de horas de su juego. Diez años después, Crunch construye una forma de jugar a Smash en línea usando un enjambre de agentes de IA, dos meses antes de que xQc popularizara el término. Hungrybox quiere devolverle el favor y publica el proyecto, pero retira el post: dice querer a Crunch y que daría la vida por él, pero también defender a la comunidad. Su argumento es que otro equipo, Brawlback, lleva años trabajando en algo parecido, que le incomoda que se haga con vibe coding y que la IA «no tiene lugar en el mundo de los videojuegos». Cuando llega diciembre, Brawlback publica su versión y la pregunta de si usan IA para programar lleva directo al nombre de Crunch: resulta que Brawlback se construyó sobre parte del código de Crunch y también utilizó IA para probar ideas y corregir errores, así que, dos días después del lanzamiento, Hungrybox pide perdón de nuevo y califica de enorme la disculpa de Crunch por hacerlo en público. Berman deja flotando la pregunta que el propio Hungrybox plantea: los videojuegos son arte y también software, ¿dónde está la línea? En el camino, la comunidad le manda proyectos como Melee a 120 fotogramas por segundo, algunos «slop» y otros útiles para entrenar.
+
+#### El reto de Dr Disrespect y la frase que resume el cambio
+
+Berman rescata también al diseñador de mapas de Call of Duty que quiere competir con xQc: Dr Disrespect, que en directo desafía a xQc a ver quién hace un mejor juego con IA y llama «Claudio» al asistente. La propuesta del autor es repartir el mismo tiempo y el mismo presupuesto de tokens, dejar que ambos construyan y votar por el ganador, y apuesta por Doc por su experiencia en desarrollo. Al día siguiente, Dr Disrespect confirma que se suma al meta del vibe coding y presume de haber diseñado la mitad de los mapas de Call of Duty: Advanced Warfare (Solar, Ascend, Instinct, Horizon, Recovery y varios DLC), algo que Berman verifica encontrándolo en los créditos. El detalle generacional está en la pizarra: en 2020, en una charla sobre game jams, Doc deseaba tener «un equipo pequeño: un ingeniero, un artista»; seis años después está preguntando si cancelar su suscripción Claude Max por Astra 6.3, y la figura que se desplace es la del diseñador, que pasará a crear maquetas y demos para que los ingenieros, con ayuda de la IA, las construyan. La escena se completa cuando un espectador pregunta por los mapas descartados y Doc responde enseñando un mapa de alcantarillas que nunca entró en el juego: justo el que quiere jugar.
+
+#### Por qué esto importa: streaming, colaboración y percepción
+
+Berman defiende que lo de xQc y Asmongold es bueno para el sector: atrae a gente nueva y convierte la construcción en un formato de entretenimiento. También recoge la crítica, en forma de un post de Alyssa que se pregunta si una empresa de IA debería respaldar a cualquiera solo por ser popular —Berman concede que él no lo haría—, y el argumento de que a estos creadores, a los que buena parte de internet ya juzga con dureza, les resulta más fácil experimentar con algo impopular, como demostró el caso de Hungrybox. Su conclusión es que esto va a convertirse en un género importante, no solo de streaming sino de desarrollo colaborativo de juegos: ver al creador del juego construirlo en tiempo real engancha mucho más que ver una captura en X. Cierra animando al espectador a ver esos directos y, sobre todo, a construir algo propio, y remite a un vídeo suyo con las técnicas de prompting que xQc acaba de aprender. El vídeo está patrocinado por Lovable, que ha integrado herramientas de crecimiento en el mismo chat donde se construyen las apps: se le marca un objetivo como conseguir los primeros 100 usuarios y prepara un plan, arregla el SEO para Google y la búsqueda con IA, redacta posts para Reddit y X y crea campañas en Google, YouTube y Facebook, con todo el gasto en publicidad pendiente de aprobación y sin comisiones añadidas por la plataforma.
+
+### 🔗 Referencias
+
+| Tipo | Recurso |
+|---|---|
+| 🏢 Patrocinador | [Lovable](https://link.lovable.dev/NRiF9i3) — código INFL-MATT-UNS2 |
+| 📰 Newsletter | [Forward Future](https://forwardfuture.com) |
+| 🐦 Perfil personal | [Matthew Berman en X](https://x.com/matthewberman) |
+| 🐦 Forward Future | [Forward Future en X](https://x.com/forwardfuture) |
+| 💬 Discord | [Comunidad de Matthew Berman](https://discord.gg/u7wTTGWhuJ) |
+| 🎙️ Podcast | [Forward Future en Spotify](https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8) |
+
+*Nota: las publicaciones de X y los proyectos mencionados en el vídeo (Clavicular, Asmongold, xQc, Hungrybox, Crunch, Brawlback, Dr Disrespect, Melee a 120 fps) se citan en pantalla sin enlaces en la descripción del episodio.*
+
+---
 ## [Matthew Berman] What xQc Gets Right About AI
 
 **Fecha:** 2026-12-15

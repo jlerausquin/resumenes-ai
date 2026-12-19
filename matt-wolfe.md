@@ -1,5 +1,97 @@
 # 📹 Resúmenes — Matt Wolfe
 
+## [Matt Wolfe] AI News: We Got A Flood of New AI This Week!
+
+**Fecha:** 2026-12-18
+**URL:** https://www.youtube.com/watch?v=shv234jzvXY
+**Video ID:** shv234jzvXY
+
+### 📝 Resumen
+
+Matt Wolfe repasa en su entrega semanal de noticias de IA una semana especialmente cargada, dominada por dos lanzamientos de OpenAI (GPT-6.3 Astra y Skydive), la respuesta de Google con el uso de computadora gratuito en Mac y nuevos modelos de voz, el nuevo modelo de vídeo de Meta (Muse Video 2), la ronda de actualizaciones de Anthropic para Claude y otros muchos anuncios de menor tamaño.
+
+#### GPT-6.3 Astra y el modo persistente de Codex
+
+OpenAI presentó GPT-6.3 Astra, que el autor considera el mejor modelo que ha visto hasta ahora y del que ha hecho un vídeo monográfico aparte. Lo destaca sobre todo por su capacidad de vídeo: entiende lo que ve y lo que escucha, hasta el punto de que Wolfe le pasó dos clips y consiguió que los reeditara él mismo, y también le pidió una versión 3D de sí mismo que luego imprimió en su impresora 3D. OpenAI añadió además lo que llama «modo persistente» en Codex y en la API, con el que el modelo puede pasar horas trabajando en una sola tarea. Astra está disponible en los planes de pago de ChatGPT, en Codex y a través de la API.
+
+#### Skydive: usar el ordenador en Mac, con cuota compartida
+
+El segundo gran anuncio de OpenAI fue Skydive, integrado directamente en ChatGPT para Mac: el asistente ve la pantalla, hace clic y ejecuta tareas mientras se le habla. Wolfe lo usó para cambiar el color de las luces de su oficina y para que le señalara dentro de Blender dónde tenía que pinchar para cambiar el color de un lobo. Su valoración es agridulce: le ha gustado mucho, pero lo considera caro, porque el uso de Skydive se descuenta de la cuota de Codex e incluso estando escuchando consume créditos (hay que pulsar Escape dos veces al terminar). En su lanzamiento, los usuarios Pro solo lo tienen disponible fuera del Reino Unido, la UE y Suiza, mientras que Business Premium lo recibe globalmente; hace falta al menos el plan de 100 dólares al mes y aun así el uso inicial es limitado.
+
+#### Gemini para Mac: uso de computadora gratuito y una pantalla virtual
+
+Un día después de Skydive, Google hizo gratuito el uso de computadora en Gemini para Mac. Lo muestra la demostración de Akira Papa: Gemini abre su propia ventana con una pantalla virtual, de modo que en teoría se puede seguir usando el ordenador mientras el agente actúa en segundo plano. Está disponible en inglés, para cuentas personales de mayores de 18 años en Estados Unidos, India, Japón y Corea. Wolfe lo probó con un PDF de dos presupuestos inventados de un equipo de cámara: el asistente abrió el documento en Vista Previa, calculó cuál salía más barato con un lente, dos baterías y una tarjeta de memoria y escribió el desglose en un editor de texto mientras el autor seguía escribiendo en otro documento en Chrome; la conclusión fue que la cámara más cara ahorraba 150 dólares en total.
+
+#### Voz en tiempo real: Gemini Live Duplex 1, GPT-Live-1.2 y tareas en segundo plano
+
+Google lanzó Gemini Live 1 en la app móvil y puso Gemini Live Duplex 1 a disposición de pruebas en Google AI Studio. La novedad es que ve lo que haces y escucha lo que dices mientras mantiene la conversación, de modo que permite interrupciones («si me pongo muy técnico, interrúmpeme», como en la demo oficial). Wolfe intentó dos cosas en directo y el modelo primero dijo que no podía reaccionar a gestos manuales ni interrumpirle por muletillas; tras señalar en el chat que eso contradecía la demo, una responsable de producto de Google aclaró que había sido una alucinación, y al reintentar el modelo sí respondió al gesto de la mano, aunque siguió negándose a interrumpir por los «eh» y «mmm». El autor apunta a que este tipo de fallos aislados conviene verificarlos. El viernes, OpenAI contraatacó con GPT-Live-1.2, un modelo de vídeo totalmente dúplex que según las pruebas disponibles supera a Gemini Live Duplex 1 en casi todas las pruebas de referencia; es el modelo de voz por defecto en los planes de pago de ChatGPT y está en su API desde el mismo día.
+
+Gemini Live añadió tareas que siguen ejecutándose después de colgar: en el ejemplo oficial, un usuario fotografía un montón de recibos, pide que los organice en una hoja de cálculo y que añada los recibos de vuelos de su correo, cuelga y el móvil le avisa al terminar, incluso bloqueando el teléfono. Está disponible gratis en iPhone y Android en algunos países, con cuenta personal, mayores de 18 y el historial activado. A esto se suma la pestaña de agente de Gemini (Gemini Agent), una especie de asistente siempre activo conectado a Gmail y al calendario que puede avisarte de forma proactiva, por ejemplo, de que estás en un avión durante una reunión programada; se despliega en Estados Unidos, Canadá, Australia y Corea del Sur.
+
+#### Gemini Helium y la lucha por el precio por token
+
+Google también lanzó Gemini Helium, un modelo más barato y rápido que sus hermanos Neon y Carbon, a 1,50 dólares por millón de tokens de entrada y 7,50 por millón de salida. En los análisis de Artificial Analysis iguala a Gemini 4 Carbon, pero queda lejos de Neon, Astra o Fable; su interés es el coste, aproximadamente la mitad que Neon. Wolfe advierte de que para programar de forma intensiva se seguirá tirando de Neon, Fable o Astra.
+
+#### Meta Muse Video 2 y Muse Image: realismo extremo y riesgo de fraude
+
+Meta presentó Muse Video 2, el modelo de vídeo que al autor le parece más realista hasta ahora y sobre todo con la mejor sincronización labial que ha visto; reconoce que inicialmente le decepcionaban los modelos de vídeo y que este le hizo cambiar de opinión. El caso viral fue una falsa entrevista de rugby (publicada por Gok en X) en la que una entrevistadora confunde a los hermanos; su realismo se apoya en detalles del prompt como que el cámara reacciona tarde o que el protagonista todavía está tragando mientras le preguntan. Justine Moore replicó con un vídeo de un padre que vuelve de la peluquería con un perro que en realidad es un niño, obtenido en una sola generación a partir de la guía de prompts del autor de la entrevista y GPT-6.3. Wolfe se muestra impresionado por el resultado hasta identificar pequeñas señales de IA (audio y labios), pero le preocupa que la mayoría de la gente no las detecte y que se convierte en una herramienta ideal de estafa, como se aprecia imaginando al mismo personaje recomendando un producto. En el lado positivo destaca el uso creativo de VoxelPlot, que convierte parte de un vídeo de baloncesto en animación con un jugador todavía real.
+
+En lo técnico, Muse Video 2 genera hasta 30 segundos con audio de una vez, parte de una imagen, permite extender vídeos y editar un fotograma concreto; junto a Muse Image (un céntimo por imagen) se integra en Instagram, WhatsApp y Edits y se ofrece por API a 8 céntimos por segundo (un vídeo de 30 s a 720p sale a unos 2,40 dólares, hasta 24 dólares si hay que repetir diez veces). Dos personas con acceso anticipado produjeron cortometrajes completos: «Census», de Tim (Theoretically Media), y «Tailed», de Ryan Phillips. Al lanzarse encabezó Arena en texto a vídeo y en imagen a vídeo por delante de Gemini Omni 1.2.
+
+#### Claude: dictado Quick Write, traducción en vivo, widgets e inicio de sesión
+
+Anthropic lanzó Quick Write, que Wolfe ve como competidor de Whisper Flow: se mantiene pulsada la tecla Comando derecha (en Mac) para dictar y Claude escribe las palabras corregidas, con opción de limpiar muletillas y de reescribir lo resaltado con Comando+Opción aplicando instrucciones («convierte esto en una pregunta amable»). Funciona en prácticamente cualquier aplicación, está en beta en Mac, Windows y Linux y está disponible en el plan gratuito, aunque la limpieza y la reescritura consumen cuota. También llegó traducción en vivo en la app de Claude para móvil: se deja el teléfono entre dos personas y traduce en ambos sentidos sin pulsar botones; está en beta solo para planes Pro, Max y Ultra. Otro añadido son los widgets de pantalla de inicio generados por el usuario mediante una orden escrita, que pueden responder preguntas en el propio widget (en beta, Pro/Max/Ultra). Por último, se puede iniciar sesión con Claude en plugins compatibles como Webflow, Runway y Zapier, aunque los créditos de Claude no se trasladan a esas herramientas.
+
+#### Resto de la semana: Google, Apple, Mistral, DeepSeek, Adobe y openpilot
+
+En el bloque final de anuncios más breves: ChatGPT unificó las pestañas de chat y trabajo (Codex sigue aparte) y pasó a compartir límites de uso combinados, algo que ha molestado a muchos usuarios; Apple amplió Siri AI en la actualización 27.3 con funciones en Fotos y Correo; Mistral y Nvidia mostraron Mistral 5 Nano y Flash, con el Nano de 95.000 millones de parámetros y 7.000 millones activos pensado para una única GPU Nvidia Hopper de centro de datos; DeepSeek actualizó su V4.1 Flash con llamadas a herramientas en paralelo y trabajó en la autonomía sobre computadora, con ejemplos de reconstrucción 3D de escenas; Adobe permitió desactivar la IA generativa en Photoshop y Lightroom. En Google, Notebook/Gemini Notebook añadió resúmenes de audio inmersivos con formato de documental en vez de podcast, In Flow Music (Lyria 4) aparecieron la edición de pistas y un agente dentro de Google Flow capaz de planificar tomas y montar hasta un minuto de vídeo (acceso temprano para AI Ultra), y Google Vids regala hasta 25 generaciones de vídeo a cuentas personales y de Workspace hasta el 31 de enero. Wolf cerró con openpilot 1.0 de comma.ai, un modelo único de conducción autónoma que controla dirección, acelerador y frenos y que funciona en 335 vehículos compatibles; se puede entrenar en simulación y sirve para coches de otras marcas, aunque exige hardware compatible y que el conductor siga atento. El patrocinador del episodio es Genspark Media Studio, un estudio de producción con IA que genera vídeo, imágenes, voz, música y escenas 3D y del que el autor usó con vista previa en modo borrador para su promo de Año Nuevo.
+
+### 🔗 Referencias
+
+| Tipo | Recurso |
+|---|---|
+| 📄 Modelo | [GPT-6.3 Astra — OpenAI](https://openai.com/index/introducing-gpt-6-3-astra/) |
+| 🎬 Vídeo propio | [Análisis de GPT-6.3 Astra](https://www.youtube.com/watch?v=SNiOGPa752Q) |
+| 📄 Producto | [OpenAI Skydive](https://openai.com/index/meet-skydive/) |
+| 🎬 Vídeo propio | [Análisis de Skydive](https://www.youtube.com/watch?v=LMPo_oh-T1U) |
+| 🎥 Directo | [Livestream del miércoles](https://www.youtube.com/watch?v=QOscc5DLlRQ) |
+| 🔗 Notas | [Gemini para Mac (release notes)](https://gemini.google/release-notes/?tp=1) |
+| 💬 Demo | [Demostración de Akira Papa](https://x.com/akira_papa_IT/status/2133120886756782424) |
+| 📄 Blog | [Gemini Live Duplex 1](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/) |
+| 🧪 Herramienta | [Google AI Studio (Live Duplex 1)](https://aistudio.google.com/live?model=gemini-live-duplex-1) |
+| 💬 Comentario | [Post de Robert Scoble](https://x.com/Scobleizer/status/2133316381399732294) |
+| 📄 Modelo | [GPT-Live-1.2](https://openai.com/index/introducing-gpt-live-1-2/) |
+| 📄 Blog | [Gemini Live Tasks](https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/) |
+| 🎬 Demo | [Demo de recibos de Google](https://www.youtube.com/watch?v=jrb1LY0w0pY) |
+| 📄 Blog | [Gemini Agent](https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/) |
+| 📄 Modelo | [Gemini Helium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/) |
+| 📊 Pruebas | [Artificial Analysis](https://artificialanalysis.ai/) |
+| 🏢 Patrocinador | [Genspark / Media Studio](https://www.genspark.ai/?utm_source=yt&utm_campaign=mattwolfe05) |
+| 📄 Modelo | [Meta Muse Image 2 y Muse Video 2](https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/) |
+| 💬 Vídeo viral | [Entrevista de rugby (Gok)](https://x.com/gokayfem/status/2133376479631143158) |
+| 💬 Vídeo viral | [Vídeo del perro (Justine Moore)](https://x.com/venturetwins/status/2133637348395266115) |
+| 💬 Vídeo viral | [Baloncesto animado (VoxelPlot)](https://x.com/voxelplot/status/2133338691842326950) |
+| 🎬 Cortometraje | [CENSUS](https://x.com/TheoMediaAI/status/2133323165887566283) |
+| 🎬 Cortometraje | [Tailed](https://x.com/Uncanny_Harry/status/2133329668854231265) |
+| 🏆 Ranking | [Arena — texto a vídeo](https://arena.ai/leaderboard/video/text-to-video) |
+| 🏆 Ranking | [Arena — imagen a vídeo](https://arena.ai/leaderboard/video/image-to-video) |
+| 💰 Precios | [Precios de la API de Meta](https://dev.meta.ai/docs/pricing-rate-limits) |
+| 📄 Documentación | [Claude Quick Write](https://support.claude.com/en/articles/18981055-use-quick-write-in-claude-desktop) |
+| 💬 Anuncio | [Claude Live Translation](https://x.com/claudeai/status/2133624242889687348) |
+| 📄 Blog | [Widgets de Claude](https://claude.com/resources/articles/make-widgets) |
+| 📄 Blog | [Iniciar sesión con Claude en plugins](https://claude.com/resources/articles/connect-plugins-with-claude-account) |
+| 💬 Anuncio | [Actualización de ChatGPT](https://x.com/ChatGPT/status/2132537083780825269) |
+| 📄 Nota de prensa | [Siri AI en iOS 27.3](https://www.apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/) |
+| 📄 Modelo | [Mistral 5](https://mistral.ai/news/mistral-5/) |
+| 📄 Notas | [DeepSeek V4.1 Flash](https://api-docs.deepseek.com/news/news261214/) |
+| 📰 Artículo | [Desactivar la IA generativa en Adobe (The Verge)](https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai) |
+| 📄 Blog | [Immersive Audio Overviews en Gemini Notebook](https://blog.google/innovation-and-ai/products/gemini-notebook/immersive-audio-overviews-gemini-notebook/) |
+| 📄 Modelo | [Lyria 4](https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/) |
+| 📄 Blog | [Agente de Google Flow](https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/) |
+| 🧰 Producto | [Google Vids](https://vids.new/) |
+| 📄 Blog | [openpilot 1.0 (comma.ai)](https://blog.comma.ai/openpilot1.0/) |
+
+---
 ## [Matt Wolfe] ChatGPT Just Changed How I Use My Computer
 
 **Fecha:** 2026-12-17
