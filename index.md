@@ -1,7 +1,7 @@
 # 📹 Resúmenes
 
 Resúmenes de los canales de IA y de aprendizaje monitorizados, y de podcasts.
-Última actualización: 2026-12-18 08:11
+Última actualización: 2026-12-19 07:04
 
 ---
 
@@ -21,7 +21,7 @@ Resúmenes de los canales de IA y de aprendizaje monitorizados, y de podcasts.
 
 ## Podcasts
 
-- **[La Cultureta](la-cultureta.md)** — 18 programas (mod: 2026-12-12 07:08)
+- **[La Cultureta](la-cultureta.md)** — 20 programas (mod: 2026-12-19 07:04)
 
 ---
 

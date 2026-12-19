@@ -2,6 +2,62 @@
 Programa de Rubén Amón, Rosa Belmonte, Guillermo Altares, Sergio del Molino e Isabel Vázquez.
 Una entrada por programa, la más reciente arriba: qué recomiendan, quién y en qué minuto.
 
+## [La Cultureta] La cultureta 19/12/2026
+**Fecha:** 2026-12-19
+**Programa:** Gran Reserva · 90 min
+**URL:** https://www.ondacero.es/podcast/programas/la-cultureta/cultureta-19122026_202612196b25e7a1c9472278f7722ad5.html
+**GUID:** 6b25e7a1c9472278f7722ad5
+
+### 📚 Recomendaciones
+
+- **Serie** — *Babylon Berlin*, la temporada final. Lo recomienda **Sergio del Molino** [04:27]. Por qué: "un serión", muy superior a las novelas de Philip Kerr en que se basa y más oscura que ellas; la temporada va del nombramiento de Hindenburg a la quema del Reichstag —"empieza con un vals y termina con un incendio"— y tiene como MacGuffin el historial médico de Hitler. La mesa destaca la dirección de arte, los personajes y las subtramas de los periodistas y de la radio.
+- **Libro** — *Patria* (*Fatherland*), de Robert Harris. Lo recomienda **Guillermo Altares** [10:58]. Por qué: ucronía en la que Hitler gana la guerra, con Eduardo VIII de rey de Inglaterra, Joseph Kennedy de presidente de EE. UU. y Lindbergh de secretario de Estado; en el Berlín de los sesenta alguien asesina a los jerarcas que participaron en la conferencia de Wannsee y un periodista sigue la pista. "Una novela muy divertida", ingeniosa por la cantidad de detalles del futuro inventado, con una adaptación televisiva de la BBC que el programa recuerda con Rutger Hauer de detective.
+- **Libro** — *El reino y el poder* (*The Kingdom and the Power*), de Gay Talese, la historia del *New York Times* escrita en los años sesenta y ahora reeditada. Lo recomienda **Rosa Belmonte** [31:28]. Por qué: iba predispuesta a abandonarlo en la página 50, harta de épica periodística, y se encontró un retrato desapasionado de un mundo que ya no existe y, sobre todo, el análisis de la influencia y de las relaciones entre el poder político, la propiedad del diario y la publicidad. **Rubén Amón** [39:48] dice que piensa leerlo.
+- **Serie** — *The Dropout* (con Amanda Seyfried) y el documental *The Inventor*, sobre Elizabeth Holmes y Theranos. Lo recomienda la mesa [51:58]. Por qué: son la lanzadera perfecta antes de ver *You Can See Everything*, y *The Dropout* funciona además como serie por sí misma.
+- **Serie** — *You Can See Everything* (*Puedes verlo todo*), de Nathan Fielder, estreno el 25 de diciembre. Lo recomienda la mesa [47:42]. Por qué: Nathan Fielder vuelve a mezclar documental y ficción con giro final; la mesa recomienda no informarse ni leer nada antes —el misterio empieza resuelto y aun así al final ya no se sabe nada— y remite a su obra anterior, *The Curse* ("ese final estratosférico") y *Nathan al rescate*, rescatada ahora por Filmin.
+- **Serie** — *Filomena Cunk* (título dudoso), en su nueva entrega dedicada a la historia del cine. Lo recomienda la mesa [53:58]. Por qué: falso documental en el que la "palurda británica" entrevista a expertos con preguntas absurdas y escatológicas; tras las dos entregas sobre la historia de la humanidad toca ahora la historia del cine, con perlas como el duelo entre la imprenta y el último disco de Beyoncé ante un medievalista de Oxford. "Casi me habéis convencido para verla."
+- **Cine** — *Campamento Miasma* (*Miasma Camp*, título original), de Jane Schoenbrun (nombre dudoso), con Gillian Anderson y Hannah Einbinder. Lo recomienda **Rubén Amón** [63:17]. Por qué: premio Queer en Cannes, era una de las sensaciones de "Una cierta mirada"; slasher "de coñas sobre los slasher", reflexión sobre la sobreintelectualización del cine de género y sobre los remakes, con homenajes a *Carrie* y a *Fedora*. "Una peli regular, pero muy divertida."
+- **Serie** — *Matar a un oso* (Movistar Plus+), con Eduard Fernández, María Rodríguez Soto y Miki Esparbé (nombre dudoso). Lo recomienda la mesa [67:36]. Por qué: recomendación entusiasta, elogio coral del reparto —Eduard Fernández "no puede ser mejor actor", Miki Esparbé en el papel del guarda rural acojonado— y del modo en que plantea la complejidad del conflicto entre osos y ganaderos a los dos lados de los Pirineos.
+- **Libro** — *El fantasma de las montañas* (*Ghosts of the Mountains*), sobre el leopardo de las nieves, de autor de nombre dudoso (el ASR lo transcribe como "Kulbu Shanshya Shuryawatshi"), aún sin traducir. Lo recomienda la mesa [68:09]. Por qué: el mismo conflicto entre humanos y grandes carnívoros en el Himalaya, en valles donde la orografía obliga a ser ganadero; muy buenas críticas y presente en las listas de mejor no ficción anglosajona del año.
+- **Cine** — Ciclo de Jacques Tati en la Filmoteca de Cataluña desde el 16 de diciembre: *Días de fiesta*, *Las vacaciones del señor Hulot*, *Mi tío*, *Playtime*, *Tráfico* y *Parade*. Lo anuncia el programa [60:05]. Por qué: coincide con el 59º aniversario del estreno de *Playtime*, la obra que arruinó a Tati por querer filmar exactamente lo que tenía en la cabeza.
+- **Música** — Big Mama Thornton: los dos álbumes que grabó con músicos del blues —en Londres en 1965 con Walter Horton y Mississippi Fred McDowell, después en California con Muddy Waters, James Cotton y Otis Spann—, reeditados ahora en vinilo. Lo recomienda la mesa [90:28]. Por qué: escuchar *Black Rat* o *Ball and Chain* (el vehículo que Janis Joplin exhibió en Monterrey 1967), recordar su renacimiento gracias al sello de Chris Strachwitz y una autoridad escénica que empequeñecía a sus acompañantes.
+
+### 🗒️ De qué se habló
+
+- Último programa del año, abierto con el tema de *Babylon Berlin* ("zu Asche, zu Staub") y con la nostalgia de la serie alemana, "la más cara de la historia de Europa": la llegada de Hitler al poder sin ganar elecciones, la complicidad de quienes creían que las bestias se podían controlar, y el contrapunto con Philip Kerr, maestro del policiaco nazi (Bernie Gunther, *Metrópolis*, *Violetas de marzo*), que conoció a Guillermo Altares y que nunca vio sus novelas llevadas al cine.
+- Coloquio sobre la ucronía: *Patria* de Harris, *22/11/63* de Stephen King, *Malditos bastardos*, la serie *El hombre en el castillo*, *For All Mankind*, *Rick y Morty* y las novelas de superhéroes; tesis compartida de que la historia real siempre resulta más interesante que sus alternativas y de que la ucronía de lo contemporáneo se convierte en distopía.
+- El oficio periodístico a partir de la reedición de Gay Talese: el fundador Adolph Ochs y su rechazo de la opinión, la separación iglesia-estado entre información y opinión en el *New York Times*, la publicidad que no manda, la crisis de relevancia y de precariedad de la prensa, la épica del reportero héroe (Woodward y Bernstein, *Lou Grant*, Gildy Johnson), la burbuja informativa y WhatsApp como "el medio de comunicación más peligroso".
+- *You Can See Everything*: la obsesión y el spoiler imposible, la creación de *The Curse* y *Nathan al rescate*, con el aviso de que el 25 de diciembre se podrá ver en España y que merece la pena llegar sin información.
+- *Matar a un oso* (Movistar) y sus ecos: el Valle de Arán como autonomía dentro de la autonomía, la lengua aranesa, el Atlántico fluvial que va hacia Francia, la crisis de la ficción en RTVE y el papel de Movistar (*Crematorio*, *Celeste*, *Vergüenza*).
+- Cierre navideño: el villancico propio cantado por Nacho Vigalondo con Isabel Vázquez al piano y brindis por un año "estratosférico"; el titiritero dedicado a Jacques Tati; el relato del retrato falso de Cervantes atribuido a Jáuregui y la lechuguilla; planes de Navidad (Israel y Belén, el 10% de cristianos que quedan) y la digresión sobre persianas, vecinos y añoranza de las hueverías.
+
+> ✅ Nota de fiabilidad: transcripción ASR con **Groq** (`whisper-large-v3-turbo`), buena calidad en nombres y títulos. Aun así, lo marcado como *dudoso* conviene verificarlo en el audio.
+
+
+## [La Cultureta] La Cultureta 13x16: El mito del buen paleto (o ‘La ciudad no es para mí’)
+**Fecha:** 2026-12-18
+**Programa:** Cultureta 13x16 · 33 min
+**URL:** https://www.ondacero.es/podcast/programas/mas-de-uno/cultureta/cultureta-13x16-mito-buen-paleto-ciudad_202612186b2513d1d170b0e4723d50f4.html
+**GUID:** 6b2513d1d170b0e4723d50f4
+
+### 📚 Recomendaciones
+
+- **Cine** — *La ciudad no es para mí*, de Pedro Lazaga, con Paco Martínez Soria, Gracita Morales, Alfredo Landa y un reparto coral (Sancho Gracia, José Sacristán, Margot Cottens, Cristina Galbó). Lo recomienda **Rosa Belmonte** [17:56]. Por qué: es "muy partidaria" de la película, de Lazaga y de la obra teatral previa; la defiende como clásico de la España del desarrollismo, no como película reaccionaria sino como retrato de un señor con sabiduría moral que llega a Madrid y ve cómo su hijo ha cambiado. Se estrenó hace 60 años y se calificó para mayores de 14.
+- **Libro** — *La saga, el cronista* (título dudoso), de Jesús Pérez Núñez, sobre el franquismo sociológico y su reflejo en el cine. Lo menciona la mesa [18:14]. Por qué: sirve para leer el cine de barrio como documento histórico —cómo hablaba, vestía y escuchaba música la gente—, con la ventaja añadida de contar con el lenguaje popular que Lázaro Carreter, autor de la obra de teatro (bajo seudónimo), dominaba.
+- **Libro** — *Un hipster en la España vacía*, de Daniel Gascón (título dudoso). Lo menciona la mesa [21:44]. Por qué: lo trae a colación para señalar que hoy el eje se ha invertido y el mito del buen paleto se ha vuelto el del urbanita que idealiza el campo.
+- **Cine** — *Puedes verlo todo* (*You Can See Everything*), de Nathan Fielder, estreno el día de Navidad. Lo recomienda la mesa [31:23]. Por qué: "muy recomendable", aunque piden no leer nada antes —el caso empieza resuelto, es público, y aun así al final no sabes nada—; Nacho Vigalondo y Rosa Belmonte ya la han visto y será el tema de la primera Cultureta matinal de 2027, el 8 de enero.
+
+### 🗒️ De qué se habló
+
+- Última Cultureta matinal de 2026, con felicitaciones navideñas cruzadas y el repaso anual de las mejores del curso: la del Museo del Prado con Alejandro Vergara (4 de diciembre), la de Sorrentino (10 de abril), la del homenaje a Marcos Ordóñez (25 de septiembre) y la de Oviedo (13 de noviembre), que no entra en la selección de la "inteligencia artificial" del programa.
+- Proclamación del campeón cuatrimestral del concurso de adivinar películas: Guillermo Altares se impone con 25 puntos; Rosa Belmonte 9, Rubén Amón 6, Sergio del Molino 5,75 y Nacho Vigalondo a cero, con elogio de Eugenio incluido. El fragmento de hoy era la banda sonora de *El apartamento* (Billy Wilder, 1960), que nadie acertó salvo con el segundo intento.
+- Monográfico sobre *La ciudad no es para mí* en su 60º aniversario: Pedro Lazaga, su carrera de cine de la Guerra Civil a la comedia, Paco Martínez Soria y su personaje de baturro (construido en el teatro, con 3.000 funciones de la obra previa), el reparto y la música de Antón García Abril.
+- Debate sobre el fondo ideológico: si el paleto virtuoso frente a la ciudad corrupta es una construcción cómica o un manifiesto reaccionario; una parte de la mesa lo ve como documento antropológico valiosísimo (la Casa de Campo sin construir, las hueverías, los primeros supermercados) y otra se dice irritada por los estereotipos, comparándolo con *Vete a Alemania, Pepe* y viendo en *El brutalista* la fusión de ambos mitos.
+- Cierre con el anuncio de que la Cultureta matinal del 8 de enero versará sobre *Puedes verlo todo* (estrenada antes en Estados Unidos, con el aviso de que conviene llegar sin leer nada) y con el avance de que la Cultureta de la noche será "seria, densa y aburrida" según Rubén Amón.
+
+> ✅ Nota de fiabilidad: transcripción ASR con **Groq** (`whisper-large-v3-turbo`), buena calidad en nombres y títulos. Aun así, lo marcado como *dudoso* conviene verificarlo en el audio.
+
+
 ## [La Cultureta] La cultureta 12/12/2026
 **Fecha:** 2026-12-12
 **Programa:** Gran Reserva · 89 min
@@ -28,7 +84,6 @@ Una entrada por programa, la más reciente arriba: qué recomiendan, quién y en
 
 > ✅ Nota de fiabilidad: transcripción ASR con **Groq** (`whisper-large-v3-turbo`), buena calidad en nombres y títulos. Aun así, lo marcado como *dudoso* conviene verificarlo en el audio.
 
-
 ## [La Cultureta] La Cultureta 13x15: La Alemania de Thomas Mann (y Johann Sebastian Bach)
 **Fecha:** 2026-12-11
 **Programa:** Cultureta 13x15 · 29 min
@@ -50,7 +105,6 @@ Una entrada por programa, la más reciente arriba: qué recomiendan, quién y en
 - El concurso de cine, con *Vente a Alemania, Pepe* como película escondida, el repaso de la clasificación y el anuncio de la sección de Nacho Vigalondo para la semana siguiente.
 
 > ✅ Nota de fiabilidad: transcripción ASR con **Groq** (`whisper-large-v3-turbo`), buena calidad en nombres y títulos. Aun así, lo marcado como *dudoso* conviene verificarlo en el audio.
-
 
 ## [La Cultureta] La cultureta 05/12/2026
 **Fecha:** 2026-12-05
