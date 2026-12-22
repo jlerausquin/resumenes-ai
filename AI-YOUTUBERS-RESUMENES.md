@@ -1,6 +1,95 @@
 # 📹 Resúmenes AI YouTubers  
 Canales: Javier Garzás, Matt Wolfe, Matthew Berman
 
+## [Matthew Berman] Claude Opus 5.6 Is the Most Confusing AI I've Ever Used
+**Fecha:** 2026-12-21
+**URL:** https://www.youtube.com/watch?v=8uLH3ik23T0
+**Video ID:** 8uLH3ik23T0
+
+### 📝 Resumen
+
+#### Un modelo de extremos: lo más capaz y lo más frustrante
+Matthew Berman resume Opus 5.6 como el modelo simultáneamente más capaz y más desconcertante que ha usado: genera proyectos completos y pulidos que no creía posibles, con un salto notable en 3D y diseño, pero al mismo tiempo alucina, se pierde en el trabajo y se comporta de forma errática. Su diagnóstico es que la capacidad ya está a la altura o por encima de GPT-6.3 Astra, y que lo que falla es la experiencia de uso.
+
+#### Demos: Rimlight y un 3v3 tipo Brawl Stars
+Inspirado en NBA Street, pidió un juego de baloncesto 3v3 con habilidades sobrehumanas; el modelo se negó a clonar el original y creó "Rimlight", jugable online y en navegador a 60 fps sin latencia: decenas de personajes con movimientos, personalidades y diseños propios, comentarista, basura verbal, superpoderes, canchas con ambientación propia (una piscina, unas vías de tren, un barrio), música y efectos con licencia libre o generados, modo día y noche por nivel, gimnasio para entrenar, editor de personaje y soporte de mando. Casi todo salió con un prompt inicial mínimo. El segundo demo es un 3v3 de tiempo real tipo Brawl Stars, con gráficos cel-shading muy detallados, selección de héroes con habilidades distintas, mecánica de control de la luna y esconderse en la hierba alta; llegó en un prompt inicial más dos iteraciones, de las cuales las primeras fueron demasiado complejas hasta simplificarlas. Berman considera que las partidas completas en un solo prompt son lo que más le ha impresionado del modelo, por delante de lo que lograba Astra.
+
+#### Diseño sin "slop" y mención patrocinada
+Uno de los cambios que más subraya es estético: desaparece el "AI design slop" habitual de webs generadas y el gusto visual del modelo está muy afinado. En el segmento patrocinado de JetBrains Junie presenta el "eco mode", que elige automáticamente un modelo más pequeño cuando la tarea no requiere el frontier: en tres prompts comparados con Claude Code usando Opus 5.5, su gasto estimado bajó de 1,85 $ a unos 0,50 $.
+
+#### Fricción constante: permisos, olvidos y empujones
+El primer problema práctico es que pide autorización para casi todo, incluso con instrucciones explícitas, y repite la misma pregunta una y otra vez (por ejemplo, para publicar en GitHub). Berman lanza una tarea, se va a hacer otra cosa y vuelve para encontrar que no se ha ejecutado nada, teniendo que empujar al modelo durante todo el día. Su queja de fondo es de experiencia de interfaz y de gestión del propio flujo de trabajo, no de calidad del razonamiento.
+
+#### Alucinaciones y auto-correcciones frecuentes
+Trabajando en Scarlet, su editor de vídeo con IA, el modelo corrigió afirmaciones que él mismo había hecho uno o dos turnos antes (que había sobreestimado una diferencia entre herramientas, que un "black flash" era menos frecuente de lo que había dicho, que las comprobaciones de GitHub no generan el instalador de Windows hasta el release). Berman se pregunta por qué no verificar antes de gastar tokens en correcciones y tener que dudar de cada afirmación.
+
+#### Comunicación opaca, ruido y cansancio del hilo
+El estilo de respuesta asume contexto que el usuario no tiene, suelta detalles técnicos sin explicar y obliga a hacer preguntas de aclaración constantes, algo que con Gemini 4 Neon o Astra no ocurre. Además introduce temas tangenciales: fallos de importación de datos corruptos, desplazamientos de color con FFmpeg, pérdidas de enlaces en cortes aprobados. Al final el hilo deriva, pierde el objetivo original y hay que preguntar en qué se estaba trabajando. Opina que la interfaz de Claude tampoco le resulta agradable y que solo la usa por los accesos anticipados.
+
+#### Lentitud, modo máximo y el truco del plazo
+Incluso en esfuerzo medio o bajo, cualquier prompt pasa por planificar, ejecutar paso a paso y revisar casillas, con lo que una petición simple rara vez baja de 10–15 minutos. El modo máximo resultó inmanejable: consume cuota sin dar un resultado utilizable. Lo que sí funcionó fue imponer un límite duro ("tienes hasta las cinco de la tarde"): el modelo priorizó lo que cabía, calculó un margen hasta las 4:45 y terminó a tiempo. Berman recomienda usar esa táctica de forma general.
+
+#### Foresight y cautela proactiva
+Frente a su fama de impulsivo, Berman destaca un episodio llamativo: dejó una tarea nocturna en el portátil sin haberlo enchufado y el modelo, antes de dormir, le avisó por móvil de que se iba a quedar sin batería antes de acabar. Describe esa combinación de ambición excesiva y cautela extrema como parte de su carácter; contado a su favor, porque otros harness consumen memoria, disco o GPU hasta tumbar la máquina sin avisar.
+
+#### Benchmarks y demos del equipo (sección de Brian)
+En la sección de benchmarks con datos de Anthropic, Opus 5.6 sube en Frontier Code 2.0 de 47,3 a 57,6 y en BenchCAD de 65 a 91, con un índice de inteligencia agregada que también mejora; el precio base no cambia, y aparece un "fast mode" que duplica el coste a cambio de 2,5 veces la velocidad. En la auditoría de documentos de 540 páginas con errores plantados, Sonnet salta del 65 % a 94 %. Su compañero Brian muestra además varios demos propios: un planeta en 64 KB que sale al espacio y vuelve a la Tierra, un torneo de justas con lanza que se astilla, un shooter con cámara corporal de realismo incómodo y un descenso multidimensional infinito.
+
+#### Veredicto: capaz pero agotador; Astra sigue siendo la recomendación
+Berman cierra con una síntesis doble: el modelo tiene un foresight fuera de lo común, un diseño inmejorable y resuelve juegos completos y divertidos fácilmente, de modo que futuras iteraciones pueden dar algo muy especial; pero hoy exige mucha supervisión. Mientras tanto, recomienda usar GPT-6.3 Astra como opción principal, con Gemini 4 Neon como su favorito por disfrute y facilidad de uso.
+
+### 🔗 Referencias
+
+| Recurso | Enlace |
+| --- | --- |
+| Anuncio de Anthropic (Opus 5.6) y datos de benchmarks | https://www.anthropic.com |
+| Scarlet (editor de vídeo con IA del autor) | mencionado en el vídeo, sin enlace confirmado |
+| JetBrains Junie / eco mode (patrocinador) | mencionado en el vídeo, sin enlace confirmado |
+## [Matt Wolfe] I Asked Claude Opus 5.6 to Impress Me...
+**Fecha:** 2026-12-22
+**URL:** https://www.youtube.com/watch?v=JZEhiOPv0Fs
+**Video ID:** JZEhiOPv0Fs
+
+### 📝 Resumen
+
+#### Lanzamiento inesperado antes de Navidad: Opus 5.6 y Sonnet 5.6
+Matt Wolfe abre el vídeo con sorpresa por el timing: cuatro días antes de Navidad, Anthropic publicó dos modelos nuevos, Claude Opus 5.6 y Claude Sonnet 5.6. En lugar de leer el anuncio entero decidió abrir un directo de YouTube de más de cinco horas para probarlos en público, reutilizando las mismas pruebas que ya había hecho con GPT-6.3 Astra. Según el anuncio, las mejoras se centran en programación, verificación de fuentes y razonamiento espacial. Como ejemplo, menciona una prueba de rompecabezas en la que el modelo controla el ratón sin ver la imagen objetivo: Opus 5.5 no llegó a terminarlo nunca dentro del tiempo dado, mientras que Opus 5.6 lo completó cinco de cinco veces en 13–17 minutos. En la demostración de Sonnet, el modelo aplicó más de mil cambios marcados a mano en 60 diapositivas: Sonnet 5.5 se saltó 44 y Sonnet 5.6 los acertó todos.
+
+En cuanto a disponibilidad y precio, Sonnet 5.6 es ahora el modelo por defecto de la versión gratuita de Claude; los dos modelos están en todos los planes de pago (Pro 20 $/mes, Max 100 $ y Ultra 200 $). Los planes de pago incluyen la beta de "Claude 3D builds", que permite descargar un fichero para imprimirlo en 3D. En la API ambos modelos tienen una ventana de contexto de un millón de tokens y mantienen los precios (Sonnet 2 $/millón de entrada y 10 $/millón de salida; Opus 4 $ y 20 $). Avisos prácticos: Sonnet usa ahora más herramientas en Claude Code, así que a ajustes por defecto una misma tarea puede costar alrededor de un 10 % más; el sistema avisa si redirige una petición sensible a un modelo anterior, y hasta el 3 de enero los usuarios de pago elegibles tienen hasta el doble de cuota.
+
+#### Benchmarks: Opus 5.6 se coloca arriba del todo
+Los dos modelos de referencia para Wolfe eran GPT-6.3 Astra y Gemini 4 Neon. En programación agéntica sobre Frontier Code, Astra obtenía 44,1 % frente al 57,6 % de Opus 5.6, y Sonnet 5.6, más barato, también superaba a Astra con 52,1 %. El salto más llamativo aparece en BenchCAD (reconstruir en 3D un plano de una pieza): Opus pasa de 65 a 91 y Sonnet de unos 61 a 82 respecto a la generación 5.5. Además, señala que en Artificial Analysis, que agrega múltiples benchmarks, Opus 5.6 figura ya como el modelo más inteligente del mundo.
+
+#### Pruebas de generación: webs "épicas", BuseyBench y clones de juego
+Con el prompt de construir una web que le impresione, en Claude Code a esfuerzo medio, Sonnet tardó unos 7 minutos y entregó una simulación de agujero negro con scroll secuencial y masa ajustable; Opus tardó unos 9,5 minutos y produjo una web con capas 3D apiladas que explican la construcción de una estampa japonesa, con controles de viento y clima. Wolfe destaca que el diseño no le dio la sensación de "vibe coding" que suele ver en webs generadas por IA.
+
+En su propio "BuseyBench" (todos los modelos dibujando a Gary Busey con SVG a mano), Sonnet tardó 6 min 40 s y costó 0,70 $, quedando en el puesto 12; Opus tardó más de 17 minutos, costó 2,31 $ y quedó en el puesto 45 con un resultado peor. Con el clon de Megabonk, Opus generó en 8,5 minutos un juego funcional pero sin mejoras permanentes entre partidas; repetido en esfuerzo "extra high" tardó 25 minutos, mejoró gráficos y añadió las tiendas de mejoras. Un modelo de montaña rusa hecho en Blender tardó unos 45 minutos y luego convirtió el resultado en un sitio interactivo en 13 minutos, con vistas en primera persona, de dron y bajo la vía, modo noche y velocidad codificada por color.
+
+Otro prompt que le gustó ("haz algo que me haga decir: no way AI made this") produjo en unos 25 minutos cinco ideas y un falso vídeo doméstico de cámara antigua tan bueno que parecía grabado; resultó ser explorable en 360 grados y, cuando pidió convertirlo en juego de terror, añadió un susto genuino en 18 minutos.
+
+#### 3D y videojuegos: de lo visual al cuello de botella de tiempo
+Un modelo 3D de humano realista con una sola frase ("genera un modelo 3D de un humano realista") devolvió por iniciativa propia vistas de cuerpo completo, retrato, ojos y manos, cambios de iluminación y de material (piel, arcilla, malla) y animación o giro; tardó 1 h 13 min y reutilizó recursos de la web. Al darle control de Blender para hacer un personaje tipo SpongeBob, pasados casi cuatro minutos seguía en el cubo por defecto tecleando; en cambio, SkyDive produjo algo similar en menos de tres minutos.
+
+Con el lobo aullando a la luna en 3D, Opus en medio tardó unos 16 minutos con patas y dientes deficientes; luego lo convirtió en un pequeño juego de supervivencia (tres minutos para cazar o morir) que fue creciendo con ideas del chat: cazadores, cachorros, ojos láser, búhos exploradores, un OVU que se lleva a los ciervos y hasta el disfraz de "lobo con piel de oveja", que el modelo dedujo por su cuenta. Con muchísimos cambios, Claude lanzó 25 subagentes en paralelo y aun así acumuló cerca de dos horas de ejecución, frente a los 10 minutos que Astra tardaba en aplicarlo todo. El balance de Wolfe es claro: Opus 5.6 destaca en gráficos y en 3D, pero es muy lento.
+
+#### Edición de vídeo: Opus frente a GPT-6.3 Astra
+Wolfe dio a ambos modelos el mismo material bruto y la misma "skill" de edición (encuadre, B-roll, tipografías, paleta). Opus añadió música de fondo que Astra omitió pese a estar en las instrucciones, resolvió mejor la animación explicativa (volante, acelerador y freno) y, a juicio del autor, editó mejor; también produjo un buen match cut en el plano del volante y la secuencia más pulida. La diferencia está en el tiempo: 54 minutos de Opus frente a algo más de 12 de Astra. Wolfe ya usa Astra en sus últimos diez cortos y reconoce el dilema de cambiar otra vez de flujo de trabajo, aunque la calidad se nota.
+
+#### Demos de la comunidad: separar el grano de la paja
+Preguntado por los vídeos asombrosos que circulan en X, Wolf cree que son reales pero que rara vez son "one-shot": muchas veces hay diez prompts detrás. Cita el experimento de Simon Willison dibujando un pelícano en bicicleta con SVG (cinco niveles de esfuerzo; ambos modelos añadieron bufanda, bici roja y pez sin que estuviera en el prompt), y los casos de Claire Vo (72 landings personalizadas y conversión de un webinar a podcast, con resultados creativos flojos cuando le pidió ideas distintas), el rastreador de Papá Noel de Vo, el gato 3D de Tyler Nishida metido en un juego, el juego de surf en JavaScript y WebGL de Leo (una hora de trabajo), el juego "Times Table" de Ethan Malik con mecánica de viajar en el tiempo (3,5 horas, unos 1.900 $ en API estimados), el 3v3 lunar de Matthew Berman (dos simplificaciones y la táctica de fijar una hora límite), un plano de chip que se convierte en ciudad navegable y el videoclip que Kieran Classen dirigió con Opus 5.6.
+
+#### Veredicto: no perseguir al modelo más listo cada dos semanas
+Wolfe concluye que Opus 5.6 es bueno sobre todo en gráficos, 3D y diseño, pero demasiado lento, así que seguramente seguirá usando Astra para muchas tareas por velocidad. A quien pregunte si conviene migrar de ChatGPT a Claude por los límites de cuota le responde que cambiar de modelo cada dos semanas es agotador y que lo sensato es construir alrededor de uno y esperar a que se ponga al día; él mantiene los dos flujos de trabajo montados. Con plan gratuito recomienda probar Sonnet 5.6, que en varias pruebas superó a Opus y a los modelos rivales.
+
+### 🔗 Referencias
+
+| Recurso | Enlace |
+| --- | --- |
+| Anuncio de Anthropic (Opus 5.6 / Sonnet 5.6) | https://www.anthropic.com |
+| Artificial Analysis (agregador de benchmarks) | https://www.artificialanalysis.ai |
+| BuseyBench (proyecto propio del canal) | mencionado en el vídeo, sin enlace confirmado |
+| Generación de SVG de Simon Willison | https://simonwillison.net |
+| Claude 3D builds (beta) | https://www.anthropic.com |
 ## [Matthew Berman] The Internet Is Changing Its Mind About AI
 
 **Fecha:** 2026-12-18

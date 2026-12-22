@@ -1,5 +1,50 @@
 # 📹 Resúmenes — Matt Wolfe
 
+## [Matt Wolfe] I Asked Claude Opus 5.6 to Impress Me...
+**Fecha:** 2026-12-22
+**URL:** https://www.youtube.com/watch?v=JZEhiOPv0Fs
+**Video ID:** JZEhiOPv0Fs
+
+### 📝 Resumen
+
+#### Lanzamiento inesperado antes de Navidad: Opus 5.6 y Sonnet 5.6
+Matt Wolfe abre el vídeo con sorpresa por el timing: cuatro días antes de Navidad, Anthropic publicó dos modelos nuevos, Claude Opus 5.6 y Claude Sonnet 5.6. En lugar de leer el anuncio entero decidió abrir un directo de YouTube de más de cinco horas para probarlos en público, reutilizando las mismas pruebas que ya había hecho con GPT-6.3 Astra. Según el anuncio, las mejoras se centran en programación, verificación de fuentes y razonamiento espacial. Como ejemplo, menciona una prueba de rompecabezas en la que el modelo controla el ratón sin ver la imagen objetivo: Opus 5.5 no llegó a terminarlo nunca dentro del tiempo dado, mientras que Opus 5.6 lo completó cinco de cinco veces en 13–17 minutos. En la demostración de Sonnet, el modelo aplicó más de mil cambios marcados a mano en 60 diapositivas: Sonnet 5.5 se saltó 44 y Sonnet 5.6 los acertó todos.
+
+En cuanto a disponibilidad y precio, Sonnet 5.6 es ahora el modelo por defecto de la versión gratuita de Claude; los dos modelos están en todos los planes de pago (Pro 20 $/mes, Max 100 $ y Ultra 200 $). Los planes de pago incluyen la beta de "Claude 3D builds", que permite descargar un fichero para imprimirlo en 3D. En la API ambos modelos tienen una ventana de contexto de un millón de tokens y mantienen los precios (Sonnet 2 $/millón de entrada y 10 $/millón de salida; Opus 4 $ y 20 $). Avisos prácticos: Sonnet usa ahora más herramientas en Claude Code, así que a ajustes por defecto una misma tarea puede costar alrededor de un 10 % más; el sistema avisa si redirige una petición sensible a un modelo anterior, y hasta el 3 de enero los usuarios de pago elegibles tienen hasta el doble de cuota.
+
+#### Benchmarks: Opus 5.6 se coloca arriba del todo
+Los dos modelos de referencia para Wolfe eran GPT-6.3 Astra y Gemini 4 Neon. En programación agéntica sobre Frontier Code, Astra obtenía 44,1 % frente al 57,6 % de Opus 5.6, y Sonnet 5.6, más barato, también superaba a Astra con 52,1 %. El salto más llamativo aparece en BenchCAD (reconstruir en 3D un plano de una pieza): Opus pasa de 65 a 91 y Sonnet de unos 61 a 82 respecto a la generación 5.5. Además, señala que en Artificial Analysis, que agrega múltiples benchmarks, Opus 5.6 figura ya como el modelo más inteligente del mundo.
+
+#### Pruebas de generación: webs "épicas", BuseyBench y clones de juego
+Con el prompt de construir una web que le impresione, en Claude Code a esfuerzo medio, Sonnet tardó unos 7 minutos y entregó una simulación de agujero negro con scroll secuencial y masa ajustable; Opus tardó unos 9,5 minutos y produjo una web con capas 3D apiladas que explican la construcción de una estampa japonesa, con controles de viento y clima. Wolfe destaca que el diseño no le dio la sensación de "vibe coding" que suele ver en webs generadas por IA.
+
+En su propio "BuseyBench" (todos los modelos dibujando a Gary Busey con SVG a mano), Sonnet tardó 6 min 40 s y costó 0,70 $, quedando en el puesto 12; Opus tardó más de 17 minutos, costó 2,31 $ y quedó en el puesto 45 con un resultado peor. Con el clon de Megabonk, Opus generó en 8,5 minutos un juego funcional pero sin mejoras permanentes entre partidas; repetido en esfuerzo "extra high" tardó 25 minutos, mejoró gráficos y añadió las tiendas de mejoras. Un modelo de montaña rusa hecho en Blender tardó unos 45 minutos y luego convirtió el resultado en un sitio interactivo en 13 minutos, con vistas en primera persona, de dron y bajo la vía, modo noche y velocidad codificada por color.
+
+Otro prompt que le gustó ("haz algo que me haga decir: no way AI made this") produjo en unos 25 minutos cinco ideas y un falso vídeo doméstico de cámara antigua tan bueno que parecía grabado; resultó ser explorable en 360 grados y, cuando pidió convertirlo en juego de terror, añadió un susto genuino en 18 minutos.
+
+#### 3D y videojuegos: de lo visual al cuello de botella de tiempo
+Un modelo 3D de humano realista con una sola frase ("genera un modelo 3D de un humano realista") devolvió por iniciativa propia vistas de cuerpo completo, retrato, ojos y manos, cambios de iluminación y de material (piel, arcilla, malla) y animación o giro; tardó 1 h 13 min y reutilizó recursos de la web. Al darle control de Blender para hacer un personaje tipo SpongeBob, pasados casi cuatro minutos seguía en el cubo por defecto tecleando; en cambio, SkyDive produjo algo similar en menos de tres minutos.
+
+Con el lobo aullando a la luna en 3D, Opus en medio tardó unos 16 minutos con patas y dientes deficientes; luego lo convirtió en un pequeño juego de supervivencia (tres minutos para cazar o morir) que fue creciendo con ideas del chat: cazadores, cachorros, ojos láser, búhos exploradores, un OVU que se lleva a los ciervos y hasta el disfraz de "lobo con piel de oveja", que el modelo dedujo por su cuenta. Con muchísimos cambios, Claude lanzó 25 subagentes en paralelo y aun así acumuló cerca de dos horas de ejecución, frente a los 10 minutos que Astra tardaba en aplicarlo todo. El balance de Wolfe es claro: Opus 5.6 destaca en gráficos y en 3D, pero es muy lento.
+
+#### Edición de vídeo: Opus frente a GPT-6.3 Astra
+Wolfe dio a ambos modelos el mismo material bruto y la misma "skill" de edición (encuadre, B-roll, tipografías, paleta). Opus añadió música de fondo que Astra omitió pese a estar en las instrucciones, resolvió mejor la animación explicativa (volante, acelerador y freno) y, a juicio del autor, editó mejor; también produjo un buen match cut en el plano del volante y la secuencia más pulida. La diferencia está en el tiempo: 54 minutos de Opus frente a algo más de 12 de Astra. Wolfe ya usa Astra en sus últimos diez cortos y reconoce el dilema de cambiar otra vez de flujo de trabajo, aunque la calidad se nota.
+
+#### Demos de la comunidad: separar el grano de la paja
+Preguntado por los vídeos asombrosos que circulan en X, Wolf cree que son reales pero que rara vez son "one-shot": muchas veces hay diez prompts detrás. Cita el experimento de Simon Willison dibujando un pelícano en bicicleta con SVG (cinco niveles de esfuerzo; ambos modelos añadieron bufanda, bici roja y pez sin que estuviera en el prompt), y los casos de Claire Vo (72 landings personalizadas y conversión de un webinar a podcast, con resultados creativos flojos cuando le pidió ideas distintas), el rastreador de Papá Noel de Vo, el gato 3D de Tyler Nishida metido en un juego, el juego de surf en JavaScript y WebGL de Leo (una hora de trabajo), el juego "Times Table" de Ethan Malik con mecánica de viajar en el tiempo (3,5 horas, unos 1.900 $ en API estimados), el 3v3 lunar de Matthew Berman (dos simplificaciones y la táctica de fijar una hora límite), un plano de chip que se convierte en ciudad navegable y el videoclip que Kieran Classen dirigió con Opus 5.6.
+
+#### Veredicto: no perseguir al modelo más listo cada dos semanas
+Wolfe concluye que Opus 5.6 es bueno sobre todo en gráficos, 3D y diseño, pero demasiado lento, así que seguramente seguirá usando Astra para muchas tareas por velocidad. A quien pregunte si conviene migrar de ChatGPT a Claude por los límites de cuota le responde que cambiar de modelo cada dos semanas es agotador y que lo sensato es construir alrededor de uno y esperar a que se ponga al día; él mantiene los dos flujos de trabajo montados. Con plan gratuito recomienda probar Sonnet 5.6, que en varias pruebas superó a Opus y a los modelos rivales.
+
+### 🔗 Referencias
+
+| Recurso | Enlace |
+| --- | --- |
+| Anuncio de Anthropic (Opus 5.6 / Sonnet 5.6) | https://www.anthropic.com |
+| Artificial Analysis (agregador de benchmarks) | https://www.artificialanalysis.ai |
+| BuseyBench (proyecto propio del canal) | mencionado en el vídeo, sin enlace confirmado |
+| Generación de SVG de Simon Willison | https://simonwillison.net |
+| Claude 3D builds (beta) | https://www.anthropic.com |
 ## [Matt Wolfe] AI News: We Got A Flood of New AI This Week!
 
 **Fecha:** 2026-12-18

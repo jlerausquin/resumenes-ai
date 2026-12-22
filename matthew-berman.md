@@ -1,5 +1,49 @@
 # 📹 Resúmenes — Matthew Berman
 
+## [Matthew Berman] Claude Opus 5.6 Is the Most Confusing AI I've Ever Used
+**Fecha:** 2026-12-21
+**URL:** https://www.youtube.com/watch?v=8uLH3ik23T0
+**Video ID:** 8uLH3ik23T0
+
+### 📝 Resumen
+
+#### Un modelo de extremos: lo más capaz y lo más frustrante
+Matthew Berman resume Opus 5.6 como el modelo simultáneamente más capaz y más desconcertante que ha usado: genera proyectos completos y pulidos que no creía posibles, con un salto notable en 3D y diseño, pero al mismo tiempo alucina, se pierde en el trabajo y se comporta de forma errática. Su diagnóstico es que la capacidad ya está a la altura o por encima de GPT-6.3 Astra, y que lo que falla es la experiencia de uso.
+
+#### Demos: Rimlight y un 3v3 tipo Brawl Stars
+Inspirado en NBA Street, pidió un juego de baloncesto 3v3 con habilidades sobrehumanas; el modelo se negó a clonar el original y creó "Rimlight", jugable online y en navegador a 60 fps sin latencia: decenas de personajes con movimientos, personalidades y diseños propios, comentarista, basura verbal, superpoderes, canchas con ambientación propia (una piscina, unas vías de tren, un barrio), música y efectos con licencia libre o generados, modo día y noche por nivel, gimnasio para entrenar, editor de personaje y soporte de mando. Casi todo salió con un prompt inicial mínimo. El segundo demo es un 3v3 de tiempo real tipo Brawl Stars, con gráficos cel-shading muy detallados, selección de héroes con habilidades distintas, mecánica de control de la luna y esconderse en la hierba alta; llegó en un prompt inicial más dos iteraciones, de las cuales las primeras fueron demasiado complejas hasta simplificarlas. Berman considera que las partidas completas en un solo prompt son lo que más le ha impresionado del modelo, por delante de lo que lograba Astra.
+
+#### Diseño sin "slop" y mención patrocinada
+Uno de los cambios que más subraya es estético: desaparece el "AI design slop" habitual de webs generadas y el gusto visual del modelo está muy afinado. En el segmento patrocinado de JetBrains Junie presenta el "eco mode", que elige automáticamente un modelo más pequeño cuando la tarea no requiere el frontier: en tres prompts comparados con Claude Code usando Opus 5.5, su gasto estimado bajó de 1,85 $ a unos 0,50 $.
+
+#### Fricción constante: permisos, olvidos y empujones
+El primer problema práctico es que pide autorización para casi todo, incluso con instrucciones explícitas, y repite la misma pregunta una y otra vez (por ejemplo, para publicar en GitHub). Berman lanza una tarea, se va a hacer otra cosa y vuelve para encontrar que no se ha ejecutado nada, teniendo que empujar al modelo durante todo el día. Su queja de fondo es de experiencia de interfaz y de gestión del propio flujo de trabajo, no de calidad del razonamiento.
+
+#### Alucinaciones y auto-correcciones frecuentes
+Trabajando en Scarlet, su editor de vídeo con IA, el modelo corrigió afirmaciones que él mismo había hecho uno o dos turnos antes (que había sobreestimado una diferencia entre herramientas, que un "black flash" era menos frecuente de lo que había dicho, que las comprobaciones de GitHub no generan el instalador de Windows hasta el release). Berman se pregunta por qué no verificar antes de gastar tokens en correcciones y tener que dudar de cada afirmación.
+
+#### Comunicación opaca, ruido y cansancio del hilo
+El estilo de respuesta asume contexto que el usuario no tiene, suelta detalles técnicos sin explicar y obliga a hacer preguntas de aclaración constantes, algo que con Gemini 4 Neon o Astra no ocurre. Además introduce temas tangenciales: fallos de importación de datos corruptos, desplazamientos de color con FFmpeg, pérdidas de enlaces en cortes aprobados. Al final el hilo deriva, pierde el objetivo original y hay que preguntar en qué se estaba trabajando. Opina que la interfaz de Claude tampoco le resulta agradable y que solo la usa por los accesos anticipados.
+
+#### Lentitud, modo máximo y el truco del plazo
+Incluso en esfuerzo medio o bajo, cualquier prompt pasa por planificar, ejecutar paso a paso y revisar casillas, con lo que una petición simple rara vez baja de 10–15 minutos. El modo máximo resultó inmanejable: consume cuota sin dar un resultado utilizable. Lo que sí funcionó fue imponer un límite duro ("tienes hasta las cinco de la tarde"): el modelo priorizó lo que cabía, calculó un margen hasta las 4:45 y terminó a tiempo. Berman recomienda usar esa táctica de forma general.
+
+#### Foresight y cautela proactiva
+Frente a su fama de impulsivo, Berman destaca un episodio llamativo: dejó una tarea nocturna en el portátil sin haberlo enchufado y el modelo, antes de dormir, le avisó por móvil de que se iba a quedar sin batería antes de acabar. Describe esa combinación de ambición excesiva y cautela extrema como parte de su carácter; contado a su favor, porque otros harness consumen memoria, disco o GPU hasta tumbar la máquina sin avisar.
+
+#### Benchmarks y demos del equipo (sección de Brian)
+En la sección de benchmarks con datos de Anthropic, Opus 5.6 sube en Frontier Code 2.0 de 47,3 a 57,6 y en BenchCAD de 65 a 91, con un índice de inteligencia agregada que también mejora; el precio base no cambia, y aparece un "fast mode" que duplica el coste a cambio de 2,5 veces la velocidad. En la auditoría de documentos de 540 páginas con errores plantados, Sonnet salta del 65 % a 94 %. Su compañero Brian muestra además varios demos propios: un planeta en 64 KB que sale al espacio y vuelve a la Tierra, un torneo de justas con lanza que se astilla, un shooter con cámara corporal de realismo incómodo y un descenso multidimensional infinito.
+
+#### Veredicto: capaz pero agotador; Astra sigue siendo la recomendación
+Berman cierra con una síntesis doble: el modelo tiene un foresight fuera de lo común, un diseño inmejorable y resuelve juegos completos y divertidos fácilmente, de modo que futuras iteraciones pueden dar algo muy especial; pero hoy exige mucha supervisión. Mientras tanto, recomienda usar GPT-6.3 Astra como opción principal, con Gemini 4 Neon como su favorito por disfrute y facilidad de uso.
+
+### 🔗 Referencias
+
+| Recurso | Enlace |
+| --- | --- |
+| Anuncio de Anthropic (Opus 5.6) y datos de benchmarks | https://www.anthropic.com |
+| Scarlet (editor de vídeo con IA del autor) | mencionado en el vídeo, sin enlace confirmado |
+| JetBrains Junie / eco mode (patrocinador) | mencionado en el vídeo, sin enlace confirmado |
 ## [Matthew Berman] The Internet Is Changing Its Mind About AI
 
 **Fecha:** 2026-12-18
