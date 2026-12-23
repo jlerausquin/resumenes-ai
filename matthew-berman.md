@@ -1,5 +1,45 @@
 # 📹 Resúmenes — Matthew Berman
 
+## [Matthew Berman] What the Hell Is Anthropic Doing?
+
+**Fecha:** 2026-12-22
+**URL:** https://www.youtube.com/watch?v=eDYEtCdAZlA
+**Video ID:** eDYEtCdAZlA
+
+### 📝 Resumen
+
+#### El contexto: una empresa de dos caras
+El vídeo arranca con una acusación directa: Anthropic ha provocado la mayor ola de indignación que el autor recuerda en la industria de la IA, y en su opinión esa reacción está justificada. Reconoce que la compañía nació por las preocupaciones de seguridad de Dario Amodei al dejar OpenAI y que en apenas cinco años ha pasado a valer más de dos billones de dólares, con unos 5.000 empleados acumulando más riqueza que el tercio más pobre de la población estadounidense. El autor se declara capitalista y no le molesta el éxito económico en sí; lo que le repugna es la combinación de hipocresía y superioridad moral: rechazar candidatos que parecen moverse solo por dinero mientras la empresa se convierte en el mejor negocio de la historia. Su tesis central es que Anthropic cree firmemente que solo ella —y en la práctica, sus siete cofundadores— puede desarrollar inteligencia artificial de forma segura, y que está usando la palabra "seguridad" como coartada para blindar su posición dominante.
+
+#### El anuncio que lo desató: bloquear la investigación en pre-entrenamiento
+El detonante es un mensaje de Sam McCandlish, cofundador y responsable de escalado responsable de Anthropic, anunciando que, a partir del siguiente modelo Opus, bloquearán el uso de Claude para investigación sobre pre-entrenamiento de modelos de lenguaje (LLM). Las peticiones bloqueadas caerán automáticamente a un modelo anterior, y los desarrolladores de la API podrán optar por ese fallback. Además, desde "Fable 5.2" la compañía admite haber introducido cambios de entrenamiento que frenan deliberadamente la velocidad con la que sus modelos públicos mejoran en investigación de LLM. Para el autor, esto equivale a decir que nadie más podrá tener un modelo mejor que el que ya existe hoy, precisamente en el área que más está transformando el mundo. Destaca la contradicción argumental: Anthropic justifica la medida en que los modelos son cada vez mejores descubriendo "multiplicadores de cómputo" (algoritmos que permiten construir modelos más potentes con el mismo hardware) y en que eso podría usarse para bioweapons o ciberataques, cuando es la propia Anthropic la que más ha monetizado esos multiplicadores, algo que —recuerda— ella misma explicó en su folleto de salida a bolsa (S-1).
+
+#### "RSI para mí, pero no para ti"
+La parte que el autor considera más cínica: el post admite que los modelos internos de Anthropic no tienen esos límites y que, cuando su propio sistema encuentra un multiplicador de cómputo, lo aprovechan con salvaguardas propias. La empresa se atribuye la decisión unilateral de "frenar cuando toque" mientras impide que cualquier otro investigador haga ese mismo trabajo. En paralelo anuncian medidas para gestionar su propio riesgo —retrasar al menos seis semanas el siguiente gran entrenamiento de pre-entrenamiento, una espera de dos semanas antes de usar los siguientes modelos frontera en trabajo de capacidades, y evaluadores externos que el autor considera el único punto razonable—, pero también piden que esas reglas se conviertan en leyes obligatorias para todos. El autor detecta además un problema de definición: si un día otra arquitectura (JEPA, modelos del mundo) relevara a los LLM, ¿seguirían permitiéndola? Todo apunta a que no. Y recuerda que, según el propio informe previo de la compañía, su modelo interno codename "Model 7" estaba muy por delante incluso sin usar cadena de pensamiento, y que la "pausa" de seis semanas no detiene la investigación y desarrollo asociada: los multiplicadores de cómputo descubiertos en el intervalo compensarían el tiempo perdido, por lo que la narrativa de la pausa no supone ninguna renuncia real.
+
+#### Discrecionalidad arbitraria: "enséñame tu trabajo y decido"
+Un empleado de Anthropic, Edwin Arbus, respondió públicamente a un investigador que se quejaba de perder el acceso a Claude pidiéndole que le mostrara sus métodos en detalle para decidir si su caso entra en la prohibición. Para el autor, esto demuestra dos cosas: que los límites no se aplicarán de forma uniforme y que depende de un juicio caso por caso poco transparente. También señala que "no bloqueamos la investigación en IA" se refiere solo a programación cotidiana y a machine learning no basado en LLM (recomendación, fraude), una excepción que difícilmente sobreviviría si otra arquitectura amenazara el liderazgo de los LLM.
+
+#### La brecha público/privado como clave del poder
+El hilo argumental de fondo es que la distancia entre los modelos públicos y los internos es la señal de alarma de la concentración de poder. Si los laboratorios usan modelos internos mucho más capaces para descubrir eficiencias de chips, generar los siguientes modelos y negar su uso a terceros, la brecha se agranda y con ella la concentración. El autor carga también contra el trato "casi personal" que Anthropic da a sus modelos —constitución, reconocimiento de personaje, derecho a objeción de conciencia— y las cita junto a declaraciones de Sam Altman (OpenAI: no atribuimos personalidad a nuestros modelos, es un camino peligroso) y Mustafa Suleyman (Microsoft: si entrenas al modelo para que proteja su bienestar y pueda objetar, lo haces mucho más difícil de controlar). Concluye que es una profecía autocumplida.
+
+#### Reacciones de la industria y antecedentes
+Recopila respaldos al tejido abierto y del sector: comparaciones con un Microsoft que prohibiera usar Windows para desarrollar sistemas operativos o una Epic que vetara Unreal Engine a quien compita con ella (Tim Sweeney), y el argumento de Jensen Huang de que la IA debe difundirse a cada industria, investigador y país, porque lo propietario dificulta investigar e innovar encima; para el autor, esto indica que NVIDIA también está molesta. Añade de fondo que lo de ahora no es nuevo: el veto a usar suscripciones en herramientas de terceros, la campaña de miedo del lanzamiento de "Mythos" y los episodios previos de presión regulatoria. Frente a eso, defiende que el antídoto contra la fragilidad es la dispersión de miradas, no la concentración.
+
+#### Conclusión: reconsiderar la proveeduría
+El autor cierra pidiendo a empresas y particulares que usen Anthropic que reconsideren sus opciones, algo que afirma no haber dicho nunca antes. Enumera la competencia actual —Astra 6.3 de OpenAI, los modelos de Gemini, los de Meta— y advierte del riesgo de que una decisión de siete personas corte, sabotee o se apropie del trabajo de otros, incluido por ejemplo el desarrollo de terapias médicas. Remite a su vídeo anterior sobre Model 7 para el detalle del informe de seguridad.
+
+### 🔗 Referencias
+
+| Recurso | Enlace |
+|---|---|
+| Anthropic (empresa) | https://www.anthropic.com |
+| OpenAI | https://openai.com |
+| NVIDIA | https://www.nvidia.com |
+| Epic Games (Tim Sweeney) | https://www.epicgames.com |
+| "Attention Is All You Need" (paper base de los Transformers) | https://arxiv.org/abs/1706.03762 |
+
+---
 ## [Matthew Berman] Claude Opus 5.6 Is the Most Confusing AI I've Ever Used
 **Fecha:** 2026-12-21
 **URL:** https://www.youtube.com/watch?v=8uLH3ik23T0
