@@ -1,6 +1,42 @@
 # 📹 Resúmenes AI YouTubers  
 Canales: Javier Garzás, Matt Wolfe, Matthew Berman
 
+## [Javier Garzás] Por qué repetir PROMPTS frena tu proyecto: Loop Engineering
+**Fecha:** 2026-12-23
+**URL:** https://www.youtube.com/watch?v=A8k2EpvanGU
+**Video ID:** A8k2EpvanGU
+
+### 📝 Resumen
+
+#### El diagnóstico: cuando el bucle lo haces tú
+Garzás arranca describiendo un síntoma muy reconocible: pedir algo a la IA, revisar el resultado, corregirla, volver a revisar y acabar en un chat interminable de horas en el que uno se enfada con la IA y repite las mismas indicaciones. Su tesis es que en esas conversaciones el bucle lo hace el propio usuario, no la máquina: se está poniendo a mano en el centro de una iteración que debería automatizarse. Advierte de que el primer obstáculo es de conciencia: si se normaliza pasar tres horas chateando con un modelo, no se buscará solución. El segundo obstáculo es saber cuál es esa solución, y ahí entran los loops.
+
+#### Qué es loop engineering y qué problema resuelve
+Un loop es, en esencia, repetición hasta cumplir un objetivo: «itera tres veces y quédate con la mejor», «dale cinco vueltas hasta encontrar la solución». Se lanza pidiéndolo en lenguaje natural en cualquier chat decente (existen comandos como `/loop` en Claude Code, pero insiste en que lo relevante es entender qué problema resuelve, no la operativa de implementación). El ejemplo que usa es elegir el mejor título para un vídeo de YouTube: en lugar de dos horas de ida y vuelta, un loop que consulte tendencias, palabras clave y el histórico del canal, e itere. Claves que destaca: definir una condición de salida acotada (un número fijo de iteraciones o un KPI, como alcanzar un 8 sobre 10 según la puntuación de títulos previos), entender que más vueltas y más complejidad implican más consumo de tokens, y que el aprendizaje de cada iteración se realimenta para mejorar el sistema. Además, los loops pueden programarse: lanzarse de forma periódica mediante rutinas o dispararse por un evento concreto.
+
+#### Lo procedimentable frente a lo emergente
+El autor traza una frontera clara entre dos tipos de tarea. Lo que es un procedimiento estable y repetitivo —por ejemplo, la maquetación de sus vídeos, donde la IA debe cortar pausas largas o insertar un B-roll cuando reconoce la frase «más de 20 años de experiencia en el sector»— cabe en un prompt o, más modernamente, en una skill: un fichero markdown que la IA sigue siempre. En cambio, las conversaciones de cocreación y descubrimiento, donde no está clara la solución y hay que ir descubriéndola con contexto propio (datos locales, histórico del canal, tendencias externas, ingeniería de contexto), no se pueden procedimentar en un prompt; ahí es donde el loop sustituye al chat eterno. Señala que muchos divulgadores afirman que los loops sustituyen al prompt engineering: es cierto en parte, pero no de forma absoluta.
+
+#### Quality gates: sacar las validaciones del modelo
+El otro patrón que presenta son las quality gates. El problema típico es que la IA se salta verificaciones que son «sí o sí», por ejemplo que un título no supere los 60 caracteres, incluso si la regla está escrita con insistencia en la skill; el usuario acaba siendo el evaluador y manteniendo una lista mental de comprobaciones, algo que considera absurdo. La causa es el no determinismo inherente del LLM. Su regla: si el problema viene de que la IA es no determinista, se traslada a un sistema determinista, es decir, a código —habitualmente Python— bajo la forma de quality gates. No hace falta saber programar: basta pedirle a la IA que escriba ese fichero de verificación. Lo compara con quien intenta meter datos multidimensionales en un Excel o un markdown cuando un SQLite embebido junto a sus ficheros resolvería el problema sin complejidad añadida.
+
+#### Evals: comprobar que lo que produce el loop es lo que se esperaba
+Dedica un bloque a las evals, que presenta como la siguiente pieza del sistema (y tema de un futuro vídeo o formación en abierto, según el interés que reciba). Frente a un test determinista clásico, en el que una entrada produce una salida esperada, con un LLM una misma entrada puede dar dos salidas válidas o una incorrecta; las evals son el conjunto de técnicas para verificar y testear esas salidas. Propone un ejemplo sencillo: pasarle al loop 40 títulos del canal (20 que funcionaron y 20 que no), sin decirle cuáles son cuáles, y comprobar si acierta; con el porcentaje de acierto se valida y, si falla, se ajusta el propio loop. De ahí su observación de que quienes trabajan así mejoran loops más que escriben prompts.
+
+#### Cómo encajar las piezas en el modelo de trabajo
+La conclusión práctica es que rutinas, skills, fuentes de la verdad, loops, quality gates y evals son piezas que se combinan: rutinas que disparan loops, loops que se apoyan en skills y en el contexto del propio usuario, y evals que validan el resultado. El consejo metodológico central es abstraerse primero para identificar el problema real del flujo de trabajo y solo después elegir la pieza, sin perderse en terminologías ni detalles de implementación, que hoy resuelve la propia IA. Menciona su comunidad de 233 Academy, con más de 500 profesionales del producto digital y la ingeniería de software, y su libro *Irremplazable en la era de la IA* para ampliar la terminología.
+
+### 🔗 Referencias
+
+| Referencia | Tipo | Enlace |
+| --- | --- | --- |
+| Claude Code (Anthropic) — comandos `/loop` y rutinas | Producto | https://claude.com/product/claude-code |
+| SQLite — base de datos embebida citada como alternativa a Excel/markdown | Herramienta | https://www.sqlite.org/ |
+| *Irremplazable en la era de la IA* (Javier Garzás) | Libro | — |
+| Evals — técnicas de evaluación de salidas de LLM | Concepto | — |
+| 233 Academy — comunidad de profesionales del producto digital | Comunidad | — |
+
+---
 ## [Matthew Berman] What the Hell Is Anthropic Doing?
 
 **Fecha:** 2026-12-22
