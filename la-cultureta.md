@@ -2,6 +2,34 @@
 Programa de Rubén Amón, Rosa Belmonte, Guillermo Altares, Sergio del Molino e Isabel Vázquez.
 Una entrada por programa, la más reciente arriba: qué recomiendan, quién y en qué minuto.
 
+## [La Cultureta] La cultureta 26/12/2026
+**Fecha:** 2026-12-26
+**Programa:** Gran Reserva · 89 min
+**URL:** https://www.ondacero.es/podcast/programas/la-cultureta/cultureta-26122026_202612266b2f2221c9472278f772a33d.html
+**GUID:** 6b2f2221c9472278f772a33d
+
+### 📚 Recomendaciones
+
+- **Libro** — *El hijo del oligarca* (original *London Falling*; subtítulo: "un joven impostor, una tragedia familiar, una ciudad devorada por la corrupción"), de Patrick Radden Keefe (Seix Barral). Lo recomienda **Sergio del Molino** [05:19], que lo propuso como deberes de la semana. Por qué: reconstruye los últimos meses de Zack Bredler, un chaval de 19 años que se hizo pasar por hijo de oligarcas rusos en Londres hasta morir en el Támesis en 2019, y, a partir de la investigación de sus padres frente a una Scotland Yard incompetente, retrata el Londres de la desregulación, los capitales turbios y la impunidad.
+- **Libro** — *Lo que el viento se llevó*, de Margaret Mitchell, en el 90.º aniversario de su publicación; Rosa Belmonte destaca la edición ilustrada para bibliófilos y el peso literario de la novela frente a la película. Lo propone y recomienda **Rosa Belmonte** [41:44]. Por qué: es un "novelón" con ambición de novela rusa, pegado a la verdad de su época aunque sea una novela racista, y sigue siendo un arquetipo cultural por una protagonista egoísta que no pide perdón.
+- **Serie** — *McMafia* (BBC). Lo recomienda la mesa [14:27]. Por qué: la serie sobre el hijo de un oligarca ruso que quiere olvidar el pasado delictivo de su familia y acaba envuelto en la corrupción de Londres; el programa la toma como espejo de la historia real que cuenta Keefe.
+- **Otro** — documental *Rich Russians Living in London* (BBC, 2015) (título dudoso). Lo recomienda la mesa [28:36]. Por qué: muestra de forma casi patética cómo los nuevos ricos rusos de Londres exhiben retratos familiares y se presentan como descendientes de los Románov.
+- **Cine** — *Patrimonio Nacional*, de Luis García Berlanga, con guion de Rafael Azcona (1981), rodada en el Palacio de Linares. Lo recomienda **Rosa Belmonte** [66:44]. Por qué: el delirio de los Leguineche permite a Berlanga una crítica total (iglesia, banca, aristocracia) y expresar el desencanto de la transición ya en 1981, con un reparto y unos cameos extraordinarios y los planos reales del palacio.
+- **Música** — *Frozen Charlotte*, de Jack White. Lo recomienda la sección musical del programa [82:52]. Por qué: blues rock musculoso y setentero con Led Zeppelin sobrevolando el disco, sin caer en el revival; el contertulio lo vio además en directo en Newcastle, en una banda reducida con Hammond.
+- **Música** — *Pitches* (dudoso), de The Black Keys. Lo recomienda la sección musical del programa [86:00]. Por qué: nuevo disco de versiones menos conceptual que *Delta Kream* aunque crudo y disfrutable, en una carrera que ha ido bajando el listón.
+
+### 🗒️ De qué se habló
+
+- Programa dedicado a la impostura, abierto con el caso de una falsa superviviente de los atentados de París de 2015 que se infiltró como voluntaria en la asociación de víctimas Life for Paris.
+- Los deberes de la semana, *El hijo del oligarca*: la doble vida de Zack Bredler, la muerte sin esclarecer en un piso frente al MI6, la investigación paralela de los padres grabando conversaciones, y la tesis de fondo —Londres como plaza del blanqueo de capitales y de reputaciones, con oligarcas rusos y chinos, mafias y policía negligente.
+- Larga discusión sobre el racismo de *Lo que el viento se llevó*: si la novela es racista por su época (con Mammy como personaje sabio y naturalización de la inferioridad de los negros), la idealización del Viejo Sur, la comparación con *Guerra y paz*, el papel de Hattie McDaniel y el contrapunto de *Strange Fruit* de Billie Holiday (1939).
+- El 90.º aniversario de la novela sirvió además para un concurso con cuatro pistas sobre Escarlata O'Hara y para repasar la biografía de Margaret Mitchell, su única novela, su mala salud y su muerte a los 48 años.
+- *Patrimonio Nacional*: el rodaje en el Palacio de Linares (entonces decadente, hoy Casa de América), la insistencia de Berlanga durante dos años, los cameos (Jaime Chávarri, Óscar Ladoire, Vainica Doble, Alfredo Mayo), Luis Escobar y su artículo de 1988 sobre el palacio, y la comparación con *La escopeta nacional*.
+- Sección sobre *Las Meninas*: el periodista Scott Rayburn (New York Times) pasa tres horas ante el cuadro siguiendo el ejercicio de la profesora de Harvard Jennifer Roberts; frente a la crisis de la atención, dos estudios neozelandeses cifran en 21 segundos el tiempo medio ante una obra. Y píldora sobre Robin Dunbar: el lenguaje humano habría nacido del cotilleo como forma de cohesión social, hoy el 85 % de las conversaciones informales son sobre asuntos sociales.
+
+> ✅ Nota de fiabilidad: transcripción ASR con **Groq** (`whisper-large-v3-turbo`), buena calidad en nombres y títulos. Aun así, lo marcado como *dudoso* conviene verificarlo en el audio.
+
+
 ## [La Cultureta] La cultureta 19/12/2026
 **Fecha:** 2026-12-19
 **Programa:** Gran Reserva · 90 min
@@ -33,7 +61,6 @@ Una entrada por programa, la más reciente arriba: qué recomiendan, quién y en
 
 > ✅ Nota de fiabilidad: transcripción ASR con **Groq** (`whisper-large-v3-turbo`), buena calidad en nombres y títulos. Aun así, lo marcado como *dudoso* conviene verificarlo en el audio.
 
-
 ## [La Cultureta] La Cultureta 13x16: El mito del buen paleto (o ‘La ciudad no es para mí’)
 **Fecha:** 2026-12-18
 **Programa:** Cultureta 13x16 · 33 min
@@ -56,7 +83,6 @@ Una entrada por programa, la más reciente arriba: qué recomiendan, quién y en
 - Cierre con el anuncio de que la Cultureta matinal del 8 de enero versará sobre *Puedes verlo todo* (estrenada antes en Estados Unidos, con el aviso de que conviene llegar sin leer nada) y con el avance de que la Cultureta de la noche será "seria, densa y aburrida" según Rubén Amón.
 
 > ✅ Nota de fiabilidad: transcripción ASR con **Groq** (`whisper-large-v3-turbo`), buena calidad en nombres y títulos. Aun así, lo marcado como *dudoso* conviene verificarlo en el audio.
-
 
 ## [La Cultureta] La cultureta 12/12/2026
 **Fecha:** 2026-12-12
