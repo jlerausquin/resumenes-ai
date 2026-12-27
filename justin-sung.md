@@ -1,5 +1,57 @@
 # 📹 Resúmenes — Justin Sung
 
+## [Justin Sung] Give me 12 Minutes, I'll Improve Your Memory by 250%
+**Fecha:** 2026-12-25
+**URL:** https://www.youtube.com/watch?v=VxVM9Q0fvvU
+**Video ID:** VxVM9Q0fvvU
+
+### 📝 Resumen
+
+#### La memoria excepcional siempre tiene un motivo: la observación de partida
+
+Justin Sung abre el vídeo con una escena de su etapa como estudiante de medicina: los médicos de los equipos con los que trabajaba recordaban de memoria los resultados analíticos exactos de unos 50 pacientes. Él dudaba poder hacerlo alguna vez y, sin embargo, cuando llegó a ser médico, lo hacía sin esfuerzo. Su conclusión es que la memoria no "mejoró": al ser responsable de esos pacientes los números adquirieron significado —un valor de hemoglobina de 112 frente a 91 cambia la decisión de transfundir— y por tanto había una razón para recordarlos. Lo mismo ocurre en cualquier profesional con memoria prodigiosa: siempre, cuando se le pregunta por qué recuerda un dato aparentemente arbitrario, existe una razón (un error cometido, un orden que se comprendió, una equivalencia). De ahí nace la estrategia que presenta, basada en conectar antes que en repetir.
+
+#### De los puentes de Königsberg a la teoría de esquemas
+
+La estrategia toma el nombre del clásico problema matemático de los siete puentes de Königsberg: la ciudad, dividida en cuatro masas de terreno por un río, y el reto de cruzarlos todos sin pasar dos veces por el mismo puente. Euler demostró que la geometría y la distancia entre las masas no importan; lo único relevante es cómo están conectadas, y esa idea fundó la teoría de grafos: la información existe en redes. Trasladado al aprendizaje, esto equivale a la teoría de esquemas: no importa cuánto se aleje lo nuevo de lo conocido, solo importa cómo se conecta con ello. Sung señala que décadas de investigación han establecido la red de esquemas previos como uno de los factores que mejor separan una memoria pobre de una memoria excelente.
+
+#### La Königsberg check: cómo se aplica
+
+El "chequeo de Königsberg" consiste en comprobar cuántos puentes conectan lo que se intenta memorizar con lo que ya se sabe. Los pasos son: crear una razón para que el cerebro retenga la información; conectarla a algo conocido; buscar una analogía; buscar conexiones con aprendizajes anteriores. Si algo se estudió y se olvidó, hay que preguntarse si existía algún motivo real para recordarlo: si la única razón era haberlo repetido cien veces de forma mecánica, no se construyeron puentes y por tanto hay que volver a construirlos. Este trabajo inicial cuesta algo más de tiempo, pero se recupera después, porque lo aprendido se consolida mejor y se gasta mucho menos tiempo re-aprendiendo lo que se perdió.
+
+#### "Mi amigo recuerda sin usar ninguna estrategia"
+
+La objeción más habitual —conocer a alguien con memoria natural extraordinaria que no aplica estos métodos— queda respondida así: esa persona en realidad sí los aplica, pero de forma automática, gracias a hábitos de pensamiento sobre información que se formaron a menudo en experiencias de primera infancia que no se pueden controlar. Quien no tiene una memoria excepcional, o la tiene solo para unos dominios y no para otros, simplemente carece del hábito de pensar en la información en términos de conexiones y puentes. La estrategia debe aplicarse deliberadamente hasta que se convierta en hábito; a partir de ahí, la memoria excepcional pasa a parecer natural.
+
+#### Ejemplo cotidiano: cómo no olvidar un nombre
+
+El caso de Priya, planificadora urbana, conocida en un evento por el anfitrión, que vivió en Los Ángeles y ahora en San Francisco y se entrena para una media maratón. Después de una conversación de 15-20 minutos pareciera que hay mucho tejido conectado, pero el chequeo de Königsberg revela que esos vínculos apuntan a la persona, no al nombre: el nombre sigue siendo una isla aislada. Aquí Sung cita la paradoja Baker-Baker (McWeeny et al., 1987): se recuerda mejor que alguien sea panadero (occupation baker) que su apellido sea Baker, a pesar de ser exactamente la misma palabra, porque los nombres propios son etiquetas arbitrarias. Soluciones propuestas: crear aliteración con el oficio (Priya, urban *planner*); vincular con otra Priya conocida, analizando en qué se parece o difiere; relacionarla con un personaje famoso con ese nombre; y, si el nombre es raro, preguntar por su significado e hipotetizar si encaja con la persona. Lo mismo se aplica a fechas señaladas, comparándolas con otras fechas que ya se conocen.
+
+#### Ejemplo complejo: aprender memoria de trabajo a partir de un manual
+
+Sung muestra cómo aplicar el método a tres hechos contenidos en un texto de ciencias del aprendizaje: la memoria de trabajo tiene dos funciones (mantenimiento y recuperación), reside en la corteza prefrontal del lóbulo frontal, y el mantenimiento implica ensayo, transformación y relación con la memoria a largo plazo. En lugar de repetirlos hasta que pegue, construye puentes explícitos: si la memoria de trabajo está entre la memoria sensorial y la memoria a largo plazo, es lógico que su función sea *relacionar* cosas con el largo plazo; el ensayo lo entiende porque quiere decir contemplar o repensar algo activamente; la recuperación es como el ensayo pero trayendo desde la memoria; la transformación encaja porque para hallar patrones ya asimilados se cambia la forma de lo que se aprende; y el cerebro prefrontal tiene sentido porque el lóbulo frontal interviene en pensamiento, decisión y funciones ejecutivas. El resultado no son tres frases sueltas sino una red interconectada de información.
+
+#### Dónde trazar la línea y qué hacer con lo olvidado
+
+En algún momento hay que decidir que "ya basta" y no pasar horas construyendo puentes para cada dato; el chequeo sirve también para fijar ese límite de forma consciente y para revisar más tarde, por ejemplo una semana después. Si en esa revisión se comprueba que la información ya no se recuerda, la conclusión no es que la memoria falló, sino que los puentes no eran suficientes: el re-aprendizaje debe construir puentes nuevos, distintos y más significativos que los iniciales.
+
+#### Una derivación práctica: la newsletter
+
+En medio del vídeo, Sung interrumpe con una promoción de su newsletter semanal gratuita, que describe como una colección destilada de ideas, perspectivas y estrategias sobre memoria y aprendizaje rápido, a la que atribuye más de 500.000 suscriptores, enlazada en la descripción del vídeo.
+
+### 🔗 Referencias
+
+| Recurso | Nota |
+| --- | --- |
+| [Seven Bridges of Königsberg](https://en.wikipedia.org/wiki/Seven_bridges_of_K%C3%B6nigsberg) | Problema matemático original y solución de Euler; origen de la analogía del vídeo |
+| [Graph theory](https://en.wikipedia.org/wiki/Graph_theory) | Área fundada a partir de ese problema |
+| [Schema (psychology)](https://en.wikipedia.org/wiki/Schema_(psychology)) | Base de "schema theory" para el aprendizaje |
+| Paradoja Baker-Baker — McWeeny, Young & Hay (1987) | Estudio citado sobre la saliencia de la ocupación frente al apellido |
+| [Working memory](https://en.wikipedia.org/wiki/Working_memory) | Concepto del ejemplo con material académico |
+| [Prefrontal cortex](https://en.wikipedia.org/wiki/Prefrontal_cortex) | Localización anatómica discutida en el ejemplo |
+| Newsletter semanal gratuita de Justin Sung | Mencionada en el vídeo, enlace en la descripción del vídeo |
+
+---
 ## [Justin Sung] I Taught CEOs to Learn Faster for 15 Years. Here's What I Learned.
 
 **Fecha:** 2026-12-18
