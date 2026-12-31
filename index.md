@@ -1,13 +1,13 @@
 # 📹 Resúmenes
 
 Resúmenes de los canales de IA y de aprendizaje monitorizados, y de podcasts.
-Última actualización: 2026-12-30 08:03
+Última actualización: 2026-12-31 08:04
 
 ---
 
 ## 🤖 Canales de IA
 
-- **[Javier Garzás](javier-garzas.md)** — 47 resúmenes (mod: 2026-12-24 08:02)
+- **[Javier Garzás](javier-garzas.md)** — 48 resúmenes (mod: 2026-12-31 08:04)
 - **[Matt Wolfe](matt-wolfe.md)** — 58 resúmenes (mod: 2026-12-22 08:02)
 - **[Matthew Berman](matthew-berman.md)** — 104 resúmenes (mod: 2026-12-30 08:03)
 

@@ -1,6 +1,53 @@
 # 📹 Resúmenes AI YouTubers  
 Canales: Javier Garzás, Matt Wolfe, Matthew Berman
 
+## [Javier Garzás] ¿Es la IA el FIN del consultor tradicional? El nuevo consultor es el FDE
+**Fecha:** 2026-12-30
+**URL:** https://www.youtube.com/watch?v=x0mJJp48r3k
+**Video ID:** x0mJJp48r3k
+
+### 📝 Resumen
+
+#### La demanda del nuevo perfil se dispara
+Garzás analiza la irrupción del **FDE (Forward Deployed Engineer)** a partir de su propia revisión de ofertas activas en LinkedIn en España. Las ofertas para este perfil han crecido más de un **1000% en un año**, con más de 30 vacantes contabilizadas en España, concentradas sobre todo en **Madrid y Barcelona**: fabricantes como OpenAI (oferta publicada el 3 de diciembre y con exigencia de hablar español), farmacéuticas y aseguradoras en Barcelona, y startups de IA. Los rangos salariales publicados van de los **35.000 € en perfiles junior** a **118.000 €**, con casos que alcanzan **200.000 €** en posiciones sénior como "Principal Europe" en Docker. El rol nació en Silicon Valley ligado a Palantir (empresa polémica por su peso en defensa e inteligencia) y fue adoptado después por OpenAI, Anthropic y el resto de grandes fabricantes.
+
+#### Qué es un FDE y por qué no es el consultor clásico
+El trabajo anterior del autor —años de consultoría en mode "bodyshopping"— facturaba **por horas**, no por resultados. El FDE, en cambio, entra en la casa del cliente (presencial o remoto) y **construye la solución allí mismo**: decide dónde tiene sentido aplicar inteligencia artificial, crea agentes, los implanta y se queda hasta que todo funciona, demostrando el éxito con **datos y métricas reales** en lugar de presentaciones, informes o actas. Garzás deja claro que es un consultor evolucionado con IA, y advierte que las consultoras tradicionales intentarán vender consultoría "de siempre" etiquetada como FDE.
+
+#### Cinco diferencias clave frente al consultor tradicional
+1. **Facturación por resultado**: se paga por cumplir la misión (arquitectura de IA y agentes funcionando en el cliente), no por horas facturadas. Los FDE los contratan tanto fabricantes (Anthropic, OpenAI) que llevan su producto a clientes, como consultoras que reconvierten su modelo y hasta aseguradoras que crean sus propios equipos de FDE junto a negocio. En 233 Academy la demanda semanal de proyectos de implantación in situ es muy elevada.
+2. **Autonomía y microequipos**: el consultor era un eslabón en una cadena (analista → desarrollo → testing → jefe de proyecto). El FDE trabaja solo o en microequipos multifuncionales, con las fronteras entre roles difuminadas: habla con el usuario, detecta el problema, diseña, y programa con IA.
+3. **Técnico y estratega a la vez**: se pide un híbrido mitad ingeniero mitad consultor estratégico. Cerca del **70% de las ofertas** exige explícitamente llevar el feedback del cliente al equipo de producto para convertirlo en funciones estándar del producto.
+4. **Éxito medido por adopción e impacto**, con frases como "buscamos alguien que dé un retorno medible a la implantación".
+5. **Responsabilidad end-to-end**: el FDE implanta y responde cuando algo falla; no hay traslado del problema a un helpdesk ni a otro rol.
+
+#### Por qué crece ahora: la pirámide rota y la refactorización del sector
+El antiguo negocio se basaba en **mucha gente junior apilada bajo pocos senior**. Ese mismo trabajo hoy exige una fracción de horas y de personas, y un directivo de una gran consultora española admite que ya no sabe dónde encajar la consultoría tradicional. El autor señala además un trasfondo incómodo: **las propias consultoras están autofinanciando su refactorización**. McKinsey, Bain y Capgemini invierten en reconvertir su modelo; la misma Capgemini que ejecuta un ERE invierte en la empresa de OpenAI dedicada a desplegar FDE, y Anthropic ha destinado **100 millones de dólares** a una academia para formar FDE. Su conclusión: no se acaba la consultoría, se acaba el intermediario que solo pasaba papeles o facturaba por horas.
+
+#### Lo que piden las ofertas, punto por punto
+- **Trato directo con el cliente**, de principio a fin, en más del **90%** de las ofertas (híbrido, oficina, remoto u on-site).
+- **Base de programación**: Python en más del **80%**, seguido de TypeScript y JavaScript. Las líneas de código las escribe la IA, sí, pero hay que entender qué hay detrás y cómo conectar soluciones con los sistemas del cliente: "ha muerto la programación clásica, pero no la programación".
+- **Arquitectura de IA**: agentes, APIs, MCPs, LLMs, conexión con bases de datos existentes, normalmente de la mano de un fabricante grande (Anthropic u OpenAI).
+- **Comunicación y visión de producto**: traducir lo técnico a directivos y alimentar los nuevos roadmaps.
+- **Mentalidad de fundador**: la más difícil de encontrar y la más diferencial, presente en más del **60%** de las ofertas; autonomía total, responsabilidad sobre resultados, nadie que diga paso a paso qué hacer.
+
+#### Validar con algo publicado, no con una idea
+Durante el vídeo el autor defiende que una idea que no está publicada no puede demostrar que sirve, y enlaza con el patrocinio de **Hostinger AI Builder**: a partir de la descripción del problema genera una web o aplicación funcional sin programar, con modo agéntico (conversando con la IA) y modo manual, alojamiento, dominio y correo incluidos, y posibilidad de añadir pagos con Hostinger ecommerce. Cierra explicando el origen militar del nombre —**Forward Deployed** significa unidad desplegada en primera línea de combate— y recomienda su libro *Irremplazable en la era de la IA* para profundizar, además de preguntar a la audiencia si el sector está preparado para un cambio tan abrupto.
+
+### 🔗 Referencias
+
+| Referencia | Tipo | Enlace |
+|---|---|---|
+| Palantir Technologies — origen del rol FDE | Empresa | https://www.palantir.com |
+| OpenAI (oferta FDE en Madrid, 3 dic) | Empresa | https://openai.com |
+| Anthropic (100 M$ a su academia de FDE) | Empresa | https://www.anthropic.com |
+| Docker (oferta "Principal Europe") | Empresa | https://www.docker.com |
+| Capgemini, McKinsey, Bain (inversión en el nuevo modelo) | Consultoras | |
+| 233 Academy — proyectos de implantación de arquitecturas de IA | Formación | |
+| Hostinger AI Builder (patrocinador, código JavierGarzás -10%) | Producto | https://www.hostinger.com |
+| Libro *Irremplazable en la era de la IA* (Javier Garzás) | Libro | |
+
+---
 ## [Matthew Berman] What Anthropic Hid Inside Claude Desktop
 **Fecha:** 2026-12-29
 **URL:** https://www.youtube.com/watch?v=X0w_iz7OM_o
