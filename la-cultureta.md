@@ -2,6 +2,34 @@
 Programa de Rubén Amón, Rosa Belmonte, Guillermo Altares, Sergio del Molino e Isabel Vázquez.
 Una entrada por programa, la más reciente arriba: qué recomiendan, quién y en qué minuto.
 
+## [La Cultureta] La cultureta 02/01/2027
+**Fecha:** 2027-01-02
+**Programa:** Gran Reserva · 84 min
+**URL:** https://www.ondacero.es/podcast/programas/la-cultureta/cultureta-02012027_202701026b385ca1f004014950e1bb05.html
+**GUID:** 6b385ca1f004014950e1bb05
+
+### 📚 Recomendaciones
+
+- **Otro** — documental *Nasa* (título dudoso), de Yuval Abraham y Rachel Szor, con investigación de *The Guardian*. Lo recomienda **Isabel Vázquez** [04:56]. Por qué: a partir de entrevistas con agentes del servicio secreto israelí retrata cómo se planifican los ataques en Gaza —el término que da nombre a las víctimas colaterales—, con la IA como forma de delegar la responsabilidad; "todo el mundo debería verla". Los directores son la parte israelí del equipo de *No Other Land* (Óscar al mejor documental).
+- **Exposición** — las mujeres prerrafaelitas, en la Fundación MAPFRE (Paseo de Recoletos, Madrid). Lo recomienda la mesa [11:06]. Por qué: reúne a más de 40 creadoras —Elizabeth Siddal, Evelyn de Morgan, Julia Margaret Cameron, May Morris— y rescata a las artistas que el propio prerrafaelismo había tapado con su iconografía femenina; conviene reservar hora porque hay colas. La sala dedicada a Art & Craft y a May Morris es la favorita de la mesa.
+- **Cine** — *Wild Horse Nine*, de Martin McDonagh, con John Malkovich, Sam Rockwell, Parker Posey y Steve Buscemi. Lo recomienda **Isabel Vázquez** [42:15]. Por qué: "una de las películas del año", divertidísima, ambientada en la isla de Pascua en vísperas del golpe contra Allende; McDonagh no tiene miedo a los diálogos abundantes, Malkovich está inmenso y hay ecos de *En la línea de fuego*. La mesa coincide en que apunta a un autor enorme.
+- **Exposición** — nueva sala de Cristina de Suecia en el Museo del Prado. Lo recomienda la mesa [64:04]. Por qué: sala nueva pintada de negro, en la que están las esculturas que había comprado en Roma; sirvió para hablar de Descartes, de Bernini y de Greta Garbo.
+- **Libro** — *El hombre de la bata roja*, de Julian Barnes, a partir del cuadro de John Singer Sargent. Lo recomienda la mesa [65:33]. Por qué: lo encontraron en la librería de arte del Prado y el programa lo propone como lectura pendiente.
+- **Música** — *Jolene*, de Dolly Parton, y la versión ralentizada (single a 33 rpm en vez de 45, un 27 % más lenta) que la convierte en una balada pantanosa. Lo recomienda la sección musical del programa [82:10]. Por qué: el recordatorio de que detrás del personaje de rubia explosiva había una compositora enorme —también de *I Will Always Love You*—, con la anécdota del truco de internet que asegura que la canción ralentizada es casi mejor.
+
+### 🗒️ De qué se habló
+
+- Apertura con el premio de ensayo que se falló ese viernes y que ganó **Rubén Amón** (título que el ASR transcribe como "Morante, punta y aparte", dudoso); repaso a sus predecesores (Trapiello, Muñoz Molina, Ian Gibson) y a la polémica sobre el mérito del género.
+- El documental sobre el ejército israelí y Gaza: cómo se meten en los móviles de los gazatíes para calcular la probabilidad de ser blanco, el caso del panadero al que llamaba toda Gaza, el testimonio del agente que se pregunta qué significa ser perpetrador y la única vez que se pronuncia la palabra genocidio; la valentía de quienes hablan, que pueden ser considerados traidores.
+- Larga conversación sobre el prerrafaelismo femenino: Siddal, Ofelia y la bañera de Millais, Rossetti y la exhumación del cuaderno de poemas, la figura de John Ruskin (crítico, mecenas y propagandista que animaba a las mujeres a pintar), el neogótico, Ruskin quemando sus *Caprichos* de Goya, Art & Craft y la empresa Morris & Cía, y el rastro prerrafaelita en la estética de Tolkien y en *Ana de las tejas verdes*.
+- *Wild Horse Nine* y su conversación sobre la forma de hacer cine hoy: si la película debe pensarse para el móvil o para la sala, el derecho a la frivolidad ante un hecho histórico espantoso, la comparación con el *Ser o no ser* de Lubitsch y las canciones de la banda sonora (Violeta Parra, Judy Collins, Hank Williams, Harry Belafonte).
+- Programa grabado con público: en el Museo del Prado (sala de las Musas, junto a las esculturas de Cristina de Suecia, con las estadísticas de visitantes y la librería de arte) y en el Palacio de Linares, sede de la Casa de América, con la leyenda de la fantasma Raimunda como excusa.
+- Monólogo sobre escritores fantasma e inteligencia artificial: Dumas y Auguste Maquet, *Claudine* y Colette, *Cyrano de Bergerac*; el detector Pangram y su veredicto sobre el caso de la novela premiada (nombre del premio y del autor, dudoso); el artículo de Karina Sainz Borgo en ABC y las preguntas sobre autoría, responsabilidad y agravio.
+- Cierre en memoria de Dolly Parton: sus canciones, su control de la propia imagen, la Imagination Library y el millón de dólares para la vacuna de Moderna.
+
+> ✅ Nota de fiabilidad: transcripción ASR con **Groq** (`whisper-large-v3-turbo`), buena calidad en nombres y títulos. Aun así, lo marcado como *dudoso* conviene verificarlo en el audio.
+
+
 ## [La Cultureta] La cultureta 26/12/2026
 **Fecha:** 2026-12-26
 **Programa:** Gran Reserva · 89 min
@@ -28,7 +56,6 @@ Una entrada por programa, la más reciente arriba: qué recomiendan, quién y en
 - Sección sobre *Las Meninas*: el periodista Scott Rayburn (New York Times) pasa tres horas ante el cuadro siguiendo el ejercicio de la profesora de Harvard Jennifer Roberts; frente a la crisis de la atención, dos estudios neozelandeses cifran en 21 segundos el tiempo medio ante una obra. Y píldora sobre Robin Dunbar: el lenguaje humano habría nacido del cotilleo como forma de cohesión social, hoy el 85 % de las conversaciones informales son sobre asuntos sociales.
 
 > ✅ Nota de fiabilidad: transcripción ASR con **Groq** (`whisper-large-v3-turbo`), buena calidad en nombres y títulos. Aun así, lo marcado como *dudoso* conviene verificarlo en el audio.
-
 
 ## [La Cultureta] La cultureta 19/12/2026
 **Fecha:** 2026-12-19
