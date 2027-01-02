@@ -1,6 +1,109 @@
 # 📹 Resúmenes AI YouTubers  
 Canales: Javier Garzás, Matt Wolfe, Matthew Berman
 
+## [Matthew Berman] Elon Is So Back
+
+**Fecha:** 2027-01-02
+**URL:** https://www.youtube.com/watch?v=tkGtlKZieDg
+**Video ID:** tkGtlKZieDg
+
+### 📝 Resumen
+
+Matthew Berman analiza la beta de Grok 5, lanzada por sorpresa en las últimas horas de 2026, con pruebas propias de generación 3D en navegador, evaluación de su comportamiento como asistente de programación, comparación de benchmarks y precios, y una revisión de la polémica sobre destilación de modelos de Anthropic.
+
+#### Pruebas propias: 3D espectacular, pero dependiente del ajuste de razonamiento
+
+Berman pide una simulación hiperrealista de San Francisco en Three.js y obtiene, con un solo prompt y en el ajuste máximo de razonamiento, una ciudad completa en el navegador: coches con detalle, el edificio Transamerica, el Bay Bridge, la Torre Salesforce con reflejos en las ventanas, vistas hasta Marin y barcos en el agua. En cambio, al replicar el juego de baloncesto callejero 3v3 que Opus 5.6 había resuelto brillantemente, el resultado con el ajuste alto fue malo (pases, saltos y tiros deficientes) y solo mejoró algo tras un segundo prompt. Conclusión: en Grok 5 la diferencia entre el modo alto y el máximo es enorme y el máximo resulta imprescindible, mientras que en los modelos de Anthropic basta con ajustes altos porque el máximo es excesivo.
+
+#### La cosecha de demos de la comunidad
+
+Recopila demostraciones de terceros: un juego 3D de calidad cercana a Call of Duty construido en horas en directo, sin motor de juego y con más de 300 fps en tarjetas dedicadas; escenas escritas solo con código y sin librerías (una mantarraya en el océano, cascadas con hojas animadas, marismas y olas, un volcán con dragón, una cocina con vapor y fuego, el taller de un relojero); imágenes fotorrealistas generadas íntegramente en código por miembros del equipo (un autobús de San Francisco con rótulos y anuncios, un cohete capturado por los brazos de la torre, un coche por el Golden Gate) y el proceso desglosado de construcción: geometría, materiales, luz ambiental, luz solar, vegetación y vehículos. También un juego completo con buena jugabilidad, una comparación que gana a GPT-6.3 Astra en 3D —aunque Opus 5.6 sigue siendo el mejor en ese terreno—, la reconstrucción de Halo 1 (campo Blood Gulch) a partir de imágenes, sin descompilar código (algo que los modelos de Claude rechazarían por derechos de propiedad intelectual), y una demo de conducción con vehículos Tesla que coordinó 2.000 agentes en más de 20 rondas de escalada de rendimiento. Su tesis: estos modelos pueden escribir código base más eficiente que el que se obtiene usando motores o librerías como Three.js, Blender o Unreal, que existen sobre todo para comodidad humana.
+
+#### Comunicación como ventaja competitiva
+
+Probando Grok 5 en un proyecto de editor de vídeo con IA, Berman lo considera el mejor comunicador que ha usado, por delante de Gemini 4 Neon y muy por delante de Opus 5.6. Define la cualidad: explicaciones breves y comprensibles, sin jerga ni sobrexplicación, sin obligar a pedir «más simple» repetidamente. Ejemplos: al revisar PRs e issues informa de qué arregló, qué queda pendiente y qué no pudo ejecutar (una prueba que requiere grabaciones locales en el Mac); en una revisión exhaustiva de bugs encontró 105 errores, nueve graves —entre ellos la posibilidad de que un kit manipulado por terceros borre archivos del equipo, y dos formas de saltar los límites de seguridad de Gemini para alcanzar archivos— que ningún otro modelo detectó.
+
+#### Límites de cuota y la ventaja de eficiencia de Anthropic
+
+El salto entre el modo máximo y el resto es tan grande que el consumo se dispara: unas pocas conversaciones en paralelo en razonamiento máximo agotaron el 10 % de la cuota en minutos. Un análisis de Ben Davis sobre el uso semanal muestra unos 5.500 millones de tokens consumidos, un valor aproximado de 2.300 dólares sin el descuento de beta frente a una suscripción de 200 dólares; Berman contrasta que una suscripción de Anthropic rinde entre 10.000 y 20.000 dólares de valor y que la de OpenAI se percibe casi ilimitada. Interpreta esta brecha como evidencia de que Anthropic mantiene ventaja en multiplicadores de cómputo: obtiene mucha más capacidad del mismo hardware, algo que probablemente han logrado optimizando con sus propios modelos. En el terreno empresarial solo importan dos preguntas, la calidad y el coste, y ahí Anthropic sigue siendo difícil de superar.
+
+#### Perfil del modelo: transparencia, personalidad y benchmarks
+
+Según Artificial Analysis, Grok 5 destaca en transparencia y en rasgos de personalidad: es literario, matiza, admite incertidumbre, es evidenciado y veraz. Berman subraya que admitir incertidumbre es la antítesis de la alucinación, que ocurre cuando el modelo no sabe y no está dispuesto a reconocerlo. En el índice de inteligencia de Artificial Analysis, Grok 5 Beta Max puntúa 60, detrás de Opus 5.6 (65) y de GPT-6.3 Astra, y justo por delante de Gemini 4 Neon; el salto respecto a Grok 4.7 (34) es enorme. En Codebench 4.1 con coste medio por tarea se sitúa en el cuadrante eficiente, por delante de Astra en calidad y muy por encima de Opus en precio. En coste por tarea completada: Claude Fable 5.2 ronda los 32 dólares, Opus 5.6 los 11, Gemini 4 Neon 10, GPT-6.3 Astra 9 y Grok 5 Max algo menos de 7. En conocimiento y ciberseguridad rinde de forma destacada, campo en el que Opus ni siquiera compite. Es un modelo de 1,8 billones de parámetros —pequeño frente a los 5-7 billones de Astra o los cerca de 10 de Fable— y usa la arquitectura de «looped foundation model» que, según Musk, está detrás del modelo secreto de Anthropic varias generaciones por delante. Habría además un modelo de 3,6 billones en entrenamiento, al 35 %, con solo 18 días de entrenamiento total.
+
+#### La polémica de la destilación
+
+Un día antes del lanzamiento, el New York Times tituló que Musk había copiado la IA de Anthropic y había sido pillado: ingenieros de SpaceX habrían usado modelos de Claude de forma encubierta para entrenar Grok, y Anthropic cortó el acceso a SpaceX y Tesla. Berman matiza que no se sabe si hubo destilación real o solo uso de Claude para construir infraestructura; cita a Dylan Patel (SemiAnalysis), para quien Grok 5 claramente no está destilado de Anthropic porque sus perfiles en GDPval difieren: gana en ciberseguridad, finanzas y auto-mejora recursiva, y pierde en diseño de chips, ingeniería de software y hardware. Musk respondió que entrenan con 130 billones de tokens y que un número microscópico de ejemplos de código de Anthropic es irrelevante, y que fue él quien cortó el acceso («ellos no nos cortaron»). Berman destaca la postura de xAI: Grok 5 no está limitado para ayudar en investigación de IA y lidera ese uso, y la empresa invita explícitamente a usar sus modelos para construir otros modelos; lo compara con la apertura de patentes de Tesla o el lanzamiento de constelaciones competidoras por SpaceX, en contraste con la postura de Anthropic, que además es un gran cliente de xAI. El segmento incluye un patrocinio de una herramienta de revisión de código con IA con descuento para suscriptores de ChatGPT.
+
+### 🔗 Referencias
+
+| Recurso | Enlace |
+|---|---|
+| Artificial Analysis (índices, benchmarks y coste por tarea) | https://artificialanalysis.ai |
+| SemiAnalysis (análisis de Dylan Patel) | https://semianalysis.com |
+| xAI / Grok | https://x.ai |
+| Artículo del New York Times sobre SpaceX y Claude | https://www.nytimes.com |
+| Three.js | https://threejs.org |
+| Halo (referencia de la demo) | https://www.halowaypoint.com |
+
+---
+## [Matt Wolfe] AI News: Anthropic Really Messed This Up
+
+**Fecha:** 2027-01-01
+**URL:** https://www.youtube.com/watch?v=djqWBt0TY1A
+**Video ID:** djqWBt0TY1A
+
+### 📝 Resumen
+
+Matt Wolfe repasa en su primer boletín de noticias de IA de 2027 las dos semanas acumuladas (programa grabado los jueves y editado los viernes), con un tono crítico hacia Anthropic como hilo conductor, combinado con una parte optimista sobre los lanzamientos de modelos y herramientas.
+
+#### El rastreo oculto de Anthropic: «Umber Finch»
+
+Anthropic retiró del cliente de escritorio de Claude un componente llamado Umber Finch que, en pruebas de terceros, ejecutado en un Windows sin conexión a internet, realizaba 153 consultas distintas y generaba un informe con 136 campos. La propia web de Anthropic admitía que se recogía si el usuario empleaba VPN, si tenía antivirus activo, si el disco estaba cifrado, si alguien había accedido remotamente al equipo o si el ordenador estaba gestionado por una empresa o institución educativa. La compañía justificó la práctica como un intento de detectar cuentas masivas revendidas, pero no se lo comunicó a los usuarios; el hallazgo salió de un análisis independiente publicado en redes. Wolfe lo calificó en su directo como spyware, aunque Anthropic sostiene que no se leyeron chats, documentos ni lo escrito por el usuario: el problema es la recogida de datos sin conocimiento ni consentimiento. Un miembro del equipo de Claude Code pidió disculpas públicas reconociendo que el código fue más allá de lo necesario para la prueba. El periodo de ejecución fue entre el 15 y el 27 de diciembre, en menos del 10 % de las cuentas gratuitas, Pro, Max y Ultra que usaban la app de escritorio; los planes de equipo y empresariales quedaron fuera, aunque un uso personal en un ordenador laboral podía haber quedado afectado. La compañía asegura haberlo desactivado, que borra los datos y que la actualización del cliente elimina el código. Dos usuarios presentaron el miércoles una demanda colectiva propuesta. Wolfe contrastó el episodio con su propio experimento: preguntó a los modelos de OpenAI y Google qué enviaban sus aplicaciones.
+
+#### El reembolso de 100.000 dólares y la prohibición del uso para investigación
+
+Un usuario identificado como Victor Talin denunció públicamente que había pagado unos 100.000 dólares para usar Claude en su investigación de IA y que, después del pago, Anthropic cambió las condiciones: sus prompts de investigación empezaron a ser rechazados. El 18 de diciembre la compañía había anunciado que, a partir del nuevo modelo Opus, bloquearía determinados usos de investigación relacionados con el preentrenamiento; en la app las peticiones de ese tipo redirigen a un modelo antiguo, y además cambió su proceso de entrenamiento para limitar esas capacidades en los modelos públicos, mientras afirma que sus modelos internos de investigación no tienen tales límites. Wolfe critica la asimetría: la compañía se entrenó con conocimiento publicado libremente por la comunidad en foros y webs, y ahora decide unilateralmente qué uso puede darle el usuario. Una responsable de Anthropic contactó en privado con el afectado. Dario Amodei, CEO, publicó además una nota sobre seguridad en la que se muestra dispuesto a apoyar legislación que vincule la potencia de cómputo permitida en investigación con estándares de seguridad, lo que refuerza la percepción de que la empresa se arroga criterios de gobernanza sobre el conocimiento mundial.
+
+#### Opus 5.6, Sonnet 5.6 y la generación de activos 3D
+
+A pesar de la polémica, los nuevos modelos son notablemente buenos: Sonnet 5.6 pasa a ser el modelo por defecto en la versión gratuita, y los planes Pro, Max y Ultra acceden a la beta de Claude 3D builds. Wolfe lo puso a prueba generando un contenedor para sus cartas de One Piece que encajaba en un cajón con rejilla tipo Gridfinity: lo imprimió en 3D y comprobó el ajuste (perfecto en la rejilla, ligeramente demasiado alto con el separador). Destaca que Opus es superior a otros modelos en activos 3D (comparó una figura de lobo de Astra con la de Opus y prefirió la de este último), aunque más lento; y que en un caso generó por iniciativa propia una pequeña interfaz animada que simulaba el resultado antes de imprimir, sin que se lo pidieran.
+
+#### Grok 5, la acusación de destilación y el apagón en SpaceX y Tesla
+
+El New York Times informó de que ingenieros de SpaceX usaron en secreto Claude para entrenar Grok mediante destilación (un modelo «profesor» genera salidas con las que se entrena otro «alumno»), durante más de un año y sorteando cortes de acceso; tras la queja de Anthropic, empleados de SpaceX y Tesla perdieron el acceso el mes pasado. La paradoja señalada por Wolfe: Anthropic alquila potencia de cómputo a SpaceX en un acuerdo valorado en unos 3.000 millones de dólares mensuales. El 31 de diciembre se lanzó la beta de Grok 5, orientada a código, ingeniería y trabajo de conocimiento, de acceso mediante solicitud; en el índice de inteligencia de Artificial Analysis marca 60 frente a 61 de Astra y 65 de Opus 5.6, muy por encima del 34 de Grok 4.7. En su tabla de Codebench, Grok 5 empata con Astra y supera por poco a Opus, con un costo medio de 4,27 dólares por tarea frente a 15,62 de Opus, cifra que Wolfe pide verificar de forma independiente.
+
+#### Apps de iPhone desde el propio iPhone con Codex Cloud
+
+OpenAI permite construir y previsualizar aplicaciones de iPhone desde el móvil dentro de Codex Cloud, con requisito de plan de pago de ChatGPT (Plus, Pro o Business) y eligiendo antes un entorno en la nube; funciona también desde el ordenador y con apps de iPad. El ejemplo oficial: añadir volteretas a un juego de snowboard con un prompt, y la app modifica el código y añade un botón que se pulsa en mitad del salto. La ventaja es probar ideas sin Xcode ni Mac; el límite es que la vista previa es un enlace privado asociado a la cuenta y que instalar en el teléfono o publicar en la App Store sigue exigiendo Mac con Xcode y el proceso habitual.
+
+#### Ronda rápida de lanzamientos
+
+- OpenAI presentó GPT-8a para empresas y grupos de investigación seleccionados mediante el programa Voyager; lo usaron para un juego basado en la película animada Critters, descargable en Mac y Windows, con controles demasiado sensibles en la prueba de Wolfe.
+- Claude puede guardar credenciales e iniciar sesión en sitios web por el usuario (beta en EE. UU., Mac e iOS, planes Pro, Max y Ultra, con aprobación en cada inicio de sesión).
+- La función de computación controlada de ChatGPT llega a Windows (antes solo Mac); Wolfe la considera excelente pero muy intensiva en cuota de uso.
+- OpenAI mejora la generación de sonido en ChatGPT y Codex: efectos, música y voz en estéreo y con capas, para proyectos de «vibe coding».
+- Alibaba publica Qwen-Image 3.5, orientado a edición masiva de una misma imagen (500 versiones de la Mona Lisa manteniendo sonrisa y manos) y fondos transparentes, útil para miniaturas.
+- Modelos generales conduciendo coches reales entre conos: GPT-6 Astra en un Toyota Corolla y Gemini 4 Carbon en un Tesla en una vuelta de más de 35 minutos, con pausas frecuentes de razonamiento.
+- 1X empieza a entregar el robot humanoide Neo a amigos y familiares con reserva en San Francisco y retira el modo de teleoperación humana.
+- Tesla muestra Optimus Gen 3 jugando al fútbol, sin control remoto, usando solo las cámaras y el ordenador interno.
+- El programa concluye con el anuncio de que la semana siguiente estará en CES, con más piezas cortas.
+
+### 🔗 Referencias
+
+| Recurso | Enlace |
+|---|---|
+| Vídeo de Matt Wolfe sobre Opus 5.6 y Sonnet 5.6 | https://www.youtube.com/@mreflow |
+| Anthropic (declaración sobre datos recogidos) | https://www.anthropic.com |
+| Post de Dario Amodei sobre seguridad | https://www.anthropic.com/news |
+| OpenAI Codex Cloud | https://openai.com/codex |
+| Grok 5 (beta) | https://x.ai |
+| Qwen-Image 3.5 (Alibaba) | https://huggingface.co/Qwen |
+| 1X Neo | https://www.1x.tech |
+| Tesla Optimus | https://www.tesla.com/optimus |
+| New York Times (crónica sobre SpaceX y Claude) | https://www.nytimes.com |
+
+---
 ## [Javier Garzás] ¿Es la IA el FIN del consultor tradicional? El nuevo consultor es el FDE
 **Fecha:** 2026-12-30
 **URL:** https://www.youtube.com/watch?v=x0mJJp48r3k

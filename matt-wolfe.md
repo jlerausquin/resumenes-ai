@@ -1,5 +1,62 @@
 # 📹 Resúmenes — Matt Wolfe
 
+## [Matt Wolfe] AI News: Anthropic Really Messed This Up
+
+**Fecha:** 2027-01-01
+**URL:** https://www.youtube.com/watch?v=djqWBt0TY1A
+**Video ID:** djqWBt0TY1A
+
+### 📝 Resumen
+
+Matt Wolfe repasa en su primer boletín de noticias de IA de 2027 las dos semanas acumuladas (programa grabado los jueves y editado los viernes), con un tono crítico hacia Anthropic como hilo conductor, combinado con una parte optimista sobre los lanzamientos de modelos y herramientas.
+
+#### El rastreo oculto de Anthropic: «Umber Finch»
+
+Anthropic retiró del cliente de escritorio de Claude un componente llamado Umber Finch que, en pruebas de terceros, ejecutado en un Windows sin conexión a internet, realizaba 153 consultas distintas y generaba un informe con 136 campos. La propia web de Anthropic admitía que se recogía si el usuario empleaba VPN, si tenía antivirus activo, si el disco estaba cifrado, si alguien había accedido remotamente al equipo o si el ordenador estaba gestionado por una empresa o institución educativa. La compañía justificó la práctica como un intento de detectar cuentas masivas revendidas, pero no se lo comunicó a los usuarios; el hallazgo salió de un análisis independiente publicado en redes. Wolfe lo calificó en su directo como spyware, aunque Anthropic sostiene que no se leyeron chats, documentos ni lo escrito por el usuario: el problema es la recogida de datos sin conocimiento ni consentimiento. Un miembro del equipo de Claude Code pidió disculpas públicas reconociendo que el código fue más allá de lo necesario para la prueba. El periodo de ejecución fue entre el 15 y el 27 de diciembre, en menos del 10 % de las cuentas gratuitas, Pro, Max y Ultra que usaban la app de escritorio; los planes de equipo y empresariales quedaron fuera, aunque un uso personal en un ordenador laboral podía haber quedado afectado. La compañía asegura haberlo desactivado, que borra los datos y que la actualización del cliente elimina el código. Dos usuarios presentaron el miércoles una demanda colectiva propuesta. Wolfe contrastó el episodio con su propio experimento: preguntó a los modelos de OpenAI y Google qué enviaban sus aplicaciones.
+
+#### El reembolso de 100.000 dólares y la prohibición del uso para investigación
+
+Un usuario identificado como Victor Talin denunció públicamente que había pagado unos 100.000 dólares para usar Claude en su investigación de IA y que, después del pago, Anthropic cambió las condiciones: sus prompts de investigación empezaron a ser rechazados. El 18 de diciembre la compañía había anunciado que, a partir del nuevo modelo Opus, bloquearía determinados usos de investigación relacionados con el preentrenamiento; en la app las peticiones de ese tipo redirigen a un modelo antiguo, y además cambió su proceso de entrenamiento para limitar esas capacidades en los modelos públicos, mientras afirma que sus modelos internos de investigación no tienen tales límites. Wolfe critica la asimetría: la compañía se entrenó con conocimiento publicado libremente por la comunidad en foros y webs, y ahora decide unilateralmente qué uso puede darle el usuario. Una responsable de Anthropic contactó en privado con el afectado. Dario Amodei, CEO, publicó además una nota sobre seguridad en la que se muestra dispuesto a apoyar legislación que vincule la potencia de cómputo permitida en investigación con estándares de seguridad, lo que refuerza la percepción de que la empresa se arroga criterios de gobernanza sobre el conocimiento mundial.
+
+#### Opus 5.6, Sonnet 5.6 y la generación de activos 3D
+
+A pesar de la polémica, los nuevos modelos son notablemente buenos: Sonnet 5.6 pasa a ser el modelo por defecto en la versión gratuita, y los planes Pro, Max y Ultra acceden a la beta de Claude 3D builds. Wolfe lo puso a prueba generando un contenedor para sus cartas de One Piece que encajaba en un cajón con rejilla tipo Gridfinity: lo imprimió en 3D y comprobó el ajuste (perfecto en la rejilla, ligeramente demasiado alto con el separador). Destaca que Opus es superior a otros modelos en activos 3D (comparó una figura de lobo de Astra con la de Opus y prefirió la de este último), aunque más lento; y que en un caso generó por iniciativa propia una pequeña interfaz animada que simulaba el resultado antes de imprimir, sin que se lo pidieran.
+
+#### Grok 5, la acusación de destilación y el apagón en SpaceX y Tesla
+
+El New York Times informó de que ingenieros de SpaceX usaron en secreto Claude para entrenar Grok mediante destilación (un modelo «profesor» genera salidas con las que se entrena otro «alumno»), durante más de un año y sorteando cortes de acceso; tras la queja de Anthropic, empleados de SpaceX y Tesla perdieron el acceso el mes pasado. La paradoja señalada por Wolfe: Anthropic alquila potencia de cómputo a SpaceX en un acuerdo valorado en unos 3.000 millones de dólares mensuales. El 31 de diciembre se lanzó la beta de Grok 5, orientada a código, ingeniería y trabajo de conocimiento, de acceso mediante solicitud; en el índice de inteligencia de Artificial Analysis marca 60 frente a 61 de Astra y 65 de Opus 5.6, muy por encima del 34 de Grok 4.7. En su tabla de Codebench, Grok 5 empata con Astra y supera por poco a Opus, con un costo medio de 4,27 dólares por tarea frente a 15,62 de Opus, cifra que Wolfe pide verificar de forma independiente.
+
+#### Apps de iPhone desde el propio iPhone con Codex Cloud
+
+OpenAI permite construir y previsualizar aplicaciones de iPhone desde el móvil dentro de Codex Cloud, con requisito de plan de pago de ChatGPT (Plus, Pro o Business) y eligiendo antes un entorno en la nube; funciona también desde el ordenador y con apps de iPad. El ejemplo oficial: añadir volteretas a un juego de snowboard con un prompt, y la app modifica el código y añade un botón que se pulsa en mitad del salto. La ventaja es probar ideas sin Xcode ni Mac; el límite es que la vista previa es un enlace privado asociado a la cuenta y que instalar en el teléfono o publicar en la App Store sigue exigiendo Mac con Xcode y el proceso habitual.
+
+#### Ronda rápida de lanzamientos
+
+- OpenAI presentó GPT-8a para empresas y grupos de investigación seleccionados mediante el programa Voyager; lo usaron para un juego basado en la película animada Critters, descargable en Mac y Windows, con controles demasiado sensibles en la prueba de Wolfe.
+- Claude puede guardar credenciales e iniciar sesión en sitios web por el usuario (beta en EE. UU., Mac e iOS, planes Pro, Max y Ultra, con aprobación en cada inicio de sesión).
+- La función de computación controlada de ChatGPT llega a Windows (antes solo Mac); Wolfe la considera excelente pero muy intensiva en cuota de uso.
+- OpenAI mejora la generación de sonido en ChatGPT y Codex: efectos, música y voz en estéreo y con capas, para proyectos de «vibe coding».
+- Alibaba publica Qwen-Image 3.5, orientado a edición masiva de una misma imagen (500 versiones de la Mona Lisa manteniendo sonrisa y manos) y fondos transparentes, útil para miniaturas.
+- Modelos generales conduciendo coches reales entre conos: GPT-6 Astra en un Toyota Corolla y Gemini 4 Carbon en un Tesla en una vuelta de más de 35 minutos, con pausas frecuentes de razonamiento.
+- 1X empieza a entregar el robot humanoide Neo a amigos y familiares con reserva en San Francisco y retira el modo de teleoperación humana.
+- Tesla muestra Optimus Gen 3 jugando al fútbol, sin control remoto, usando solo las cámaras y el ordenador interno.
+- El programa concluye con el anuncio de que la semana siguiente estará en CES, con más piezas cortas.
+
+### 🔗 Referencias
+
+| Recurso | Enlace |
+|---|---|
+| Vídeo de Matt Wolfe sobre Opus 5.6 y Sonnet 5.6 | https://www.youtube.com/@mreflow |
+| Anthropic (declaración sobre datos recogidos) | https://www.anthropic.com |
+| Post de Dario Amodei sobre seguridad | https://www.anthropic.com/news |
+| OpenAI Codex Cloud | https://openai.com/codex |
+| Grok 5 (beta) | https://x.ai |
+| Qwen-Image 3.5 (Alibaba) | https://huggingface.co/Qwen |
+| 1X Neo | https://www.1x.tech |
+| Tesla Optimus | https://www.tesla.com/optimus |
+| New York Times (crónica sobre SpaceX y Claude) | https://www.nytimes.com |
+
+---
 ## [Matt Wolfe] I Asked Claude Opus 5.6 to Impress Me...
 **Fecha:** 2026-12-22
 **URL:** https://www.youtube.com/watch?v=JZEhiOPv0Fs

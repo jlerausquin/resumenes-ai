@@ -1,5 +1,51 @@
 # 📹 Resúmenes — Matthew Berman
 
+## [Matthew Berman] Elon Is So Back
+
+**Fecha:** 2027-01-02
+**URL:** https://www.youtube.com/watch?v=tkGtlKZieDg
+**Video ID:** tkGtlKZieDg
+
+### 📝 Resumen
+
+Matthew Berman analiza la beta de Grok 5, lanzada por sorpresa en las últimas horas de 2026, con pruebas propias de generación 3D en navegador, evaluación de su comportamiento como asistente de programación, comparación de benchmarks y precios, y una revisión de la polémica sobre destilación de modelos de Anthropic.
+
+#### Pruebas propias: 3D espectacular, pero dependiente del ajuste de razonamiento
+
+Berman pide una simulación hiperrealista de San Francisco en Three.js y obtiene, con un solo prompt y en el ajuste máximo de razonamiento, una ciudad completa en el navegador: coches con detalle, el edificio Transamerica, el Bay Bridge, la Torre Salesforce con reflejos en las ventanas, vistas hasta Marin y barcos en el agua. En cambio, al replicar el juego de baloncesto callejero 3v3 que Opus 5.6 había resuelto brillantemente, el resultado con el ajuste alto fue malo (pases, saltos y tiros deficientes) y solo mejoró algo tras un segundo prompt. Conclusión: en Grok 5 la diferencia entre el modo alto y el máximo es enorme y el máximo resulta imprescindible, mientras que en los modelos de Anthropic basta con ajustes altos porque el máximo es excesivo.
+
+#### La cosecha de demos de la comunidad
+
+Recopila demostraciones de terceros: un juego 3D de calidad cercana a Call of Duty construido en horas en directo, sin motor de juego y con más de 300 fps en tarjetas dedicadas; escenas escritas solo con código y sin librerías (una mantarraya en el océano, cascadas con hojas animadas, marismas y olas, un volcán con dragón, una cocina con vapor y fuego, el taller de un relojero); imágenes fotorrealistas generadas íntegramente en código por miembros del equipo (un autobús de San Francisco con rótulos y anuncios, un cohete capturado por los brazos de la torre, un coche por el Golden Gate) y el proceso desglosado de construcción: geometría, materiales, luz ambiental, luz solar, vegetación y vehículos. También un juego completo con buena jugabilidad, una comparación que gana a GPT-6.3 Astra en 3D —aunque Opus 5.6 sigue siendo el mejor en ese terreno—, la reconstrucción de Halo 1 (campo Blood Gulch) a partir de imágenes, sin descompilar código (algo que los modelos de Claude rechazarían por derechos de propiedad intelectual), y una demo de conducción con vehículos Tesla que coordinó 2.000 agentes en más de 20 rondas de escalada de rendimiento. Su tesis: estos modelos pueden escribir código base más eficiente que el que se obtiene usando motores o librerías como Three.js, Blender o Unreal, que existen sobre todo para comodidad humana.
+
+#### Comunicación como ventaja competitiva
+
+Probando Grok 5 en un proyecto de editor de vídeo con IA, Berman lo considera el mejor comunicador que ha usado, por delante de Gemini 4 Neon y muy por delante de Opus 5.6. Define la cualidad: explicaciones breves y comprensibles, sin jerga ni sobrexplicación, sin obligar a pedir «más simple» repetidamente. Ejemplos: al revisar PRs e issues informa de qué arregló, qué queda pendiente y qué no pudo ejecutar (una prueba que requiere grabaciones locales en el Mac); en una revisión exhaustiva de bugs encontró 105 errores, nueve graves —entre ellos la posibilidad de que un kit manipulado por terceros borre archivos del equipo, y dos formas de saltar los límites de seguridad de Gemini para alcanzar archivos— que ningún otro modelo detectó.
+
+#### Límites de cuota y la ventaja de eficiencia de Anthropic
+
+El salto entre el modo máximo y el resto es tan grande que el consumo se dispara: unas pocas conversaciones en paralelo en razonamiento máximo agotaron el 10 % de la cuota en minutos. Un análisis de Ben Davis sobre el uso semanal muestra unos 5.500 millones de tokens consumidos, un valor aproximado de 2.300 dólares sin el descuento de beta frente a una suscripción de 200 dólares; Berman contrasta que una suscripción de Anthropic rinde entre 10.000 y 20.000 dólares de valor y que la de OpenAI se percibe casi ilimitada. Interpreta esta brecha como evidencia de que Anthropic mantiene ventaja en multiplicadores de cómputo: obtiene mucha más capacidad del mismo hardware, algo que probablemente han logrado optimizando con sus propios modelos. En el terreno empresarial solo importan dos preguntas, la calidad y el coste, y ahí Anthropic sigue siendo difícil de superar.
+
+#### Perfil del modelo: transparencia, personalidad y benchmarks
+
+Según Artificial Analysis, Grok 5 destaca en transparencia y en rasgos de personalidad: es literario, matiza, admite incertidumbre, es evidenciado y veraz. Berman subraya que admitir incertidumbre es la antítesis de la alucinación, que ocurre cuando el modelo no sabe y no está dispuesto a reconocerlo. En el índice de inteligencia de Artificial Analysis, Grok 5 Beta Max puntúa 60, detrás de Opus 5.6 (65) y de GPT-6.3 Astra, y justo por delante de Gemini 4 Neon; el salto respecto a Grok 4.7 (34) es enorme. En Codebench 4.1 con coste medio por tarea se sitúa en el cuadrante eficiente, por delante de Astra en calidad y muy por encima de Opus en precio. En coste por tarea completada: Claude Fable 5.2 ronda los 32 dólares, Opus 5.6 los 11, Gemini 4 Neon 10, GPT-6.3 Astra 9 y Grok 5 Max algo menos de 7. En conocimiento y ciberseguridad rinde de forma destacada, campo en el que Opus ni siquiera compite. Es un modelo de 1,8 billones de parámetros —pequeño frente a los 5-7 billones de Astra o los cerca de 10 de Fable— y usa la arquitectura de «looped foundation model» que, según Musk, está detrás del modelo secreto de Anthropic varias generaciones por delante. Habría además un modelo de 3,6 billones en entrenamiento, al 35 %, con solo 18 días de entrenamiento total.
+
+#### La polémica de la destilación
+
+Un día antes del lanzamiento, el New York Times tituló que Musk había copiado la IA de Anthropic y había sido pillado: ingenieros de SpaceX habrían usado modelos de Claude de forma encubierta para entrenar Grok, y Anthropic cortó el acceso a SpaceX y Tesla. Berman matiza que no se sabe si hubo destilación real o solo uso de Claude para construir infraestructura; cita a Dylan Patel (SemiAnalysis), para quien Grok 5 claramente no está destilado de Anthropic porque sus perfiles en GDPval difieren: gana en ciberseguridad, finanzas y auto-mejora recursiva, y pierde en diseño de chips, ingeniería de software y hardware. Musk respondió que entrenan con 130 billones de tokens y que un número microscópico de ejemplos de código de Anthropic es irrelevante, y que fue él quien cortó el acceso («ellos no nos cortaron»). Berman destaca la postura de xAI: Grok 5 no está limitado para ayudar en investigación de IA y lidera ese uso, y la empresa invita explícitamente a usar sus modelos para construir otros modelos; lo compara con la apertura de patentes de Tesla o el lanzamiento de constelaciones competidoras por SpaceX, en contraste con la postura de Anthropic, que además es un gran cliente de xAI. El segmento incluye un patrocinio de una herramienta de revisión de código con IA con descuento para suscriptores de ChatGPT.
+
+### 🔗 Referencias
+
+| Recurso | Enlace |
+|---|---|
+| Artificial Analysis (índices, benchmarks y coste por tarea) | https://artificialanalysis.ai |
+| SemiAnalysis (análisis de Dylan Patel) | https://semianalysis.com |
+| xAI / Grok | https://x.ai |
+| Artículo del New York Times sobre SpaceX y Claude | https://www.nytimes.com |
+| Three.js | https://threejs.org |
+| Halo (referencia de la demo) | https://www.halowaypoint.com |
+
+---
 ## [Matthew Berman] What Anthropic Hid Inside Claude Desktop
 **Fecha:** 2026-12-29
 **URL:** https://www.youtube.com/watch?v=X0w_iz7OM_o
